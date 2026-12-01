@@ -1,3 +1,5 @@
+[← Tous les companions](../)
+
 # Fortune's Weave Companion
 
 API compagnon pour **Fire Emblem: Fortune's Weave**, née du carnet interactif de la route de Cai.
