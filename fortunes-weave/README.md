@@ -31,6 +31,21 @@ uvicorn app.main:app --reload
 
 Documentation interactive : http://127.0.0.1:8000/docs (l'adresse racine y redirige).
 
+### Lancer l'API automatiquement
+
+Les scripts `scripts/demarrer_api.ps1` (Windows) et `scripts/demarrer_api.sh` (Linux / macOS) créent le venv au premier lancement, installent les dépendances, appliquent les migrations puis démarrent l'API sur http://127.0.0.1:8000. Ils ne relancent jamais l'import du carnet, qui remplacerait la route.
+
+Windows, au démarrage de la session :
+
+1. Ouvrir le Planificateur de tâches, puis « Créer une tâche » (pas « tâche de base »).
+2. Déclencheur : « À l'ouverture de session ».
+3. Action : programme `powershell.exe`, arguments `-ExecutionPolicy Bypass -File "C:\chemin\vers\fortunes-weave\scripts\demarrer_api.ps1"`.
+4. Cocher « Exécuter même si l'utilisateur n'est pas connecté » si la tâche doit tourner sans session ouverte.
+
+Le fichier `.env` (clé `FWC_ANTHROPIC_API_KEY`, etc.) reste **local** : il est ignoré par Git et ne doit jamais être commité, puisque le dépôt est public.
+
+Linux / macOS : `./scripts/demarrer_api.sh`, ou une unité systemd / un agent launchd qui l'exécute.
+
 ## Front
 
 Le front Angular est dans [`frontend/`](frontend/README.md) : écrans Armée, Équipement et Préparer un combat.
