@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Journal de test : DOS2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="site-nav">
+  <details class="nav-group" open>
+    <summary class="nav-title">Démarrer</summary>
+    <a href="index.html">Accueil</a>
+    <a href="debutant.html">Débutant</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Builds</summary>
+    <a href="pyro.html">Pyro</a>
+    <a href="physique.html">Physique</a>
+    <a href="clerc.html">Clerc (Ecclésiastique)</a>
+    <a href="duo.html">Duo</a>
+    <a href="support-loup-solitaire.html">Support loup solitaire</a>
+    <a href="builds-fextralife.html">Builds Fextralife</a>
+    <a href="archer-sanguin.html">Archer sanguin</a>
+    <a href="builds-maison.html">Builds maison</a>
+    <a href="classes.html">Classes</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Référence</summary>
+    <a href="races.html">Races</a>
+    <a href="creation-personnage.html">Création de personnage</a>
+    <a href="talents.html">Talents</a>
+    <a href="competences.html">Compétences</a>
+    <a class="spoiler-link" href="motscles.html">Mots-clés</a>
+    <a href="surfaces.html">Surfaces et états</a>
+    <a class="spoiler-link" href="personnages.html">Personnages</a>
+    <a href="loup-solitaire.html">Loup solitaire</a>
+    <a href="lexique.html">Lexique</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Équipement</summary>
+    <a class="spoiler-link" href="equipement.html">Équipement</a>
+    <a class="spoiler-link" href="uniques.html">Objets uniques</a>
+    <a href="armes-armures.html">Armes et armures</a>
+    <a href="consommables.html">Consommables</a>
+    <a href="marchands-artisanat.html">Marchands et artisanat</a>
+    <a href="arene.html">Arène</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Outils</summary>
+    <div class="tool-icons">
+      <a class="tool-icon" href="suggestions.html" title="Suggestions" aria-label="Suggestions"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2V17h6v-.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/></svg></a>
+      <a class="tool-icon" href="generateur.html" title="Générateur de builds" aria-label="Générateur de builds"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg></a>
+      <a class="tool-icon" href="verification.html" title="Vérification" aria-label="Vérification"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></a>
+      <a class="tool-icon" href="journal.html" title="Journal de test" aria-label="Journal de test" aria-current="page"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="9" y1="7" x2="15" y2="7"/><line x1="9" y1="11" x2="15" y2="11"/><line x1="9" y1="15" x2="13" y2="15"/></svg></a>
+      <a class="tool-icon" href="calculateur.html" title="Calculateur" aria-label="Calculateur"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><line x1="16" y1="15" x2="16" y2="19"/><line x1="8" y1="19" x2="12" y2="19"/></svg></a>
+    </div>
+  </details>
+</nav>
+<main>
+  <h1>Journal de test</h1>
+  <p class="subtitle">Ce qui marche et ce qui ne marche pas en jeu, pour chaque build.</p>
+
+  <div class="card">
+    <p>Ajoute une ligne par test. Le bouton ci-dessous ouvre un formulaire GitHub prérempli. Les notes sont publiques sur le dépôt. Pour mettre la page à jour, demande-le à Claude dans le chat. Les builds maison ne sont pas testés tant qu'une ligne n'est pas remplie.</p>
+  </div>
+
+  <p><a href="https://github.com/AlastorZaul/dos2-companions/issues/new?title=Test%20de%20build%20%3A%20&body=Build%20test%C3%A9%20%3A%0ADate%20%3A%0ANiveau%20atteint%20%3A%0ACe%20qui%20a%20march%C3%A9%20%3A%0ACe%20qui%20a%20pos%C3%A9%20probl%C3%A8me%20%3A%0AModification%20propos%C3%A9e%20%3A%0A&labels=test-de-build" target="_blank" rel="noopener" class="btn">Signaler un test (GitHub)</a></p>
+
+  <h2>Tests par build</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Build</th><th>Date</th><th>Niveau atteint</th><th>Ce qui a marché</th><th>Ce qui a posé problème</th></tr></thead>
+    <tbody>
+      <tr><td>Pyro Battlemage</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Battlemage physique</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Clerc (Ecclésiastique)</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Duo (loup solitaire)</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Humain : guerrier critique</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Lézard : mage de combat</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Nain : tank physique</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Elfe : invocateur</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Mort-vivant : empoisonneur</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Humain : archer précis</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Lézard : assassin discret</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Elfe : gardien de soins</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Elfe : ranger élémentaire</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Lézard : mage givré</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Humain : duelliste à deux armes</td><td></td><td></td><td></td><td></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Points à vérifier en jeu</h2>
+  <p>Repris de la page <a href="verification.html">Vérification</a>, à trancher pendant la partie.</p>
+  <ul>
+    <li>Nom français de la compétence Mort simulée (Mort-vivant).</li>
+    <li>Durée du talent Tortionnaire : +1 tour ou non.</li>
+    <li>Acte où l'on obtient les bottes et jambières de Contamination (acte 1 ou acte 2).</li>
+    <li>Ratio 3 pour 2 entre Hydrosophiste et Art de la guerre (Clerc).</li>
+    <li>Compétence Cleanse Wounds : à trouver ou non dans la version du jeu.</li>
+  </ul>
+
+  <h2>Notes générales</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Date</th><th>Note</th></tr></thead>
+    <tbody>
+      <tr><td></td><td></td></tr>
+    </tbody>
+  </table></div>
+
+  <footer>Guide communautaire non officiel. Aucun lien avec Larian Studios.</footer>
+</main>
+<script src="theme.js"></script>
+</body>
+</html>

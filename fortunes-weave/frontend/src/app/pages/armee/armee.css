@@ -1,0 +1,12 @@
+:host { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+.card.bench { opacity: .8; }
+.head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.head input { width: 4em; }
+.line { display: flex; gap: 8px; align-items: center; }
+.line input, .line select { flex: 1; }
+.weapons { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.chip.small { font-size: .78rem; padding: 2px 8px; }
+.skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 12px; }
+.skills label { display: flex; justify-content: space-between; align-items: center; gap: 6px; font-size: .85rem; color: var(--muted); }
+.skills label.has { color: var(--ink); font-weight: 600; }
+.skills select { width: 4.2em; }

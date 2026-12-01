@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vérification des builds : DOS2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="site-nav">
+  <details class="nav-group" open>
+    <summary class="nav-title">Démarrer</summary>
+    <a href="index.html">Accueil</a>
+    <a href="debutant.html">Débutant</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Builds</summary>
+    <a href="pyro.html">Pyro</a>
+    <a href="physique.html">Physique</a>
+    <a href="clerc.html">Clerc (Ecclésiastique)</a>
+    <a href="duo.html">Duo</a>
+    <a href="support-loup-solitaire.html">Support loup solitaire</a>
+    <a href="builds-fextralife.html">Builds Fextralife</a>
+    <a href="archer-sanguin.html">Archer sanguin</a>
+    <a href="builds-maison.html">Builds maison</a>
+    <a href="classes.html">Classes</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Référence</summary>
+    <a href="races.html">Races</a>
+    <a href="creation-personnage.html">Création de personnage</a>
+    <a href="talents.html">Talents</a>
+    <a href="competences.html">Compétences</a>
+    <a class="spoiler-link" href="motscles.html">Mots-clés</a>
+    <a href="surfaces.html">Surfaces et états</a>
+    <a class="spoiler-link" href="personnages.html">Personnages</a>
+    <a href="loup-solitaire.html">Loup solitaire</a>
+    <a href="lexique.html">Lexique</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Équipement</summary>
+    <a class="spoiler-link" href="equipement.html">Équipement</a>
+    <a class="spoiler-link" href="uniques.html">Objets uniques</a>
+    <a href="armes-armures.html">Armes et armures</a>
+    <a href="consommables.html">Consommables</a>
+    <a href="marchands-artisanat.html">Marchands et artisanat</a>
+    <a href="arene.html">Arène</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Outils</summary>
+    <div class="tool-icons">
+      <a class="tool-icon" href="suggestions.html" title="Suggestions" aria-label="Suggestions"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2V17h6v-.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/></svg></a>
+      <a class="tool-icon" href="generateur.html" title="Générateur de builds" aria-label="Générateur de builds"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg></a>
+      <a class="tool-icon" href="verification.html" title="Vérification" aria-label="Vérification" aria-current="page"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></a>
+      <a class="tool-icon" href="journal.html" title="Journal de test" aria-label="Journal de test"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="9" y1="7" x2="15" y2="7"/><line x1="9" y1="11" x2="15" y2="11"/><line x1="9" y1="15" x2="13" y2="15"/></svg></a>
+      <a class="tool-icon" href="calculateur.html" title="Calculateur" aria-label="Calculateur"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><line x1="16" y1="15" x2="16" y2="19"/><line x1="8" y1="19" x2="12" y2="19"/></svg></a>
+    </div>
+  </details>
+</nav>
+<main>
+
+  <h1>Vérification des builds</h1>
+  <p class="subtitle">Chaque nom de compétence et de talent, comparé aux pages RPGSoluce (version PS4).</p>
+
+  <details class="toc" open><summary>Sommaire</summary><ul><li><a href="#corrections-faites">Corrections faites</a></li><li><a href="#confirme-dans-rpgsoluce">Confirmé dans RPGSoluce</a></li><li><a href="#a-verifier-en-jeu">À vérifier en jeu</a></li><li><a href="#incoherences-trouvees-sur-d-autres-sources">Incohérences trouvées sur d'autres sources</a></li><li><a href="#verification-croisee-builds-lot-1">Vérification croisée : builds (lot 1)</a></li><li><a href="#verification-croisee-reference-lot-2">Vérification croisée : référence (lot 2)</a></li><li><a href="#verification-croisee-surfaces-personnages-loup-solitaire-mots-cles-lot-3">Vérification croisée : surfaces, personnages, loup solitaire, mots-clés (lot 3)</a></li><li><a href="#verification-croisee-equipement-et-consommables-lot-4">Vérification croisée : équipement et consommables (lot 4)</a></li><li><a href="#verification-croisee-debutant-lexique-calculateur-journal-lot-5">Vérification croisée : débutant, lexique, calculateur, journal (lot 5)</a></li><li><a href="#sources">Sources</a></li></ul></details>
+
+  <div class="card warning">
+    Une correspondance « confirmée » signifie que le nom et l'effet existent dans RPGSoluce. Elle ne garantit pas que la combinaison fonctionne en jeu. Les points et les niveaux de personnage restent à valider.
+  </div>
+
+  <h2 id="corrections-faites">Corrections faites</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Élément</th><th>Avant</th><th>Après</th><th>Raison</th></tr></thead>
+    <tbody>
+      <tr><td>Guerre</td><td>Guerre</td><td>Art de la guerre</td><td>Nom de l'école dans RPGSoluce.</td></tr>
+      <tr><td>Hydrosophie</td><td>Hydrosophie</td><td>Hydrosophiste</td><td>Nom de l'école dans RPGSoluce.</td></tr>
+      <tr><td>Nécromancie</td><td>Nécromancie</td><td>Nécromancien</td><td>Nom de l'école dans RPGSoluce.</td></tr>
+      <tr><td>Deux mains</td><td>Compétence « Deux mains »</td><td>La totale</td><td>Ce n'est pas une école. La compétence spéciale réservée aux armes à deux mains est « La totale » (3 PA).</td></tr>
+      <tr><td>Infusion</td><td>Infusion</td><td>Insufflation</td><td>Nom utilisé par RPGSoluce pour les compétences d'incarnation.</td></tr>
+      <tr><td>Mort-vivant</td><td>Nécromancie à 1</td><td>Mort simulée</td><td>Mort simulée est la compétence raciale du Mort-vivant. Elle n'appartient pas à l'école Nécromancien.</td></tr>
+      <tr><td>Cage d'ossements</td><td>Nécromancie à 1</td><td>Nécromancien à 2</td><td>Niveau 2 dans RPGSoluce.</td></tr>
+      <tr><td>Chasseur (clerc)</td><td>« 1 point » et « 2 points »</td><td>Niveau 1 et niveau 2</td><td>Les valeurs de RPGSoluce sont des niveaux de compétence, pas des points.</td></tr>
+      <tr><td>Tourbillon (Whirlwind)</td><td>Niveau 4</td><td>Niveau 2</td><td>Niveau dans l'école Art de la guerre.</td></tr>
+      <tr><td>Cryothérapie</td><td>Absente de l'école Hydrosophiste</td><td>Hydrosophiste 1 et Chasseur 1, 1 mémoire (wiki). Compétence de l'école Hydrosophiste, pas une absence.</td></tr>
+      <tr><td>Boule de feu et Fouet de feu</td><td>Niveau 4 et niveau 9</td><td>Niveau 2 chacun</td><td>Niveau dans l'école Pyrokinésie. Les paliers de niveau de personnage du wiki ne sont pas confirmés.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="confirme-dans-rpgsoluce">Confirmé dans RPGSoluce</h2>
+  <div class="table-wrap long"><table>
+    <thead><tr><th>Build</th><th>Élément</th><th>Niveau ou coût</th></tr></thead>
+    <tbody>
+      <tr><td>Pyro</td><td>Démon</td><td>Requiert Pyrokinésie 1</td></tr>
+      <tr><td>Pyro</td><td>Santé de fer (Picture of Health)</td><td>Requiert Art de la guerre 1</td></tr>
+      <tr><td>Pyro</td><td>Affinité élémentaire</td><td>-1 PA sur une surface du même élément</td></tr>
+      <tr><td>Pyro et Clerc</td><td>Pyrokinésie, Art de la guerre, Hydrosophiste, Nécromancien</td><td>Noms d'école confirmés</td></tr>
+      <tr><td>Physique</td><td>La totale</td><td>3 PA, arme à deux mains</td></tr>
+      <tr><td>Physique</td><td>Revenant (Comeback Kid)</td><td>Une fois par combat, 20 % de vitalité</td></tr>
+      <tr><td>Physique</td><td>Taille XXL</td><td>Niveau 2</td></tr>
+      <tr><td>Clerc</td><td>Hot Head (Tête brûlée)</td><td>+10 % de critique et de précision à vitalité maximale</td></tr>
+      <tr><td>Clerc</td><td>Living Armour (Armure vivante)</td><td>35 % des soins reçus ajoutés à l'armure magique</td></tr>
+      <tr><td>Clerc</td><td>Pion (The Pawn)</td><td>Requiert Fripouille 1, incompatible avec Bourreau, +1 PA de déplacement (confirmé par le wiki)</td></tr>
+      <tr><td>Clerc</td><td>Armure de givre, Pluie, Restauration, Refroidissement climatique, Rituel de guérison, Souffle hivernal</td><td>Noms et niveaux confirmés</td></tr>
+      <tr><td>Clerc</td><td>Vampirisme, Cage d'ossements, Étreinte de l'affamé</td><td>Noms confirmés</td></tr>
+      <tr><td>Clerc</td><td>Bouclier de rebond, Barrière de détournement, Piqué du phénix, Défi, Tourbillon</td><td>Noms confirmés</td></tr>
+      <tr><td>Clerc</td><td>Premiers secours, Repli stratégique</td><td>Niveaux 1 et 2 du Chasseur</td></tr>
+      <tr><td>Builds maison</td><td>Ingéniosité, Sophistiqué, Robuste, Savoir ancestral, Mangeur de cadavres</td><td>Talents raciaux confirmés</td></tr>
+      <tr><td>Builds maison</td><td>Enracinement</td><td>+3 Mémoire, quête « L'Arbre-Mère »</td></tr>
+      <tr><td>Builds maison</td><td>Tortionnaire</td><td>Les états qu'il inflige ignorent l'armure (confirmé par le wiki). La durée de +1 tour est contestée par des commentaires : à vérifier.</td></tr>
+      <tr><td>Builds maison</td><td>Adrénaline, Mort simulée</td><td>Noms confirmés</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="a-verifier-en-jeu">À vérifier en jeu</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Élément</th><th>Pourquoi</th></tr></thead>
+    <tbody>
+      <tr><td>Cleanse Wounds</td><td>Pas de correspondance trouvée dans RPGSoluce.</td></tr>
+      <tr><td>Decaying Touch, Raining Blood, Blood Storm</td><td>Pas de correspondance trouvée dans RPGSoluce. Les noms français sont peut-être différents.</td></tr>
+      <tr><td>Flesh Sacrifice</td><td>Sacrifice de chair existe comme compétence raciale de l'Elfe, pas comme compétence de Clerc. Son usage dans le build est à vérifier.</td></tr>
+      <tr><td>Savage Sortilege à l'Acte 2</td><td>Effet confirmé, moment d'obtention non confirmé.</td></tr>
+      <tr><td>Ratio Hydrosophiste / Art de la guerre (3 pour 2)</td><td>Vient du guide de 2018, pas de RPGSoluce.</td></tr>
+      <tr><td>Paliers de niveau de personnage (4, 9, 10)</td><td>Venus de guides communautaires, non confirmés.</td></tr>
+      <tr><td>Builds Humain : Knight et Conjurer</td><td>Source Fextralife, non confirmée par RPGSoluce.</td></tr>
+      <tr><td>Points par niveau</td><td>Venus d'une discussion Steam et de guides, à valider sur ta version.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="incoherences-trouvees-sur-d-autres-sources">Incohérences trouvées sur d'autres sources</h2>
+  <p>Comparaison avec le wiki Fextralife, dos2.wiki et le wiki Fandom. Les lignes « à vérifier » restent ouvertes.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Élément</th><th>Constat</th><th>Statut</th></tr></thead>
+    <tbody>
+      <tr><td>Difficulté</td><td>Les pages étaient écrites pour Tactique, alors que le jeu est en Classique. Fextralife : Classique ne modifie ni les ennemis ni le joueur ; Tactique ajoute +50 % de PV, de dégâts et d'armure aux ennemis. Gamers Decide donne une autre version des bonus Classique : désaccord, à vérifier en jeu.</td><td><span class="badge badge-warn">Corrigé (en-têtes), à vérifier</span></td></tr>
+      <tr><td>Griffes du Dévoreur</td><td>Le site la listait à tort sous « Griffes de Contamination » à l'acte 4. C'est la pièce 1/5 du set Dévoreur, obtenue à l'acte 1 dans la tour de Braccus Rex.</td><td><span class="badge badge-ok">Corrigé</span></td></tr>
+      <tr><td>Set Dévoreur</td><td>Le site numérotait mal les pièces et en doublait trois. Ordre confirmé : Griffes 1/5 (acte 1), Pas 2/5 (acte 2), Éminence 3/5 (acte 3), Gueule 4/5 et Cœur 5/5 (acte 4).</td><td><span class="badge badge-ok">Corrigé</span></td></tr>
+      <tr><td>Set Contamination</td><td>Les pièces étaient doublées entre les actes. Les wikis ne numérotent pas ce set. Gantelets (acte 2), Cuirasse (acte 2) et Casque (acte 4) sont confirmés.</td><td><span class="badge badge-ok">Corrigé</span></td></tr>
+      <tr><td>Bottes et Grèves de Contamination</td><td>Deux wikis (dos2.wiki et Fextralife) disent acte 1, sur la plage de Hidden Alcove. RPGSoluce dit acte 2, niveau 14. La ligne suit les wikis et signale le conflit.</td><td><span class="badge badge-warn">Conflit, à vérifier en jeu</span></td></tr>
+      <tr><td>Pas du Dévoreur</td><td>Pièce unique de bottes du set, obtenue à l'acte 2 (cimetière du Jardin de Pierres). Pas de seconde paire à l'acte 4.</td><td><span class="badge badge-ok">Corrigé</span></td></tr>
+      <tr><td>Rune de Pierre sur amulette</td><td>Le site indiquait +9 à +111 avec un doute. Le wiki Fextralife confirme ces valeurs.</td><td><span class="badge badge-ok">Confirmé</span></td></tr>
+      <tr><td>Pion</td><td>Fripouille 1, +1 PA de déplacement, incompatible avec Bourreau (wiki Fextralife).</td><td><span class="badge badge-ok">Confirmé</span></td></tr>
+      <tr><td>Tortionnaire</td><td>Effet sur l'armure confirmé. La durée +1 tour est contestée par des commentaires d'utilisateurs.</td><td><span class="badge badge-warn">Partiellement confirmé</span></td></tr>
+      <tr><td>Mort simulée</td><td>Le wiki Fandom donne « Play Dead », capacité raciale des morts-vivants. Le nom français n'est pas confirmé.</td><td><span class="badge badge-warn">Racial confirmé, nom à vérifier</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="verification-croisee-builds-lot-1">Vérification croisée : builds (lot 1)</h2>
+  <p>Comparaison des pages Pyro, Physique et Clerc avec le wiki Fextralife et RPGSoluce. Les effets de talents ont été vérifiés sur la page talents de RPGSoluce. Les niveaux de compétences n'ont pas pu être vérifiés : la page des compétences de RPGSoluce est un index sans détail par compétence.</p>
+  <div class="table-wrap long"><table>
+    <thead><tr><th>Page</th><th>Affirmation du site</th><th>Fextralife</th><th>RPGSoluce</th><th>Statut</th></tr></thead>
+    <tbody>
+      <tr><td>Pyro</td><td>Démon : +15 % feu, -15 % eau, prérequis Pyrokinésie 1</td><td>Cité comme talent recommandé (non détaillé)</td><td>Confirmé</td><td><span class="badge badge-ok">Confirmé</span></td></tr>
+      <tr><td>Pyro</td><td>Affinité élémentaire : -1 PA sur surface du même élément</td><td>Talent recommandé en premier</td><td>Confirmé</td><td><span class="badge badge-ok">Confirmé</span></td></tr>
+      <tr><td>Pyro</td><td>Santé de fer : +3 % vitalité par point en Guerre</td><td>Absent de la liste de talents de la page</td><td>Confirmé</td><td><span class="badge badge-warn">Confirmé (Fextralife absent)</span></td></tr>
+      <tr><td>Pyro</td><td>Race Lézard</td><td>Lézard ou Prince rouge recommandés</td><td>—</td><td><span class="badge badge-ok">Cohérent</span></td></tr>
+      <tr><td>Pyro</td><td>Pyrokinésie 10, Guerre 2 à 3</td><td>Pyrokinésie 10, Guerre 2 à 3</td><td>—</td><td><span class="badge badge-ok">Cohérent</span></td></tr>
+      <tr><td>Pyro</td><td>Bâton d'Intelligence</td><td>Bâton de feu préféré</td><td>—</td><td><span class="badge badge-warn">Divergence mineure</span></td></tr>
+      <tr><td>Pyro</td><td>Talents à ajouter : Bourreau, Opportuniste, Sortilège sauvage, Tortionnaire</td><td>Tous recommandés</td><td>Confirmés (effets)</td><td><span class="badge badge-warn">Manque sur le site</span></td></tr>
+      <tr><td>Pyro</td><td>Fouet de feu niveau 2, Tourbillon niveau 2</td><td>Fouet de feu absent de la page</td><td>Index seulement</td><td><span class="badge badge-unk">Non vérifié</span></td></tr>
+      <tr><td>Physique</td><td>Talents Bourreau, Taille XXL, Tête brûlée, Revenant, Santé de fer</td><td>Non couverts par la page citée</td><td>Confirmés (effets et prérequis)</td><td><span class="badge badge-ok">Confirmé</span></td></tr>
+      <tr><td>Physique</td><td>Compétence La totale (2 mains, 3 PA)</td><td>Non couverte</td><td>Index seulement</td><td><span class="badge badge-unk">Non vérifié</span></td></tr>
+      <tr><td>Physique</td><td>Source Fextralife « Battlemage »</td><td>La page décrit un build magique (Intelligence, Pyrokinésie), pas un build physique</td><td>—</td><td><span class="badge badge-warn">Source non appuyée</span></td></tr>
+      <tr><td>Clerc</td><td>Talents Tête brûlée, Affinité, Sortilège sauvage, Armure vivante (35 %), Pion (Fripouille 1)</td><td>Tous présents</td><td>Confirmés</td><td><span class="badge badge-ok">Confirmé</span></td></tr>
+      <tr><td>Clerc</td><td>Cleanse Wounds « non trouvée, à vérifier »</td><td>Présente (Purification des blessures)</td><td>Index seulement</td><td><span class="badge badge-ok">Corrigé sur la page Clerc</span></td></tr>
+      <tr><td>Clerc</td><td>Decaying Touch, Raining Blood, Blood Storm « non trouvées dans RPGSoluce »</td><td>Toutes présentes (Blood Storm : 4 PA, 3 PM)</td><td>Index seulement</td><td><span class="badge badge-ok">Corrigé sur la page Clerc</span></td></tr>
+      <tr><td>Clerc</td><td>Cryothérapie : Hydrosophiste 1 et Chasseur 1 requis (« wiki Fextralife »)</td><td>Pas d'exigence sur la page Clerc cristallin. L'exigence Chasseur apparaît sur une autre page (Frost Paladin)</td><td>—</td><td><span class="badge badge-ok">Corrigé sur la page Clerc</span></td></tr>
+      <tr><td>Clerc</td><td>Race libre (plus de race recommandée)</td><td>Non indiqué</td><td>—</td><td><span class="badge badge-ok">Réglé</span></td></tr>
+      <tr><td>Clerc</td><td>Maître des marées (archétype RPGSoluce)</td><td>—</td><td>Archétype de la page classes ; absent de la liste de talents</td><td><span class="badge badge-ok">Cohérent avec la page classes</span></td></tr>
+      <tr><td>Duo</td><td>Règles du mode Loup solitaire à deux</td><td>Pas de page équivalente</td><td>Source principale</td><td><span class="badge badge-unk">Une seule source</span></td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>Bilan du lot :</strong> les effets de talents sont fiables. Les noms et niveaux de compétences et plusieurs attributions de sources sont à corriger ou à vérifier. Aucune page de build n'a encore été modifiée.</p>
+
+  <h2 id="verification-croisee-reference-lot-2">Vérification croisée : référence (lot 2)</h2>
+  <p>Talents comparés aux effets relevés sur RPGSoluce, races comparées à la page Création de personnage de Fextralife. Les compétences n'ont pas été vérifiées : l'index RPGSoluce ne donne pas les niveaux par compétence.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Page</th><th>Affirmation du site</th><th>Source de comparaison</th><th>Statut</th></tr></thead>
+    <tbody>
+      <tr><td>Talents</td><td>14 talents (Affinité élémentaire, Armure vivante, Bourreau, Canon de verre, Complètement givré, Démon, Loup solitaire, Opportuniste, Pion, Revenant, Santé de fer, Sortilège sauvage, Taille XXL, Tête brûlée, Tortionnaire)</td><td>RPGSoluce (effets et prérequis)</td><td><span class="badge badge-ok">Confirmé</span></td></tr>
+      <tr><td>Talents</td><td>Équivalences Picture of Health = Santé de fer, Comeback Kid = Revenant</td><td>RPGSoluce</td><td><span class="badge badge-ok">Confirmé</span></td></tr>
+      <tr><td>Races</td><td>Humain : Ingéniosité, Économe, Encourage, Dôme de protection</td><td>Fextralife (Character Creation)</td><td><span class="badge badge-ok">Confirmé</span></td></tr>
+      <tr><td>Races</td><td>Lézard : Sophistiqué (+10 % feu et poison), Chantesort ; capacité Flamme de dragon</td><td>Fextralife : Sophisticated et Spellsong, capacité nommée Dragon's Blaze</td><td><span class="badge badge-ok">Confirmé (nom traduit différemment)</span></td></tr>
+      <tr><td>Races</td><td>Nain : Robuste (+10 % vitalité, +5 % esquive), Toucher pétrifiant</td><td>Fextralife (Character Creation)</td><td><span class="badge badge-ok">Confirmé</span></td></tr>
+      <tr><td>Races</td><td>Elfe : Savoir ancestral, Mangeur de cadavres, Sacrifice de chair</td><td>Fextralife (Character Creation)</td><td><span class="badge badge-ok">Confirmé (la source contient aussi un « bonus en Finesse » non retenu sur le site)</span></td></tr>
+      <tr><td>Races</td><td>Mort-vivant : Mort simulée, poison soigne, Empoisonnement malgré l'armure magique</td><td>Fextralife : Faire le mort, Undead</td><td><span class="badge badge-ok">Confirmé</span></td></tr>
+      <tr><td>Races</td><td>Clerc recommandé pour Lézard et Nain</td><td>Fextralife (Character Creation) : Clerc → Nain, alternatives Humain et Mort-vivant</td><td><span class="badge badge-warn">Lézard non appuyé par Fextralife</span></td></tr>
+      <tr><td>Races</td><td>Pyro Battlemage recommandé pour le Lézard</td><td>Fextralife (Battlemage) : Lézard ou Prince rouge</td><td><span class="badge badge-ok">Confirmé</span></td></tr>
+      <tr><td>Terminologie</td><td>« Furtivité » pour Sneaking</td><td>Usage du site</td><td><span class="badge badge-ok">Corrigé sur la page Création de personnage (« Discrétion » remplacé)</span></td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>Bilan du lot :</strong> les talents et les races sont fiables. Reste à vérifier les compétences par niveau, les mots-clés et les états (lots suivants).</p>
+
+  <h2 id="verification-croisee-surfaces-personnages-loup-solitaire-mots-cles-lot-3">Vérification croisée : surfaces, personnages, loup solitaire, mots-clés (lot 3)</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Page</th><th>Affirmation du site</th><th>Comparaison</th><th>Statut</th></tr></thead>
+    <tbody>
+      <tr><td>Surfaces</td><td>Principes (feu, eau, poison, huile, sang, lave, toile) et combinaisons (vapeur, explosion, surface gelée, surface électrifiée)</td><td>RPGSoluce (surfaces)</td><td><span class="badge badge-ok">Confirmé</span></td></tr>
+      <tr><td>Surfaces</td><td>Nuages (vapeur, brouillard mortel, écran de fumée)</td><td>Absents de la page RPGSoluce extraite. Page Fextralife « Surfaces » inaccessible</td><td><span class="badge badge-unk">Non vérifié</span></td></tr>
+      <tr><td>Surfaces</td><td>Altérations : effets et seuils (Acide, Gel, Étourdissement, Pétrification, etc.)</td><td>RPGSoluce (altérations)</td><td><span class="badge badge-ok">Confirmé. Pétrification : malus de terre -20 % ajouté</span></td></tr>
+      <tr><td>Surfaces</td><td>Moyens de retrait par altération (Premiers secours, Armure de givre, etc.)</td><td>Non donnés par les pages comparées</td><td><span class="badge badge-unk">Non vérifié</span></td></tr>
+      <tr><td>Personnages</td><td>Les six personnages : race, compétences, talents, mots-clés, classe par défaut</td><td>RPGSoluce (personnages) et Fextralife (Origin Characters)</td><td><span class="badge badge-ok">Confirmé</span></td></tr>
+      <tr><td>Personnages</td><td>Talent « Mangeuse de cadavres » pour Sébille</td><td>RPGSoluce : « Mangeur de cadavres »</td><td><span class="badge badge-ok">Corrigé</span></td></tr>
+      <tr><td>Loup solitaire</td><td>Règles, bonus, compétences civiles, mots-clés, conseils</td><td>RPGSoluce (loupsolitaire). Pas de page Fextralife équivalente</td><td><span class="badge badge-ok">Confirmé (une seule source)</span></td></tr>
+      <tr><td>Mots-clés</td><td>Liste par catégorie (race, genre, personnalité, réputation, histoire, arènes)</td><td>RPGSoluce (mots-clés) et Fextralife (Keywords)</td><td><span class="badge badge-ok">Confirmé. Les deux sources notent une liste non exhaustive</span></td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>Bilan du lot :</strong> ces pages sont fiables. Les nuages et les moyens de retrait des altérations restent à vérifier.</p>
+
+  <h2 id="verification-croisee-equipement-et-consommables-lot-4">Vérification croisée : équipement et consommables (lot 4)</h2>
+<p>Pages comparées : consommables, marchands et artisanat, arène, objets uniques (actes 1 à 4) et équipement. Sources : RPGSoluce (potions, nourriture, grenades, flèches, objets, uniques par acte, marchands, artisanat, arène) et wiki Fextralife (potions : page tronquée ; arène : page inaccessible).</p>
+<div class="table-wrap long"><table>
+<thead><tr><th>Élément</th><th>Comparaison</th><th>Statut</th><th>Action</th></tr></thead>
+<tbody>
+<tr><td>Recettes de poisons, soins, attributs, résistances, mélanges</td><td>RPGSoluce potions : concordance</td><td><span class="badge badge-ok">Confirmé</span></td><td>Aucune</td></tr>
+<tr><td>Recettes de nourriture</td><td>RPGSoluce nourriture : concordance</td><td><span class="badge badge-ok">Confirmé</span></td><td>Aucune</td></tr>
+<tr><td>Grenades et flèches</td><td>Recettes présentes dans la source, mais aucune table sur la page</td><td><span class="badge badge-ok">Corrigé</span></td><td>Tables ajoutées. La source ne donne pas les effets.</td></tr>
+<tr><td>Bouillie de bois, Ragoût contaminé, Idole de renaissance brillante</td><td>RPGSoluce objets</td><td><span class="badge badge-ok">Corrigé</span></td><td>Table ajoutée. L'idole est liée à la quête du Duo.</td></tr>
+<tr><td>Effets des potions (durées, soins, armure, résistances)</td><td>Fextralife Potions (page tronquée)</td><td><span class="badge badge-unk">Non vérifié</span></td><td>Carte d'effets ajoutée, marquée à vérifier. Les valeurs de soin peuvent venir d'une version antérieure. Recette d'Air énorme incohérente sur Fextralife : non reprise.</td></tr>
+<tr><td>Mélange d'herbes de vigilance (base)</td><td>Absente des deux sources, alors que « Puissant mélange d'herbes de vigilance » en dépend</td><td><span class="badge badge-unk">Non trouvé</span></td><td>À chercher</td></tr>
+<tr><td>Uniques acte 1</td><td>RPGSoluce acte 1 : noms, types, obtention et effets principaux concordent</td><td><span class="badge badge-warn">Confirmé en partie</span></td><td>Limite ajoutée à la page : statistiques secondaires et emplacements de rune souvent absents. La fiche acte 1 donne aussi +5 % résistances feu et terre et +4 PV à l'Armure de plates d'Hildur, non reportés (à vérifier).</td></tr>
+<tr><td>Uniques actes 2 à 4</td><td>Noms et effets principaux concordent</td><td><span class="badge badge-warn">Partiellement confirmé</span></td><td>Corrigés : Gantelets de Contamination (effet), Cœur du Dévoreur (+2 art de la guerre). Griffes de Contamination ajoutées. Statistiques secondaires incomplètes (Racht Muvora, Vard d'Layal, Éminence du Dévoreur, entre autres).</td></tr>
+<tr><td>Pas du Dévoreur</td><td>Acte 2 : +3 initiative ; acte 4 : +5 initiative</td><td><span class="badge badge-warn">Divergence</span></td><td>Signalé sur la page, à vérifier en jeu</td></tr>
+<tr><td>Casque de Contamination</td><td>Page : Corruption enracinée ; autre fiche : Hémorragie au retrait</td><td><span class="badge badge-warn">Divergence</span></td><td>Signalé sur la page, à vérifier en jeu</td></tr>
+<tr><td>Marchands : règles générales</td><td>RPGSoluce marchands</td><td><span class="badge badge-ok">Confirmé</span></td><td>Retirés : « consultées récemment » et « ne réapparaît pas » (non sourcés). Formulation Lohse précisée. Liste des marchands notables ajoutée.</td></tr>
+<tr><td>Prix, bonus de Troc, réputation des marchands</td><td>Non couverts par la source</td><td><span class="badge badge-unk">Non couvert</span></td><td>Déjà indiqué sur la page</td></tr>
+<tr><td>Artisanat : onglets, runes, ingrédients « au choix »</td><td>RPGSoluce artisanat</td><td><span class="badge badge-ok">Confirmé</span></td><td>Aucune. Les recettes d'armes et d'armures restent sur la page Équipement, non réextraites dans ce lot.</td></tr>
+<tr><td>Arène : modes, paramètres, personnages, règles</td><td>RPGSoluce arène</td><td><span class="badge badge-ok">Confirmé</span></td><td>Corrigés : « Personnages par équipe », nombre de cartes par joueurs, « Emplacements » sans maximum non sourcé. Phrases non sourcées retirées (coffres, portails, adversaires notables). Tableau des 16 personnages ajouté ; page passée en spoiler.</td></tr>
+<tr><td>Arène : récompenses</td><td>Aucune source consultée ne les décrit</td><td><span class="badge badge-unk">Non vérifié</span></td><td>Laissé en « non couvert »</td></tr>
+<tr><td>Arène : Fextralife</td><td>Page inaccessible (erreur client)</td><td><span class="badge badge-unk">Non vérifié</span></td><td>Aucune</td></tr>
+</tbody>
+</table></div>
+<p><strong>Limites du lot.</strong> Les uniques des actes 2 à 4 n'ont pas été recoupés ligne par ligne avec le wiki Fextralife. L'équipement n'a pas été réextrait dans ce lot. Les effets de nourriture, grenades et flèches ne sont pas indiqués par la source.</p>
+
+<h2 id="verification-croisee-debutant-lexique-calculateur-journal-lot-5">Vérification croisée : débutant, lexique, calculateur, journal (lot 5)</h2>
+<p>Pages comparées au guide du débutant de RPGSoluce et à une page de progression de GamePressure (source secondaire en anglais). Le journal n'a pas de source externe : il est vérifié seulement en tant qu'outil.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Élément</th><th>Comparaison</th><th>Statut</th><th>Action</th></tr></thead>
+<tbody>
+<tr><td>Débutant : création, miroir de Dame Vengeance, paillasse, pelle, sauvegardes</td><td>RPGSoluce débutant : concordance</td><td><span class="badge badge-ok">Confirmé</span></td><td>Sauvegardes précisées (menu Charger, 25 emplacements). Pelle : « près du pont brisé ».</td></tr>
+<tr><td>Débutant : mode Honorable</td><td>RPGSoluce débutant</td><td><span class="badge badge-warn">Absent de la page</span></td><td>Ajouté</td></tr>
+<tr><td>Débutant : Loup solitaire</td><td>RPGSoluce : bonus sur le personnage principal et un compagnon, perdu au-delà de deux</td><td><span class="badge badge-ok">Corrigé</span></td><td>« double certaines statistiques » remplacé</td></tr>
+<tr><td>Débutant : fioles de poison pour les morts-vivants</td><td>RPGSoluce : le soin leur fait du mal, le poison les soigne</td><td><span class="badge badge-ok">Corrigé</span></td><td>La justification de la page était fausse, réécrite</td></tr>
+<tr><td>Débutant : compétences civiles (points visés, Prince Rouge, Fane, Humains, utilité)</td><td>Non présents dans la source</td><td><span class="badge badge-unk">Non sourcé</span></td><td>Retirés</td></tr>
+<tr><td>Débutant : formation de combat</td><td>RPGSoluce : menu Options</td><td><span class="badge badge-ok">Corrigé</span></td><td>« menu principal » remplacé par « menu Options »</td></tr>
+<tr><td>Lexique : termes de combat, attributs</td><td>RPGSoluce débutant</td><td><span class="badge badge-warn">Confirmé en partie</span></td><td>Card de limite ajoutée</td></tr>
+<tr><td>Lexique : équivalents anglais, notes, écoles</td><td>Source non disponible dans ce lot</td><td><span class="badge badge-unk">Non vérifié</span></td><td>Signalé sur la page. Le lot n'a pas réextrait l'index des compétences.</td></tr>
+<tr><td>Lexique : « Battlemage = Mage de combat dans la version française »</td><td>Non vérifié</td><td><span class="badge badge-unk">Non vérifié</span></td><td>Signalé sur la page</td></tr>
+<tr><td>Calculateur : règles de progression</td><td>GamePressure : 2 attributs et 1 combat par niveau, points civils aux niveaux 2, 6, 10, 14, 18, 22, 26, 30, talents aux niveaux 4, 10, 16, 22, 28</td><td><span class="badge badge-ok">Corrigé (source secondaire)</span></td><td>Ancienne règle (3 attributs, 2 compétences, talents à 1, 3, 8, 13…) non sourcée, remplacée. Points civils ajoutés. À vérifier en jeu.</td></tr>
+<tr><td>Calculateur : départ de niveau 1</td><td>Source non précise</td><td><span class="badge badge-unk">Non vérifié</span></td><td>Les points de création ne sont pas comptés</td></tr>
+<tr><td>Journal de test</td><td>Pas de source externe</td><td><span class="badge badge-unk">Hors vérification</span></td><td>Aucune</td></tr>
+</tbody>
+</table></div>
+<p><strong>Limites du lot.</strong> Les règles du calculateur sont tirées d'une seule source secondaire ; à confirmer en jeu avant de s'y fier pour une répartition réelle.</p>
+
+<h2 id="sources">Sources</h2>
+  <ul>
+    <li><a href="https://www.rpgsoluce.com/soluces/ps4/dos2/competences/">RPGSoluce : index des compétences</a></li>
+    <li><a href="https://www.rpgsoluce.com/soluces/ps4/dos2/guides/talents.htm">RPGSoluce : talents</a></li>
+  </ul>
+
+  <footer>Guide communautaire non officiel. Aucun lien avec Larian Studios. Version PS4 de la source.</footer>
+</main>
+<script src="theme.js"></script>
+</body>
+</html>

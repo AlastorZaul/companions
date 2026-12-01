@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Référence wotrdb : WOTR Companions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="site-nav">
+  <a class="nav-brand" href="index.html">WOTR Companions</a>
+  <details class="nav-group" open>
+    <summary class="nav-title">Démarrer</summary>
+    <a href="index.html">Accueil</a>
+    <a href="companions.html">Vue d&#x27;ensemble</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Compagnons</summary>
+    <a href="ember.html">Ember</a>
+    <a href="delamere.html">Delamere</a>
+    <a href="arueshalae.html">Arueshalae</a>
+    <a href="woljif.html">Woljif Jefto</a>
+    <a href="sosiel.html">Sosiel</a>
+    <a href="daeran.html">Daeran</a>
+    <a href="regill.html">Regill</a>
+    <a href="greybor.html">Greybor</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Builds</summary>
+    <a href="builds.html">Builds par classe</a>
+    <a href="builds-maison.html">Builds maison</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Outils</summary>
+    <a href="calculateur-des.html">Calculateur de dés</a>
+    <a href="mods.html">Mods</a>
+    <a href="guides-wotrdb.html" aria-current="page">Référence wotrdb</a>
+  </details>
+</nav>
+<main>
+
+  <h1>Référence wotrdb</h1>
+  <p class="subtitle">Résumé en français des guides techniques de la base wotrdb</p>
+
+  <div class="card warning">
+    <strong>Avertissement.</strong> Ces guides reposent sur des guides communautaires (Fextralife). Les dons, les niveaux et les valeurs peuvent changer selon la version et les patchs. Vérifie chaque point en jeu.
+  </div>
+
+  <div class="card"><strong>Source.</strong> Résumé en français des guides techniques de la base wotrdb (WotR Database). Les chiffres viennent de ces pages, mais ce n'est pas une traduction : chaque point est reformulé.</div>
+
+  <h2>Difficulté</h2>
+  <ul>
+    <li>Les dégâts subis par ton groupe sont multipliés par 0,8 en Normal. Casual est à 0,4, Story à 0,2, Daring et Core à 1, Hard à 1 avec des ennemis plus forts, Unfair à 2.</li>
+    <li>Un ennemi en Normal reçoit 0 en caractéristiques et attaque, −2 en CA et des PV à ×0,8. Hard ajoute +3 en caractéristiques, Unfair +7.</li>
+    <li>En Normal, les coups critiques ennemis sont réduits (désactivés en Story et Casual) et Death&#x27;s Door remplace la réanimation automatique de Story.</li>
+    <li>En Normal, l&#x27;aide au repos qui retire les effets négatifs est désactivée ; la retraite reste autorisée.</li>
+    <li>Le DD des capacités ennemies reçoit −2 en Normal. Certaines capacités sont plafonnées : en Normal, au-delà de 22, seule la moitié de l&#x27;excédent compte.</li>
+    <li>Un réglage individuel modifié crée une combinaison « Custom ». Certains succès exigent une difficulté minimale enregistrée dans la sauvegarde, qu&#x27;on ne récupère pas en remontant le réglage.</li>
+  </ul>
+
+  <h2>Combat</h2>
+  <ul>
+    <li>L&#x27;attaque se calcule comme BAB, moins la pénalité d&#x27;itération, plus la caractéristique d&#x27;attaque, l&#x27;amélioration et les bonus cumulés.</li>
+    <li>Les dés critiques sont multipliés, pas les bonus fixes. Les dégâts subis passent par la réduction des dégâts et les PV temporaires avant les PV réels.</li>
+    <li>Les jets de sauvegarde, la CA et le BAB sont des valeurs modifiables à empilement. Les conditions de don, en revanche, lisent le score de base, pas le total.</li>
+    <li>Le DD d&#x27;un sort vaut 10 + niveau du sort + modificateur de caractéristique d&#x27;incantation. Le DD d&#x27;une voie mythique autonome utilise le rang mythique à la place.</li>
+  </ul>
+
+  <h2>Romances</h2>
+  <ul>
+    <li>Le jeu n&#x27;a pas de jauge numérique d&#x27;approbation pour les romances. Chaque romance est une suite d&#x27;étapes scénaristiques, débloquées par les dialogues et les choix.</li>
+    <li>Daeran a la chaîne la plus longue (41 étapes, trois fins distinctes). Wenduag en compte 26, Arueshalae 22, Sosiel 20, Camellia 20 (sans état final identifié).</li>
+  </ul>
+
+  <h2>Expérience et niveaux</h2>
+  <ul>
+    <li>Le multiplicateur d&#x27;XP dépend du type de rencontre : une quête principale rapporte 10 fois plus qu&#x27;un combat de base de même indice de difficulté.</li>
+    <li>Le combat rapporte peu : seize ennemis CR 1 comptent comme une rencontre CR 2. Le jeu récompense les quêtes plus que les combats répétés.</li>
+    <li>Le mode Legend utilise une table d&#x27;XP distincte, nettement moins coûteuse : atteindre le niveau 20 demande 200 000 XP, contre 3 600 000 sur la table standard.</li>
+  </ul>
+
+  <h2>Dons</h2>
+  <ul>
+    <li>Un don général est proposé à chaque niveau impair : 1, 3, 5, jusqu&#x27;au 19. Dix choix avant le niveau 20.</li>
+    <li>Le bassin de dons généraux compte environ 260 entrées, celui de dons de combat environ 144. Un conseil du type « prends Power Attack » puise donc dans un choix limité.</li>
+    <li>Un même don peut venir de plusieurs sources. Les archétypes retirent aussi des capacités de classe.</li>
+  </ul>
+
+  <h2>Compagnons</h2>
+  <ul>
+    <li>170 blueprints de compagnons sont marqués « story » dans le jeu, mais seule une douzaine est recrutable.</li>
+    <li>Un même compagnon existe sous plusieurs formes : versions de scène, pregens de test et variantes DLC. Il ne faut pas les compter comme compagnons distincts.</li>
+  </ul>
+
+  <h2>Mythique et archétypes</h2>
+  <ul>
+    <li>Dix voies mythiques jouables. Seuls Angel et Lich fusionnent leur grimoire avec celui de la classe mortelle ; Lich a la plus grande liste (103 sorts).</li>
+    <li>Devil n&#x27;ajoute aucun sort : sa puissance vient entièrement de ses capacités.</li>
+    <li>Un archétype applique une liste d&#x27;ajouts et de retraits de capacités à la classe de base. C&#x27;est un échange, pas un gain net.</li>
+  </ul>
+
+  <h2>Guides de la base wotrdb lus</h2>
+  <ul>
+    <li><a href="https://wotrdb.wiki/fr/guides/difficulty-settings">Difficulté (difficulty-settings)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/core-is-zero">Ennemis par difficulté (core-is-zero)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/dc-anatomy">DD des sorts (dc-anatomy)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/prerequisite-system">Prérequis des dons (prerequisite-system)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/feat-economy">Choix des dons (feat-economy)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/feature-provenance">Origine des dons (feature-provenance)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/companion-blueprints">Compagnons (companion-blueprints)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/romance-system">Romances (romance-system)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/anatomy-of-a-hit">Dégâts et attaques (anatomy-of-a-hit)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/defence-anatomy">CA et jets de sauvegarde (defence-anatomy)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/leveling">Expérience et niveaux (leveling)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/encounter-budget">Expérience des rencontres (encounter-budget)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/mythic-paths">Voies mythiques (mythic-paths)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/archetype-diffs">Archétypes (archetype-diffs)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/chargen-pipeline">Création de personnage (chargen-pipeline)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/resource-economy">Ressources de classe (resource-economy)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/ability-mass">Capacités de classe et ennemies (ability-mass)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/ability-verbs">Lecture des capacités (ability-verbs)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/spell-shape">Tailles de sorts et DD (spell-shape)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/service-windows">Emplacements de sorts et inventaire (service-windows)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/kineticist">Kinétiste (kineticist)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/buff-layer">Effets et buffs (buff-layer)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/bestiary-numbers">Immunités ennemies (bestiary-numbers)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/enemy-brains">IA ennemie (enemy-brains)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/etude-machine">Étude et progression scénaristique (etude-machine)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/world-numbers">Zones et butin (world-numbers)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/item-paths">Objets et vendeurs (item-paths)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/cooking">Cuisine (cooking)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/crusade-layer">Armées et batailles du croisade (crusade-layer)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/settlements">Colonies du croisade (settlements)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/achievement-ladder">Succès (achievement-ladder)</a></li>
+    <li><a href="https://wotrdb.wiki/fr/guides/codex">Règles et encyclopédie (codex)</a></li>
+  </ul>
+
+  <footer>Guide communautaire non officiel. Aucun lien avec Owlcat Games, Paizo ou Pathfinder. Pathfinder: Wrath of the Righteous est une marque de ses détenteurs respectifs.</footer>
+</main>
+<script src="theme.js"></script>
+</body>
+</html>

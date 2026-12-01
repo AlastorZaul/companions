@@ -1,0 +1,8 @@
+:host { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+h3 { margin-top: 6px; font-size: .9rem; }
+.field { display: inline-flex; gap: 8px; align-items: center; font-weight: 600; flex-wrap: wrap; max-width: 100%; }
+.field select { max-width: min(100%, 26em); min-width: 0; flex: 1 1 12em; }
+.field { min-width: 0; }
+.field input[type="number"] { width: 4em; }
+.field.col { display: grid; gap: 4px; width: 100%; }
+ul { margin: 0; padding-left: 18px; }

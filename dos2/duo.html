@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Duo : DOS2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="site-nav">
+  <details class="nav-group" open>
+    <summary class="nav-title">Démarrer</summary>
+    <a href="index.html">Accueil</a>
+    <a href="debutant.html">Débutant</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Builds</summary>
+    <a href="pyro.html">Pyro</a>
+    <a href="physique.html">Physique</a>
+    <a href="clerc.html">Clerc (Ecclésiastique)</a>
+    <a href="duo.html" aria-current="page">Duo</a>
+    <a href="support-loup-solitaire.html">Support loup solitaire</a>
+    <a href="builds-fextralife.html">Builds Fextralife</a>
+    <a href="archer-sanguin.html">Archer sanguin</a>
+    <a href="builds-maison.html">Builds maison</a>
+    <a href="classes.html">Classes</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Référence</summary>
+    <a href="races.html">Races</a>
+    <a href="creation-personnage.html">Création de personnage</a>
+    <a href="talents.html">Talents</a>
+    <a href="competences.html">Compétences</a>
+    <a class="spoiler-link" href="motscles.html">Mots-clés</a>
+    <a href="surfaces.html">Surfaces et états</a>
+    <a class="spoiler-link" href="personnages.html">Personnages</a>
+    <a href="loup-solitaire.html">Loup solitaire</a>
+    <a href="lexique.html">Lexique</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Équipement</summary>
+    <a class="spoiler-link" href="equipement.html">Équipement</a>
+    <a class="spoiler-link" href="uniques.html">Objets uniques</a>
+    <a href="armes-armures.html">Armes et armures</a>
+    <a href="consommables.html">Consommables</a>
+    <a href="marchands-artisanat.html">Marchands et artisanat</a>
+    <a href="arene.html">Arène</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Outils</summary>
+    <div class="tool-icons">
+      <a class="tool-icon" href="suggestions.html" title="Suggestions" aria-label="Suggestions"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2V17h6v-.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/></svg></a>
+      <a class="tool-icon" href="generateur.html" title="Générateur de builds" aria-label="Générateur de builds"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg></a>
+      <a class="tool-icon" href="verification.html" title="Vérification" aria-label="Vérification"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></a>
+      <a class="tool-icon" href="journal.html" title="Journal de test" aria-label="Journal de test"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="9" y1="7" x2="15" y2="7"/><line x1="9" y1="11" x2="15" y2="11"/><line x1="9" y1="15" x2="13" y2="15"/></svg></a>
+      <a class="tool-icon" href="calculateur.html" title="Calculateur" aria-label="Calculateur"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><line x1="16" y1="15" x2="16" y2="19"/><line x1="8" y1="19" x2="12" y2="19"/></svg></a>
+    </div>
+  </details>
+</nav>
+<main>
+
+  <h1>Duo : loup solitaire à deux</h1>
+  <p class="subtitle">Deux personnages, un seul groupe. Règles selon RPGSoluce (version PS4). Répartition des rôles : proposition, non testée.</p>
+
+  <details class="toc" open><summary>Sommaire</summary><ul><li><a href="#a-verifier-avant-de-commencer">À vérifier avant de commencer</a></li><li><a href="#repartition-suggeree">Répartition suggérée</a></li><li><a href="#competences-civiles-a-se-partager">Compétences civiles à se partager</a></li><li><a href="#conseils-pour-le-duo">Conseils pour le duo</a></li><li><a href="#limites">Limites</a></li><li><a href="#sources">Sources</a></li></ul></details>
+
+  <div class="card">
+    <p>En mode Loup solitaire, l'équipe est limitée à deux personnages et les bonus restent actifs à deux. C'est donc le format naturel pour jouer à deux : chacun contrôle un personnage. Les règles complètes sont sur la page <a href="loup-solitaire.html">Loup solitaire</a>.</p>
+  </div>
+
+  <h2 id="a-verifier-avant-de-commencer">À vérifier avant de commencer</h2>
+  <ul>
+    <li><strong>Le talent Loup solitaire</strong> doit être sur les deux personnages, sinon le mode ne s'applique pas. Il se choisit à la création, et pour le compagnon recruté au chapitre 2, dès qu'un point de talent est disponible (niveau 3).</li>
+    <li><strong>Pas de troisième membre</strong> : les bonus disparaissent dès que le groupe compte plus de deux personnages. Ne recrute donc personne d'autre.</li>
+    <li><strong>Un Érudit dans l'équipe</strong> : les mots-clés sont figés à la création, et la source recommande un Érudit pour éviter les blocages.</li>
+  </ul>
+
+  <h2 id="repartition-suggeree">Répartition suggérée</h2>
+  <p>Chacun prend un rôle complet. Les deux builds existent déjà sur le site, à adapter à la race choisie.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Rôle</th><th>Build de référence</th><th>Ce qu'il apporte</th></tr></thead>
+    <tbody>
+      <tr><td>Magie et contrôle</td><td><a href="pyro.html">Pyro Battlemage</a></td><td>Dégâts de zone, Gel et Étourdissement par Hydrosophiste ou Aérothurge, soin par vol de vie avec Nécromancien.</td></tr>
+      <tr><td>Combat au corps à corps</td><td><a href="physique.html">Battlemage physique</a></td><td>Dégâts en mêlée, armure et capacité à tenir la ligne de front.</td></tr>
+    </tbody>
+  </table></div>
+  <p>Pour un groupe plus équilibré, le <a href="clerc.html">Clerc</a> peut remplacer le battlemage physique et ajouter du soin.</p>
+
+  <h2 id="competences-civiles-a-se-partager">Compétences civiles à se partager</h2>
+  <p>Les compétences civiles ne sont pas doublées en Loup solitaire. Elles se répartissent donc entre les deux personnages.</p>
+  <ul>
+    <li><strong>Troc</strong> : à prendre sur un Humain, selon la source.</li>
+    <li><strong>Éloquence</strong> : à prendre sur un Lézard, selon la source.</li>
+    <li><strong>Maître du savoir</strong> et <strong>Adresse</strong> : à répartir selon le rôle de chacun, sans tout viser à deux.</li>
+  </ul>
+
+  <h2 id="conseils-pour-le-duo">Conseils pour le duo</h2>
+  <ul>
+    <li>Prévoir au moins un soigneur et des personnages autonomes, selon la source.</li>
+    <li>Donner à chacun plusieurs compétences de déplacement et de téléportation.</li>
+    <li>Au chapitre 4, récupérer les deux idoles de renaissance (quête « La toile du désir ») et les recharger après usage.</li>
+    <li>Se protéger des altérations d'état, surtout celles des Anéants.</li>
+    <li>Garder une réserve de parchemins et de potions, et sauvegarder souvent.</li>
+  </ul>
+
+  <h2 id="limites">Limites</h2>
+  <ul>
+    <li>La répartition des rôles et des compétences civiles est une proposition, non testée en jeu.</li>
+    <li>Les règles viennent de la version PS4 de RPGSoluce. Vérifie-les sur ta version si un détail ne correspond pas.</li>
+  </ul>
+
+  <h2 id="sources">Sources</h2>
+  <ul>
+    <li><a href="https://www.rpgsoluce.com/soluces/ps4/dos2/guides/loup-solitaire.htm">RPGSoluce : mode Loup solitaire</a></li>
+  </ul>
+
+  <footer>Guide communautaire non officiel. Aucun lien avec Larian Studios. Version PS4 de la source.</footer>
+
+</main>
+<script src="theme.js"></script>
+</body>
+</html>

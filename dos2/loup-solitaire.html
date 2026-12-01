@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mode Loup solitaire : DOS2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="site-nav">
+  <details class="nav-group" open>
+    <summary class="nav-title">Démarrer</summary>
+    <a href="index.html">Accueil</a>
+    <a href="debutant.html">Débutant</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Builds</summary>
+    <a href="pyro.html">Pyro</a>
+    <a href="physique.html">Physique</a>
+    <a href="clerc.html">Clerc (Ecclésiastique)</a>
+    <a href="duo.html">Duo</a>
+    <a href="support-loup-solitaire.html">Support loup solitaire</a>
+    <a href="builds-fextralife.html">Builds Fextralife</a>
+    <a href="archer-sanguin.html">Archer sanguin</a>
+    <a href="builds-maison.html">Builds maison</a>
+    <a href="classes.html">Classes</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Référence</summary>
+    <a href="races.html">Races</a>
+    <a href="creation-personnage.html">Création de personnage</a>
+    <a href="talents.html">Talents</a>
+    <a href="competences.html">Compétences</a>
+    <a class="spoiler-link" href="motscles.html">Mots-clés</a>
+    <a href="surfaces.html">Surfaces et états</a>
+    <a class="spoiler-link" href="personnages.html">Personnages</a>
+    <a href="loup-solitaire.html" aria-current="page">Loup solitaire</a>
+    <a href="lexique.html">Lexique</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Équipement</summary>
+    <a class="spoiler-link" href="equipement.html">Équipement</a>
+    <a class="spoiler-link" href="uniques.html">Objets uniques</a>
+    <a href="armes-armures.html">Armes et armures</a>
+    <a href="consommables.html">Consommables</a>
+    <a href="marchands-artisanat.html">Marchands et artisanat</a>
+    <a href="arene.html">Arène</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Outils</summary>
+    <div class="tool-icons">
+      <a class="tool-icon" href="suggestions.html" title="Suggestions" aria-label="Suggestions"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2V17h6v-.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/></svg></a>
+      <a class="tool-icon" href="generateur.html" title="Générateur de builds" aria-label="Générateur de builds"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg></a>
+      <a class="tool-icon" href="verification.html" title="Vérification" aria-label="Vérification"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></a>
+      <a class="tool-icon" href="journal.html" title="Journal de test" aria-label="Journal de test"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="9" y1="7" x2="15" y2="7"/><line x1="9" y1="11" x2="15" y2="11"/><line x1="9" y1="15" x2="13" y2="15"/></svg></a>
+      <a class="tool-icon" href="calculateur.html" title="Calculateur" aria-label="Calculateur"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><line x1="16" y1="15" x2="16" y2="19"/><line x1="8" y1="19" x2="12" y2="19"/></svg></a>
+    </div>
+  </details>
+</nav>
+<main>
+
+  <h1>Mode Loup solitaire</h1>
+  <p class="subtitle">Règles selon RPGSoluce (version PS4)</p>
+
+  <h2>Règles</h2>
+  <ul>
+    <li>L'équipe est limitée à deux personnages (contre quatre habituellement).</li>
+    <li>Les deux personnages doivent avoir le talent <strong>Loup solitaire</strong> pour que le mode soit effectif.</li>
+    <li>Le talent se choisit à la création du protagoniste, puis pour le compagnon recruté au chapitre 2, dès qu'un point de talent est disponible (niveau 3).</li>
+  </ul>
+
+  <h2>Bonus (solo ou à deux)</h2>
+  <ul>
+    <li>+2 au maximum de PA et +2 en récupération de PA.</li>
+    <li>+30 % de vitalité.</li>
+    <li>+60 % d'armure physique et magique.</li>
+    <li>Points d'attributs et de compétences de combat doublés, jusqu'à 40 pour les attributs et 10 pour les compétences (sauf Métamorphose).</li>
+    <li><em>Version classique :</em> les plafonds étaient plus élevés, jusqu'à 80 pour les attributs et 20 pour les compétences, selon le wiki Fextralife. Les chiffres ci-dessus sont ceux de la Definitive Edition.</li>
+    <li>Ces bonus sont suspendus dès que le groupe compte plus de deux membres.</li>
+  </ul>
+
+  <h2>Inconvénients</h2>
+  <ul>
+    <li>Les compétences civiles ne sont pas doublées. Troc, Éloquence, Maître du savoir et Adresse sont donc difficiles à développer ensemble.</li>
+    <li>Les mots-clés sont fixés à la création et impossibles à modifier en cours de partie. Les mercenaires n'en ont pas.</li>
+    <li>Exception au chapitre 5 : un échange entre deux mots-clés est possible, mais irréversible.</li>
+    <li>Il est recommandé d'avoir un Érudit dans l'équipe pour éviter les blocages.</li>
+  </ul>
+
+  <h2>Conseils</h2>
+  <ul>
+    <li>Adapte les compétences civiles à la race : Troc pour un Humain, Éloquence pour un Lézard, et tiens-t'en.</li>
+    <li>Combine un magicien et un combattant à l'arme pour répartir les rôles et les résistances.</li>
+    <li>Hydrosophiste et Aérothurge contrôlent efficacement les ennemis (Gel, Étourdissement). Nécromancien aide à se soigner par vol de vie.</li>
+    <li>Donne à chaque personnage plusieurs compétences de déplacement et de téléportation.</li>
+    <li>Prévois au moins un soigneur et des personnages autonomes.</li>
+    <li>Chapitre 4 : récupère les deux idoles de renaissance (quête « La toile du désir ») et recharge-les après usage.</li>
+    <li>Protège-toi des altérations d'état, surtout celles des Anéants, qui peuvent faire tomber le groupe.</li>
+    <li>Place les attaquants à distance en hauteur et évite de regrouper les personnages.</li>
+    <li>Garde une réserve de parchemins et de potions, et sauvegarde souvent.</li>
+  </ul>
+
+  <h2>Source</h2>
+  <ul>
+    <li><a href="https://www.rpgsoluce.com/soluces/ps4/dos2/guides/loupsolitaire.htm">RPGSoluce : mode Loup solitaire</a></li>
+  </ul>
+
+  <footer>Guide communautaire non officiel. Aucun lien avec Larian Studios. Version PS4 de la source.</footer>
+</main>
+<script src="theme.js"></script>
+</body>
+</html>

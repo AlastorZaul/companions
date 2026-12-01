@@ -1,0 +1,10 @@
+:host { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+.stats { gap: 18px; }
+table.eq { table-layout: fixed; }
+table.eq select { font-size: .82rem; padding: 3px 2px; }
+table.eq input[type="number"] { width: 3.5em; }
+table.eq th:nth-child(1) { width: 15%; }
+table.eq th:nth-child(2) { width: 10%; }
+table.eq th:nth-child(8) { width: 7%; }
+@media (max-width: 760px) { table.eq { table-layout: auto; } }
+ul { margin: 0; padding-left: 18px; }

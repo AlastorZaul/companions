@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pyro Battlemage : DOS2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="site-nav">
+  <details class="nav-group" open>
+    <summary class="nav-title">Démarrer</summary>
+    <a href="index.html">Accueil</a>
+    <a href="debutant.html">Débutant</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Builds</summary>
+    <a href="pyro.html" aria-current="page">Pyro</a>
+    <a href="physique.html">Physique</a>
+    <a href="clerc.html">Clerc (Ecclésiastique)</a>
+    <a href="duo.html">Duo</a>
+    <a href="support-loup-solitaire.html">Support loup solitaire</a>
+    <a href="builds-fextralife.html">Builds Fextralife</a>
+    <a href="archer-sanguin.html">Archer sanguin</a>
+    <a href="builds-maison.html">Builds maison</a>
+    <a href="classes.html">Classes</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Référence</summary>
+    <a href="races.html">Races</a>
+    <a href="creation-personnage.html">Création de personnage</a>
+    <a href="talents.html">Talents</a>
+    <a href="competences.html">Compétences</a>
+    <a class="spoiler-link" href="motscles.html">Mots-clés</a>
+    <a href="surfaces.html">Surfaces et états</a>
+    <a class="spoiler-link" href="personnages.html">Personnages</a>
+    <a href="loup-solitaire.html">Loup solitaire</a>
+    <a href="lexique.html">Lexique</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Équipement</summary>
+    <a class="spoiler-link" href="equipement.html">Équipement</a>
+    <a class="spoiler-link" href="uniques.html">Objets uniques</a>
+    <a href="armes-armures.html">Armes et armures</a>
+    <a href="consommables.html">Consommables</a>
+    <a href="marchands-artisanat.html">Marchands et artisanat</a>
+    <a href="arene.html">Arène</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Outils</summary>
+    <div class="tool-icons">
+      <a class="tool-icon" href="suggestions.html" title="Suggestions" aria-label="Suggestions"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2V17h6v-.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/></svg></a>
+      <a class="tool-icon" href="generateur.html" title="Générateur de builds" aria-label="Générateur de builds"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg></a>
+      <a class="tool-icon" href="verification.html" title="Vérification" aria-label="Vérification"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></a>
+      <a class="tool-icon" href="journal.html" title="Journal de test" aria-label="Journal de test"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="9" y1="7" x2="15" y2="7"/><line x1="9" y1="11" x2="15" y2="11"/><line x1="9" y1="15" x2="13" y2="15"/></svg></a>
+      <a class="tool-icon" href="calculateur.html" title="Calculateur" aria-label="Calculateur"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><line x1="16" y1="15" x2="16" y2="19"/><line x1="8" y1="19" x2="12" y2="19"/></svg></a>
+    </div>
+  </details>
+</nav>
+<main>
+
+  <h1>Pyro Battlemage</h1>
+  <p class="subtitle">Divinity: Original Sin 2 · Solo · Difficulté Classique</p>
+
+  <details class="toc" open><summary>Sommaire</summary><ul><li><a href="#principe">Principe</a></li><li><a href="#race-et-attributs">Race et attributs</a></li><li><a href="#competences-cles">Compétences clés</a></li><li><a href="#talents-recommandes">Talents recommandés</a></li><li><a href="#plan-de-base-par-niveau">Plan de base par niveau</a></li><li><a href="#equipement">Équipement</a></li><li><a href="#combat">Combat</a></li><li><a href="#sources">Sources</a></li></ul></details>
+
+  <div class="card warning">
+    <strong>Avertissement.</strong> Ce guide repose sur des guides communautaires et sur le wiki de DOS2. Les noms de compétences, les paliers de niveau et les valeurs peuvent changer selon la version et les patchs. Vérifie chaque point en jeu.
+  </div>
+
+  <h2 id="principe">Principe</h2>
+  <p>
+    Ce build privilégie la magie. L'Intelligence sert d'attribut principal, la Pyrokinésie
+    fournit les dégâts de feu, et la Art de la guerre donne un bonus aux attaques physiques.
+  </p>
+
+  <h2 id="race-et-attributs">Race et attributs</h2>
+  <ul>
+    <li><strong>Race :</strong> Lézard. Le preset « Pryo Battlemage » l'utilise.</li>
+    <li><strong>Attribut principal :</strong> Intelligence.</li>
+    <li><strong>Attribut secondaire :</strong> Force, en petite quantité, pour porter l'équipement.</li>
+    <li><strong>Vitalité :</strong> Constitution si tu tiens la ligne avec un bouclier.</li>
+  </ul>
+
+  <h2 id="competences-cles">Compétences clés</h2>
+  <ul>
+    <li><strong>Pyrokinésie :</strong> monter à 10 points. Boule de feu (Fireball) et Fouet de feu (Fire Whip) sont de niveau 2 dans l'école, selon RPGSoluce.</li>
+    <li><strong>Art de la guerre :</strong> 2 à 3 points pour débloquer les compétences de mêlée. Tourbillon (Whirlwind) est de niveau 2.</li>
+    <li><strong>Polymorph :</strong> pour les attributs supplémentaires une fois la Pyrokinésie au maximum.</li>
+  </ul>
+
+  <h2 id="talents-recommandes">Talents recommandés</h2>
+  <p>Ces talents viennent du preset. Les effets ci-dessous sont ceux de RPGSoluce, en français :</p>
+  <ul>
+    <li><strong>Démon :</strong> +15 % de résistance au feu, -15 % de résistance à l'eau. Requiert Pyrokinésie 1 ; incompatible avec Complètement givré.</li>
+    <li><strong>Affinité élémentaire :</strong> réduit de 1 PA le coût d'un sort lancé sur une surface du même élément.</li>
+    <li><strong>Santé de fer (Picture of Health) :</strong> +3 % de vitalité par point en Art de la guerre. Requiert Art de la guerre 1.</li>
+  </ul>
+  <p>Talents conseillés par Fextralife, à valider en jeu. Ils ne figurent pas dans le preset et leurs niveaux d'obtention ne sont pas donnés :</p>
+  <ul>
+    <li><strong>Bourreau (Executioner) :</strong> +2 PA après un coup fatal. Art de la guerre 1 ; incompatible avec Pion. Fextralife le place en 2e ou 3e position, après l'Affinité élémentaire.</li>
+    <li><strong>Sortilège sauvage (Savage Sortilege) :</strong> les compétences magiques ont les mêmes chances de critique que les attaques normales. Utile une fois le taux de critique élevé grâce à l'équipement, en 3e ou 4e position.</li>
+    <li><strong>Tortionnaire (Torturer) :</strong> certains états causés ignorent les armures et durent un tour de plus. Fextralife le place avant Démon, qui reste l'alternative si on ne le prend pas.</li>
+    <li><strong>Opportuniste (Opportunist) :</strong> permet d'effectuer des attaques d'opportunité. Adapté au bâton, à combiner avec Plongeon du phénix pour atterrir près des cibles.</li>
+    <li><strong>Far Out Man :</strong> étend la portée, surtout utile pour les compétences de zone.</li>
+  </ul>
+
+  <h2 id="plan-de-base-par-niveau">Plan de base par niveau</h2>
+  <div class="card warning">
+    Ce tableau suit les règles de progression. Ce ne sont pas des valeurs vérifiées : il sert de point de départ à valider en jeu.
+  </div>
+  <div class="table-wrap"><table>
+    <thead>
+      <tr><th>Niveaux</th><th>Attributs</th><th>Compétences</th><th>Talents</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>1</td><td>2 Int, 1 Force</td><td>Pyrokinésie 1, Art de la guerre 1</td><td>1 (Démon)</td></tr>
+      <tr><td>2</td><td>2 Int</td><td>Art de la guerre 2</td><td>—</td></tr>
+      <tr><td>3</td><td>2 Int</td><td>Pyrokinésie 2</td><td>1 (Affinité élémentaire)</td></tr>
+      <tr><td>4 à 8</td><td>2 Int par niveau</td><td>Pyrokinésie jusqu'à 5 ; Art de la guerre 3 ; le reste en deux mains</td><td>Santé de fer vers le niveau 8</td></tr>
+      <tr><td>9 à 13</td><td>2 Int par niveau</td><td>Pyrokinésie jusqu'à 10</td><td>Talent au niveau 13</td></tr>
+      <tr><td>14 et plus</td><td>2 Int par niveau ; Polymorph pour les attributs restants</td><td>Polymorph et compétences de confort</td><td>Talents selon les paliers</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="equipement">Équipement</h2>
+  <ul>
+    <li><strong>Arme :</strong> bâton d'Intelligence.</li>
+    <li><strong>Armure :</strong> résistance au feu.</li>
+    <li><strong>Accessoires :</strong> anneau ou amulette d'Intelligence.</li>
+  </ul>
+
+  <h2 id="combat">Combat</h2>
+  <ul>
+    <li>Ouvre avec la Pyrokinésie pour appliquer la brûlure et enflammer la zone.</li>
+    <li>Passe au corps à corps : les attaques de mêlée infligent des dégâts de feu bonus aux ennemis en feu.</li>
+    <li>Garde une distance de sécurité. Ce build n'est pas un tank.</li>
+    <li>Soigne-toi tôt : tes sorts de feu te blessent aussi si tu te places mal dans les flammes.</li>
+  </ul>
+
+  <h2 id="sources">Sources</h2>
+  <ul>
+    <li><a href="https://divinity.fandom.com/wiki/Battlemage_(Original_Sin_2)">Wiki DOS2 Fandom : Battlemage</a></li>
+    <li><a href="https://divinity.fandom.com/wiki/Original_Sin_2_Pyrokinetic">Wiki DOS2 Fandom : Pyrokinésie</a></li>
+    <li><a href="https://fextralife.com/divinity-original-sin-2-builds-battlemage/">Fextralife : builds Battlemage</a></li>
+    <li><a href="https://www.gamesradar.com/divinity-original-sin-2-builds">GamesRadar+ : builds DOS2</a></li>
+    <li><a href="https://steamcommunity.com/app/435150/discussions/0/1495615865228225848">Discussion Steam : points par niveau</a></li>
+  </ul>
+
+  <footer>Guide communautaire non officiel. Aucun lien avec Larian Studios.</footer>
+</main>
+<script src="theme.js"></script>
+</body>
+</html>

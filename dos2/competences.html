@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compétences : DOS2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="site-nav">
+  <details class="nav-group" open>
+    <summary class="nav-title">Démarrer</summary>
+    <a href="index.html">Accueil</a>
+    <a href="debutant.html">Débutant</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Builds</summary>
+    <a href="pyro.html">Pyro</a>
+    <a href="physique.html">Physique</a>
+    <a href="clerc.html">Clerc (Ecclésiastique)</a>
+    <a href="duo.html">Duo</a>
+    <a href="support-loup-solitaire.html">Support loup solitaire</a>
+    <a href="builds-fextralife.html">Builds Fextralife</a>
+    <a href="archer-sanguin.html">Archer sanguin</a>
+    <a href="builds-maison.html">Builds maison</a>
+    <a href="classes.html">Classes</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Référence</summary>
+    <a href="races.html">Races</a>
+    <a href="creation-personnage.html">Création de personnage</a>
+    <a href="talents.html">Talents</a>
+    <a href="competences.html" aria-current="page">Compétences</a>
+    <a class="spoiler-link" href="motscles.html">Mots-clés</a>
+    <a href="surfaces.html">Surfaces et états</a>
+    <a class="spoiler-link" href="personnages.html">Personnages</a>
+    <a href="loup-solitaire.html">Loup solitaire</a>
+    <a href="lexique.html">Lexique</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Équipement</summary>
+    <a class="spoiler-link" href="equipement.html">Équipement</a>
+    <a class="spoiler-link" href="uniques.html">Objets uniques</a>
+    <a href="armes-armures.html">Armes et armures</a>
+    <a href="consommables.html">Consommables</a>
+    <a href="marchands-artisanat.html">Marchands et artisanat</a>
+    <a href="arene.html">Arène</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Outils</summary>
+    <div class="tool-icons">
+      <a class="tool-icon" href="suggestions.html" title="Suggestions" aria-label="Suggestions"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2V17h6v-.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/></svg></a>
+      <a class="tool-icon" href="generateur.html" title="Générateur de builds" aria-label="Générateur de builds"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg></a>
+      <a class="tool-icon" href="verification.html" title="Vérification" aria-label="Vérification"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></a>
+      <a class="tool-icon" href="journal.html" title="Journal de test" aria-label="Journal de test"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="9" y1="7" x2="15" y2="7"/><line x1="9" y1="11" x2="15" y2="11"/><line x1="9" y1="15" x2="13" y2="15"/></svg></a>
+      <a class="tool-icon" href="calculateur.html" title="Calculateur" aria-label="Calculateur"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><line x1="16" y1="15" x2="16" y2="19"/><line x1="8" y1="19" x2="12" y2="19"/></svg></a>
+    </div>
+  </details>
+</nav>
+<main>
+
+  <h1>Compétences</h1>
+  <p class="subtitle">Par école. Selon RPGSoluce (version PS4). Niveau = niveau de la compétence ; PA = points d'action ; PS = points de source ; Mém. = emplacements de mémoire ; Rech. = temps de recharge en tours.</p>
+
+  <details class="toc" open><summary>Sommaire</summary><ul><li><a href="#art-de-la-guerre">Art de la guerre</a></li><li><a href="#pyrokinesie">Pyrokinésie</a></li><li><a href="#hydrosophiste">Hydrosophiste</a></li><li><a href="#necromancien">Nécromancien</a></li><li><a href="#chasseur">Chasseur</a></li><li><a href="#fripouille">Fripouille</a></li><li><a href="#aerothurge">Aérothurge</a></li><li><a href="#geomancien">Géomancien</a></li><li><a href="#invocation">Invocation</a></li><li><a href="#metamorphose">Métamorphose</a></li><li><a href="#sourcellerie">Sourcellerie</a></li><li><a href="#competences-speciales">Compétences spéciales</a></li><li><a href="#source">Source</a></li></ul></details>
+
+  <div class="card warning">
+    Les niveaux sont indiqués en chiffres dans la source, sans les noms novice, adepte, maître ou expert. Certaines pages n'indiquent pas de niveau : la colonne reste vide dans ce cas.
+  </div>
+
+  <h2 id="art-de-la-guerre">Art de la guerre</h2>
+  <p>Toutes les attaques de cette école exigent une arme de mêlée en main principale.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Compétence</th><th>Niv.</th><th>PA</th><th>Effet</th></tr></thead>
+    <tbody>
+      <tr><td>Bouclier de rebond</td><td>1</td><td>2</td><td>Lance le bouclier sur un ennemi, dégâts physiques qui peuvent rebondir. Requiert un bouclier.</td></tr>
+      <tr><td>Bélier</td><td>1</td><td>2</td><td>Charge en ligne droite, dégâts physiques et Renversement.</td></tr>
+      <tr><td>Coup handicapant</td><td>1</td><td>2</td><td>Grand balayage qui estropie la cible et les personnages proches.</td></tr>
+      <tr><td>Piétinement guerrier</td><td>1</td><td>2</td><td>Renverse les ennemis devant soi. Retire les surfaces et nuages non maudits.</td></tr>
+      <tr><td>Attaque éclair</td><td>2</td><td>2</td><td>Frappe jusqu'à 2 cibles aléatoires dans un rayon de 10 m.</td></tr>
+      <tr><td>Barrière de détournement</td><td>2</td><td>2</td><td>Renvoie les projectiles qui vous touchent et accorde de l'armure physique. Requiert un bouclier.</td></tr>
+      <tr><td>Enragement</td><td>2</td><td>2</td><td>Allié enragé : coups critiques garantis, mais réduit au silence.</td></tr>
+      <tr><td>Piqué du phénix</td><td>2</td><td>1</td><td>Bondit vers la cible et crée une surface de feu.</td></tr>
+      <tr><td>Provocation</td><td>2</td><td>2</td><td>Force les ennemis autour de soi à vous attaquer.</td></tr>
+      <tr><td>Tourbillon</td><td>2</td><td>2</td><td>Dégâts physiques aux ennemis autour de soi.</td></tr>
+      <tr><td>Défi</td><td>3</td><td>0</td><td>Marque une cible : si elle meurt dans les 2 tours, vous gagnez soins et bonus ; sinon, elle reçoit les bonus.</td></tr>
+      <tr><td>Ange gardien</td><td>3</td><td>2</td><td>Redirige 50 % des dégâts subis par vos alliés au corps à corps vers vous.</td></tr>
+      <tr><td>Au cœur de la mêlée</td><td>3</td><td>2 + 1 PS</td><td>+10 % de dégâts par totem ou personnage proche (vous inclus).</td></tr>
+      <tr><td>Assaut</td><td>3</td><td>4 + 2 PS</td><td>Cinq attaques rapides, dégâts physiques chacune.</td></tr>
+      <tr><td>Surpuissance</td><td>5</td><td>2 + 3 PS</td><td>Détruit l'armure physique de l'adversaire si la vôtre est supérieure. Peut appliquer Renversement.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="pyrokinesie">Pyrokinésie</h2>
+  <p>Toutes ces compétences demandent 1 emplacement de mémoire sauf indication contraire.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Compétence</th><th>Niv.</th><th>PA</th><th>Mém.</th><th>Effet</th></tr></thead>
+    <tbody>
+      <tr><td>Combustion</td><td>1</td><td>1</td><td>1</td><td>Enflamme les ennemis autour du lanceur. Rech. 2.</td></tr>
+      <tr><td>Dagues brûlantes</td><td>1</td><td>2</td><td>1</td><td>Trois dagues, chacune créant une surface de feu. Rech. 3.</td></tr>
+      <tr><td>Hâte</td><td>1</td><td>1</td><td>1</td><td>+2 m de déplacement par PA, +1 PA par tour ; retire Lenteur et Handicap.</td></tr>
+      <tr><td>Tranquillité d'esprit</td><td>1</td><td>1</td><td>1</td><td>Lucidité (+3 Force, Dextérité, Intelligence ; +6 Perception) et retire plusieurs altérations mentales.</td></tr>
+      <tr><td>Boule de feu</td><td>2</td><td>2</td><td>1</td><td>Sphère qui explose en dégâts de feu. Rech. 4.</td></tr>
+      <tr><td>Combustion spontanée</td><td>2</td><td>2</td><td>1</td><td>Dégâts amplifiés si la cible subit Brûlure ou Nécroflammes (états retirés).</td></tr>
+      <tr><td>Fouet de feu</td><td>2</td><td>3</td><td>1</td><td>Longue portée : dégâts de feu, Cécité et Brûlure.</td></tr>
+      <tr><td>Langues de feu</td><td>2</td><td>1</td><td>1</td><td>Protège le lanceur en attaquant les ennemis qui approchent.</td></tr>
+      <tr><td>Rayon de lumière destructeur</td><td>2</td><td>3</td><td>1</td><td>Ligne de chaleur intense, dégâts de feu et nuages de feu.</td></tr>
+      <tr><td>Supernova</td><td>2</td><td>3</td><td>1</td><td>Explosion autour du lanceur créant des surfaces de feu.</td></tr>
+      <tr><td>Brandon</td><td>3</td><td>1</td><td>1</td><td>Aura qui ajoute des dégâts de feu aux attaques des alliés proches.</td></tr>
+      <tr><td>Crescendo des flammes</td><td>3</td><td>1</td><td>1</td><td>Maudit la cible, qui explose après un tour ou à sa mort.</td></tr>
+      <tr><td>Invocation de limace de feu</td><td>3</td><td>1 + 1 PS</td><td>2</td><td>Invoque une limace qui crée des surfaces de feu.</td></tr>
+      <tr><td>Épidémie de feu</td><td>3</td><td>3 + 2 PS</td><td>2</td><td>Flamme maudite qui se scinde jusqu'à 5 fois.</td></tr>
+      <tr><td>Pluie de météores</td><td>5</td><td>4 + 3 PS</td><td>3</td><td>25 boules de feu sur la zone, dégâts de feu chacune.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="hydrosophiste">Hydrosophiste</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Compétence</th><th>Niv.</th><th>PA</th><th>Mém.</th><th>Effet</th></tr></thead>
+    <tbody>
+      <tr><td>Armure de givre</td><td>1</td><td>1</td><td>1</td><td>Armure magique et retire plusieurs altérations (Brûlure, Empoisonnement, Gel, Pétrification, etc.).</td></tr>
+      <tr><td>Pluie</td><td>1</td><td>1</td><td>1</td><td>Éteint les flammes, crée une surface d'eau, applique Humidité.</td></tr>
+      <tr><td>Pluie de grêlons</td><td>1</td><td>3</td><td>1</td><td>Dégâts d'eau et de gel, surfaces gelées à l'impact.</td></tr>
+      <tr><td>Restauration</td><td>1</td><td>1</td><td>1</td><td>Soigne la cible et retire Empoisonnement et Hémorragie.</td></tr>
+      <tr><td>Éventail de glace</td><td>2</td><td>3</td><td>1</td><td>Trois positions visées, dégâts d'eau et Coup de froid.</td></tr>
+      <tr><td>Froid apaisant</td><td>2</td><td>1</td><td>1</td><td>Armure magique aux alliés autour du lanceur.</td></tr>
+      <tr><td>Refroidissement climatique</td><td>2</td><td>1</td><td>1</td><td>Coup de froid et dégâts d'eau aux ennemis proches.</td></tr>
+      <tr><td>Rituel de guérison</td><td>2</td><td>2</td><td>1</td><td>Soigne une cible, puis la vague se propage aux alliés proches.</td></tr>
+      <tr><td>Souffle hivernal</td><td>2</td><td>2</td><td>1</td><td>Dégâts d'eau et Coup de froid dans la zone.</td></tr>
+      <tr><td>Stase cryogénique</td><td>2</td><td>2</td><td>1</td><td>Cryogénise un allié : immunisé aux dégâts et soigné, mais inactif.</td></tr>
+      <tr><td>Brise-glace</td><td>3</td><td>1</td><td>1</td><td>Transforme les zones gelées en flaques, avec dégâts d'eau et Coup de froid.</td></tr>
+      <tr><td>Gel en profondeur</td><td>3</td><td>4</td><td>1</td><td>Les ennemis gelés sous 10 % de PV meurent instantanément.</td></tr>
+      <tr><td>Couture arcanique</td><td>3</td><td>3 + 1 PS</td><td>2</td><td>Restaure toute l'armure magique et retire de nombreuses altérations.</td></tr>
+      <tr><td>Lance de vapeur</td><td>3</td><td>2 + 2 PS</td><td>2</td><td>Colonne de vapeur qui soigne les alliés et retire Brûlure, Nécroflammes, Maladie.</td></tr>
+      <tr><td>Blizzard</td><td>5</td><td>4 + 3 PS</td><td>3</td><td>20 éclats de glace sur une zone de 15 m.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="necromancien">Nécromancien</h2>
+  <p>Ces compétences sont basées sur l'Intelligence et infligent des dégâts physiques.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Compétence</th><th>Niv.</th><th>PA</th><th>Mém.</th><th>Effet</th></tr></thead>
+    <tbody>
+      <tr><td>Nuée de moustiques</td><td>1</td><td>2</td><td>1</td><td>Moustiques géants : dégâts et soins pour vous.</td></tr>
+      <tr><td>Putréfaction</td><td>1</td><td>2</td><td>1</td><td>Les soins et potions reçus par la cible lui infligent des dégâts.</td></tr>
+      <tr><td>Réveil de cadavre boursouflé</td><td>1</td><td>1</td><td>1</td><td>Anime un cadavre qui combat pour vous et peut exploser.</td></tr>
+      <tr><td>Vampirisme</td><td>1</td><td>1</td><td>1</td><td>Absorbe le sang autour de la cible pour se soigner.</td></tr>
+      <tr><td>Cage d'ossements</td><td>2</td><td>1</td><td>1</td><td>Armure physique, augmentée par cadavre proche.</td></tr>
+      <tr><td>Chaînes de douleur</td><td>2</td><td>1</td><td>1</td><td>La cible subit les dégâts qui vous sont infligés.</td></tr>
+      <tr><td>Désir de mort</td><td>2</td><td>2</td><td>1</td><td>Bonus aux dégâts égal au pourcentage de vitalité perdue par la cible.</td></tr>
+      <tr><td>Infection</td><td>2</td><td>3</td><td>1</td><td>Maladie contagieuse qui réduit Constitution et dégâts des malades.</td></tr>
+      <tr><td>Réveil de veuve des ossements</td><td>2</td><td>2</td><td>1</td><td>Tas d'ossements qui absorbe les cadavres pour regagner de la vitalité.</td></tr>
+      <tr><td>Trompe-la-mort</td><td>2</td><td>3</td><td>1</td><td>Pendant 2 tours, la vitalité de la cible ne descend pas sous 1.</td></tr>
+      <tr><td>Regard intimidant</td><td>3</td><td>2</td><td>1</td><td>Détruit l'armure magique et réduit au silence les ennemis du cône.</td></tr>
+      <tr><td>Rite funéraire</td><td>3</td><td>3</td><td>1</td><td>Sacrifice pour ressusciter un allié à vitalité maximale. Une fois par combat.</td></tr>
+      <tr><td>Linceul noir</td><td>3</td><td>1 + 1 PS</td><td>2</td><td>Nuage maudit : Suffocation et Cécité.</td></tr>
+      <tr><td>Étreinte de l'affamé</td><td>3</td><td>2 + 2 PS</td><td>2</td><td>Bras de morts-vivants sur les surfaces de sang : dégâts et Handicap.</td></tr>
+      <tr><td>Totems du nécromancien</td><td>5</td><td>2 + 3 PS</td><td>3</td><td>Totems d'os près des ennemis qui attaquent à distance.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="chasseur">Chasseur</h2>
+  <p>Les attaques de cette école exigent un arc ou une arbalète en main principale.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Compétence</th><th>Niv.</th><th>PA</th><th>Mém.</th><th>Effet</th></tr></thead>
+    <tbody>
+      <tr><td>Clouage</td><td>1</td><td>3</td><td>1</td><td>Dégâts physiques et Handicap.</td></tr>
+      <tr><td>Pointes de flèches élémentaires</td><td>1</td><td>1</td><td>1</td><td>Ajoute les dégâts élémentaires de la surface ciblée à vos attaques à distance.</td></tr>
+      <tr><td>Premiers secours</td><td>1</td><td>1</td><td>1</td><td>Soigne et retire plusieurs altérations (Handicap, Cécité, Brûlure, Maladie).</td></tr>
+      <tr><td>Ricochet</td><td>1</td><td>2</td><td>1</td><td>Flèche qui rebondit jusqu'à deux fois sur des cibles proches.</td></tr>
+      <tr><td>Barrage</td><td>2</td><td>3</td><td>1</td><td>Trois flèches, chacune sur une cible différente.</td></tr>
+      <tr><td>Croc de tireur d'élite</td><td>2</td><td>2</td><td>1</td><td>Flèche qui traverse les ennemis en ignorant leur armure.</td></tr>
+      <tr><td>Repli stratégique</td><td>2</td><td>1</td><td>1</td><td>Accorde Hâte et vous téléporte au point visé.</td></tr>
+      <tr><td>Tir balistique</td><td>2</td><td>2</td><td>1</td><td>Bonus de 5 % de dégâts par mètre de distance.</td></tr>
+      <tr><td>Tir dans le ciel</td><td>2</td><td>2</td><td>1</td><td>Saut avant le tir, avec un bonus de dégâts.</td></tr>
+      <tr><td>Tir réflexe</td><td>2</td><td>2</td><td>1</td><td>Tire sur les trois premiers ennemis entrant dans une zone circulaire.</td></tr>
+      <tr><td>Poussière scintillante</td><td>3</td><td>1</td><td>1</td><td>Marque la cible : esquive réduite, pas d'invisibilité.</td></tr>
+      <tr><td>Assassinat</td><td>3</td><td>3</td><td>1</td><td>Attaque précise, bonus de 50 % en mode furtif.</td></tr>
+      <tr><td>Volée de flèches</td><td>3</td><td>2 + 1 PS</td><td>2</td><td>15 flèches dans un arc de 60 degrés.</td></tr>
+      <tr><td>Double vue</td><td>3</td><td>1 + 1 PS</td><td>2</td><td>+4 m de portée pour vos compétences et attaques à distance.</td></tr>
+      <tr><td>Tempête de flèches</td><td>5</td><td>3 + 3 PS</td><td>3</td><td>15 flèches sur une zone ciblée.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="fripouille">Fripouille</h2>
+  <p>Les compétences d'attaque demandent une dague en main principale, sauf Adrénaline, Chloroforme, Jeux d'ombres et Jouet mécanique.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Compétence</th><th>Niv.</th><th>PA</th><th>Mém.</th><th>Effet</th></tr></thead>
+    <tbody>
+      <tr><td>Adrénaline</td><td>1</td><td>0</td><td>1</td><td>Gagne 2 PA immédiatement, puis en perd autant au tour suivant.</td></tr>
+      <tr><td>Chloroforme</td><td>1</td><td>1</td><td>1</td><td>Détruit l'armure magique puis tente d'infliger Sommeil.</td></tr>
+      <tr><td>Contrecoup</td><td>1</td><td>1</td><td>1</td><td>Saute par-dessus l'ennemi et l'attaque dans le dos. Dague requise.</td></tr>
+      <tr><td>Couteau de lancer</td><td>1</td><td>2</td><td>1</td><td>Dégâts physiques, permet les attaques sournoises. Dague requise.</td></tr>
+      <tr><td>Bras de Morphée</td><td>2</td><td>2</td><td>1</td><td>Dégâts physiques et Atrophie. Dague requise.</td></tr>
+      <tr><td>Couteau à dents</td><td>2</td><td>2</td><td>1</td><td>Dégâts perforants qui percent l'armure, Hémorragie si besoin. Dague requise.</td></tr>
+      <tr><td>Jeux d'ombres</td><td>2</td><td>1</td><td>1</td><td>Téléportation en restant furtif.</td></tr>
+      <tr><td>Lame corrompue</td><td>2</td><td>3</td><td>1</td><td>Dégâts physiques avec Putréfaction et Maladie. Dague requise.</td></tr>
+      <tr><td>Muselage</td><td>2</td><td>2</td><td>1</td><td>Détruit l'armure magique et réduit au silence. Dague requise.</td></tr>
+      <tr><td>Rupture des tendons</td><td>2</td><td>2</td><td>1</td><td>Dégâts perforants si la cible tente de bouger. Dague requise.</td></tr>
+      <tr><td>Jouet mécanique</td><td>3</td><td>2</td><td>1</td><td>Bombardier mécanique qui peut exploser en feu.</td></tr>
+      <tr><td>Cruauté terrifiante</td><td>3</td><td>3</td><td>1</td><td>Dégâts physiques, Hémorragie et Terreur. Dague requise.</td></tr>
+      <tr><td>Éventail de poignards</td><td>3</td><td>3 + 1 PS</td><td>2</td><td>Une dague sur chaque ennemi autour de soi. Dague requise.</td></tr>
+      <tr><td>Toutes lames dehors</td><td>3</td><td>4 + 2 PS</td><td>2</td><td>Cinq coups physiques. Dague requise.</td></tr>
+      <tr><td>Coup de grâce</td><td>5</td><td>2 + 3 PS</td><td>3</td><td>Tue instantanément une cible sous 20 % de sa vitalité max (une fois par combat). Dague requise.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="aerothurge">Aérothurge</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Compétence</th><th>Niv.</th><th>PA</th><th>Effet</th></tr></thead>
+    <tbody>
+      <tr><td>Décharge électrique</td><td>1</td><td>2</td><td>Dégâts d'air et état de choc.</td></tr>
+      <tr><td>Rayonnement aveuglant</td><td>1</td><td>2</td><td>Blesse les ennemis proches, puis aveugle dans un rayon de 5 m.</td></tr>
+      <tr><td>Toucher électrique</td><td>1</td><td>2</td><td>État de choc et dégâts d'air à une cible à portée de main.</td></tr>
+      <tr><td>Vent favorable</td><td>1</td><td>1</td><td>+1,5 m de vitesse de déplacement pour vous et vos alliés proches.</td></tr>
+      <tr><td>Éclair hébétant</td><td>2</td><td>3</td><td>Foudre sur une zone : dégâts d'air et état de choc.</td></tr>
+      <tr><td>Évitement surnaturel</td><td>2</td><td>1</td><td>+90 % d'esquive et +20 % de vitesse pour la cible.</td></tr>
+      <tr><td>Permutation du vide</td><td>2</td><td>1</td><td>Échange la place de deux personnages.</td></tr>
+      <tr><td>Téléportation d'objets inanimés</td><td>2</td><td>1</td><td>Envoie les objets ramassables de la zone dans l'inventaire.</td></tr>
+      <tr><td>Pointe sous pression</td><td>2</td><td>1</td><td>Condense les nuages, dégâts d'air, éteint les flammes.</td></tr>
+      <tr><td>Téléportation</td><td>2</td><td>2</td><td>Téléporte un objet ou un personnage au point choisi.</td></tr>
+      <tr><td>Tornade</td><td>3</td><td>2</td><td>Traverse le champ de bataille, supprime les surfaces, dissipe Invisibilité, Brûlure et Lenteur.</td></tr>
+      <tr><td>Superconducteur</td><td>3</td><td>3</td><td>Étincelles sur les ennemis de la zone : dégâts d'air et état de choc.</td></tr>
+      <tr><td>Électrocution en chaîne</td><td>3</td><td>3 + 1 PS</td><td>Un éclair se divise jusqu'à 8 fois dans un rayon de 8 m.</td></tr>
+      <tr><td>Circuit fermé</td><td>3</td><td>2 + 2 PS</td><td>Dégâts d'air et nuages maudits statiques autour du sort.</td></tr>
+      <tr><td>Orage</td><td>5</td><td>4 + 3 PS</td><td>Multiples éclairs sur la zone.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="geomancien">Géomancien</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Compétence</th><th>Niv.</th><th>PA</th><th>Effet</th></tr></thead>
+    <tbody>
+      <tr><td>Contamination</td><td>1</td><td>1</td><td>Dégâts de poison aux ennemis proches. Transforme eau et sang en poison.</td></tr>
+      <tr><td>Fléchette empoisonnée</td><td>1</td><td>2</td><td>Projectile empoisonné et flaque de poison.</td></tr>
+      <tr><td>Fortification</td><td>1</td><td>1</td><td>Armure physique et retire plusieurs altérations.</td></tr>
+      <tr><td>Frappe fossile</td><td>1</td><td>2</td><td>Rocher rempli de pétrole : dégâts de terre et surface de pétrole.</td></tr>
+      <tr><td>Armure réactive</td><td>2</td><td>2</td><td>Dégâts physiques proportionnels à votre armure, sur toute la zone, vous compris.</td></tr>
+      <tr><td>Empalement</td><td>2</td><td>2</td><td>Pieux : Handicap et dégâts de terre, puis flaque de pétrole.</td></tr>
+      <tr><td>Secousse du ver</td><td>2</td><td>3</td><td>Dégâts de terre et vers venimeux qui immobilisent les cibles sans armure magique.</td></tr>
+      <tr><td>Torsion du métal</td><td>2</td><td>1</td><td>Les alliés proches regagnent lentement de l'armure physique.</td></tr>
+      <tr><td>Tremblement de terre</td><td>2</td><td>3</td><td>Dégâts de terre et Renversement, puis 8 surfaces de pétrole.</td></tr>
+      <tr><td>Vague de poison</td><td>2</td><td>2</td><td>Vague circulaire : dégâts de poison et nuages toxiques. Immunité au poison et à la terre pendant un tour.</td></tr>
+      <tr><td>Absorption du poison</td><td>3</td><td>1</td><td>Supprime les surfaces et nuages de poison ; vos attaques gagnent un bonus de poison.</td></tr>
+      <tr><td>Mur vivant</td><td>3</td><td>2</td><td>Des vrilles bloquent le passage et diffusent un gaz empoisonné.</td></tr>
+      <tr><td>Fleur affamée</td><td>3</td><td>2 + 1 PS</td><td>La plante lance des spores acides et émet des nuages de poison maudits.</td></tr>
+      <tr><td>Spores acides</td><td>3</td><td>3 + 2 PS</td><td>Trois spores corrosives : dégâts de poison.</td></tr>
+      <tr><td>Éruption pyroclastique</td><td>5</td><td>3 + 3 PS</td><td>Rochers pleins de pétrole qui explosent sur la zone.</td></tr>
+    </tbody>
+  </table></div>
+  <p>Hors livre : Déclenchement des spores (1 PA, prérequis : quête « Le germe du pouvoir »).</p>
+
+  <h2 id="invocation">Invocation</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Compétence</th><th>Niv.</th><th>PA</th><th>Effet</th></tr></thead>
+    <tbody>
+      <tr><td>Éclair dimensionnel</td><td>1</td><td>2</td><td>Frappe avec un éclair aléatoire, puis crée une surface correspondante.</td></tr>
+      <tr><td>Évocation d'incarnation</td><td>1</td><td>2</td><td>Invoque un élémentaire selon la surface au sol. Au niveau 10 d'invocation, une immense incarnation apparaît.</td></tr>
+      <tr><td>Insufflation de double vue</td><td>1</td><td>1</td><td>Attaques à distance et armure magique pour l'incarnation, +25 % de dégâts.</td></tr>
+      <tr><td>Totem élémentaire</td><td>1</td><td>2</td><td>Totem qui tire un projectile par tour sur les ennemis visibles.</td></tr>
+      <tr><td>Âme sœur</td><td>2</td><td>1</td><td>Lie la cible à vous pour partager soins et armure.</td></tr>
+      <tr><td>Cri de ralliement</td><td>2</td><td>2</td><td>Vitalité et armure magique selon les alliés et totems proches.</td></tr>
+      <tr><td>Domination mentale</td><td>2</td><td>3</td><td>Charme un ennemi qui combat à vos côtés.</td></tr>
+      <tr><td>Insufflation d'ombre</td><td>2</td><td>1</td><td>Incarnation invisible, attaque corrosive, +25 % de dégâts.</td></tr>
+      <tr><td>Insufflation de puissance</td><td>2</td><td>1</td><td>Débloque Tourbillon et Ruée, armure physique, +25 % de dégâts.</td></tr>
+      <tr><td>Surcharge</td><td>2</td><td>1</td><td>Dégâts de base supplémentaires au tour suivant, puis la créature meurt.</td></tr>
+      <tr><td>Insufflation de distorsion</td><td>3</td><td>1</td><td>Téléportation et échange de place avec son maître, +25 % de dégâts.</td></tr>
+      <tr><td>Cannibalisme</td><td>3</td><td>1</td><td>Détruit un allié invoqué ou un totem pour absorber sa vitalité et son armure.</td></tr>
+      <tr><td>Porte de l'éternité</td><td>3</td><td>2 + 1 PS</td><td>Protège les totems et créatures proches contre la mort.</td></tr>
+      <tr><td>Portail entre les plans</td><td>3</td><td>2 PS</td><td>Deux portails liés, utilisables jusqu'à 4 fois.</td></tr>
+      <tr><td>Tempête éthérée</td><td>5</td><td>4 + 3 PS</td><td>Dégâts élémentaires aux ennemis de la zone et soins aux alliés.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="metamorphose">Métamorphose</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Compétence</th><th>Niv.</th><th>PA</th><th>Effet</th></tr></thead>
+    <tbody>
+      <tr><td>Cornes de taureau</td><td>1</td><td>0</td><td>+1 d'efficacité à Châtiment. Débloque Charge du taureau. Incompatible avec Tête de méduse.</td></tr>
+      <tr><td>Coup de tentacule</td><td>1</td><td>2</td><td>Dégâts physiques et Atrophie.</td></tr>
+      <tr><td>Manteau de caméléon</td><td>1</td><td>1</td><td>Rend invisible en fusionnant avec l'environnement.</td></tr>
+      <tr><td>Patte de poulet</td><td>1</td><td>2</td><td>Transforme la cible en poulet.</td></tr>
+      <tr><td>Ailes déployées</td><td>2</td><td>1</td><td>Ailes temporaires : vol et immunité aux surfaces au sol. Débloque Vol. Incompatible avec Pattes d'araignée.</td></tr>
+      <tr><td>Cœur d'acier</td><td>2</td><td>2</td><td>Armure physique régénérée à chaque tour.</td></tr>
+      <tr><td>Invocation de grosse goutte de pétrole</td><td>2</td><td>2</td><td>Dégâts de terre sur la zone, flaque de pétrole si la cible meurt.</td></tr>
+      <tr><td>Pattes d'araignée</td><td>2</td><td>0</td><td>Toiles qui infligent Enchevêtrement, Hâte pour le lanceur. Débloque Tissage de toile. Incompatible avec Ailes déployées.</td></tr>
+      <tr><td>Tête de méduse</td><td>2</td><td>2</td><td>Aura pétrifiante, débloque Visage pétrifiant. Incompatible avec Cornes de taureau.</td></tr>
+      <tr><td>Transmutation du terrain</td><td>2</td><td>1</td><td>Intervertit les surfaces et nuages de deux zones.</td></tr>
+      <tr><td>Écorchage</td><td>3</td><td>2</td><td>Détruit l'armure magique et réduit de moitié les résistances.</td></tr>
+      <tr><td>Équilibrage</td><td>3</td><td>2</td><td>Redistribue équitablement vitalité et armure des personnages de la zone.</td></tr>
+      <tr><td>Greffe de peau</td><td>3</td><td>1 + 1 PS</td><td>Réinitialise les temps de recharge, retire Brûlure, Nécroflammes, Empoisonnement, Hémorragie. Une fois par combat.</td></tr>
+      <tr><td>Échange forcé</td><td>3</td><td>1 + 2 PS</td><td>Échange le pourcentage de vitalité avec la cible.</td></tr>
+      <tr><td>Apothéose</td><td>5</td><td>2 + 3 PS</td><td>Réduit de 3 PS le coût des compétences de Source et augmente de 4 les attributs principaux.</td></tr>
+    </tbody>
+  </table></div>
+  <p>Compétences débloquées : Charge du taureau (2 PA, requiert Cornes de taureau), Vol (1 PA, requiert Ailes déployées), Tissage de toile (2 PA, requiert Pattes d'araignée), Visage pétrifiant (2 PA, requiert Tête de méduse).</p>
+
+  <h2 id="sourcellerie">Sourcellerie</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Compétence</th><th>PA</th><th>Mém.</th><th>Effet</th></tr></thead>
+    <tbody>
+      <tr><td>Béni</td><td>1 + 1 PS</td><td>1</td><td>Bénit le personnage ou la surface ciblée. Rech. 3.</td></tr>
+      <tr><td>Vision spirituelle</td><td>1</td><td>0</td><td>Permet de voir le Hall aux Échos pendant 10 tours.</td></tr>
+      <tr><td>Vampirisation de Source</td><td>1</td><td>0</td><td>Dévore un cadavre ou vole un point de Source à un vivant.</td></tr>
+      <tr><td>Malédiction</td><td>1</td><td>0</td><td>Maudit le personnage ou la surface ciblée. Rech. 3.</td></tr>
+    </tbody>
+  </table></div>
+  <p>Autres : Purge (1 PA, requiert la Baguette de Purge ou le Casque du Tyran corrompu), Annihilation (1 PA, requiert le bâton Seconde Mort), Réapprovisionnement en Source (1 PA, requiert l'Amulette de Source).</p>
+
+  <h2 id="competences-speciales">Compétences spéciales</h2>
+  <div class="table-wrap long"><table>
+    <thead><tr><th>Compétence</th><th>PA</th><th>Requis</th><th>Effet</th></tr></thead>
+    <tbody>
+      <tr><td>Rafale</td><td>3</td><td>Arme à 1 main (hors baguettes)</td><td>Trois attaques rapides, dégâts physiques.</td></tr>
+      <tr><td>La totale</td><td>3</td><td>Arme à 2 mains (hors bâtons)</td><td>Une attaque puissante, dégâts physiques.</td></tr>
+      <tr><td>Bâton de magus</td><td>2</td><td>Bâton</td><td>Projectile magique, dégâts selon l'arme.</td></tr>
+      <tr><td>Coup bas</td><td>1</td><td>Main secondaire vide</td><td>Coup physique qui renverse la cible.</td></tr>
+      <tr><td>Levée de bouclier</td><td>2</td><td>Bouclier</td><td>Restaure l'armure physique et magique du bouclier.</td></tr>
+      <tr><td>Résurrection</td><td>1</td><td>Mode Histoire</td><td>Ressuscite un allié à 100 % de sa vitalité.</td></tr>
+      <tr><td>Transformation (Elfe, Humain, Lézard, Nain)</td><td>1</td><td>Masque de métamorphe</td><td>Change votre race, avec ses talents et compétences.</td></tr>
+      <tr><td>Retour à la forme d'origine</td><td>1</td><td>Masque de métamorphe</td><td>Annule l'effet du masque.</td></tr>
+      <tr><td>Dôme de protection</td><td>1 + 1 PS</td><td>Personnage créé ou mercenaire</td><td>Renforce l'armure et les résistances élémentaires des alliés.</td></tr>
+      <tr><td>Distorsion temporelle</td><td>2 + 1 PS</td><td>Fane</td><td>Accorde à une cible un tour gratuit en fin de tour.</td></tr>
+      <tr><td>Invocation du loup spirituel d'Ifan</td><td>3 + 1 PS</td><td>Ifan ben-Mezd</td><td>Invoque un loup spirituel qui mord les ennemis.</td></tr>
+      <tr><td>Grain aveuglant</td><td>2 + 1 PS</td><td>Le Fauve</td><td>Cécité et dégâts d'air aux ennemis proches.</td></tr>
+      <tr><td>Regard démoniaque</td><td>2 + 1 PS</td><td>Le Prince Rouge</td><td>Vole l'armure magique de la cible et vous en donne autant.</td></tr>
+      <tr><td>Chaînes brisées</td><td>1 PS</td><td>Sébille</td><td>Retire une liste d'états néfastes.</td></tr>
+      <tr><td>Chant de folie</td><td>2 + 1 PS</td><td>Lohse</td><td>Les ennemis proches deviennent furieux.</td></tr>
+      <tr><td>Sacrifice de chair</td><td>0</td><td>Elfe</td><td>+1 PA et +10 % de dégâts pendant 2 tours, mais -3 en Constitution.</td></tr>
+      <tr><td>Encouragement</td><td>1</td><td>Humain</td><td>Renforce les attributs des alliés proches.</td></tr>
+      <tr><td>Flamme de dragon</td><td>1</td><td>Lézard</td><td>Cône de flammes, dégâts de feu et surface de feu.</td></tr>
+      <tr><td>Toucher pétrifiant</td><td>1</td><td>Nain</td><td>Transforme une cible proche en pierre et retire plusieurs états.</td></tr>
+      <tr><td>Mort simulée</td><td>0</td><td>Mort-vivant</td><td>Fait croire aux ennemis que vous êtes mort.</td></tr>
+      <tr><td>Aura venimeuse</td><td>2 + 1 PS</td><td>Orbe dans une rune d'arme</td><td>Dégâts de poison sur les attaques des alliés proches.</td></tr>
+      <tr><td>Nettoyage des blessures de groupe</td><td>2 + 1 PS</td><td>Orbe dans une rune d'armure</td><td>Soigne les alliés proches et retire plusieurs états.</td></tr>
+      <tr><td>Aura d'évitement</td><td>2 + 1 PS</td><td>Orbe dans une rune d'amulette</td><td>Esquive et vitesse des alliés proches.</td></tr>
+      <tr><td>Prière du Vautour</td><td>2</td><td>Quête « Le calme de la tombe »</td><td>Dévore un cadavre pour se soigner, booster les dégâts et faire exploser la cible.</td></tr>
+      <tr><td>Dissipation d'illusion</td><td>3</td><td>Capuchon de vision vraie</td><td>Dissipe Invisibilité et les illusions de l'Homme Blafard.</td></tr>
+      <tr><td>Hurlement assourdissant</td><td>2</td><td>Mandragore gémissante</td><td>Retire l'armure magique et inflige Surdité aux ennemis proches.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="source">Source</h2>
+  <ul>
+    <li><a href="https://www.rpgsoluce.com/soluces/ps4/dos2/competences/">RPGSoluce : index des compétences</a></li>
+  </ul>
+
+  <footer>Guide communautaire non officiel. Aucun lien avec Larian Studios. Version PS4 de la source.</footer>
+</main>
+<script src="theme.js"></script>
+</body>
+</html>

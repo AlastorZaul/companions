@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Classes et builds : DOS2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="site-nav">
+  <details class="nav-group" open>
+    <summary class="nav-title">Démarrer</summary>
+    <a href="index.html">Accueil</a>
+    <a href="debutant.html">Débutant</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Builds</summary>
+    <a href="pyro.html">Pyro</a>
+    <a href="physique.html">Physique</a>
+    <a href="clerc.html">Clerc (Ecclésiastique)</a>
+    <a href="duo.html">Duo</a>
+    <a href="support-loup-solitaire.html">Support loup solitaire</a>
+    <a href="builds-fextralife.html">Builds Fextralife</a>
+    <a href="archer-sanguin.html">Archer sanguin</a>
+    <a href="builds-maison.html">Builds maison</a>
+    <a href="classes.html" aria-current="page">Classes</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Référence</summary>
+    <a href="races.html">Races</a>
+    <a href="creation-personnage.html">Création de personnage</a>
+    <a href="talents.html">Talents</a>
+    <a href="competences.html">Compétences</a>
+    <a class="spoiler-link" href="motscles.html">Mots-clés</a>
+    <a href="surfaces.html">Surfaces et états</a>
+    <a class="spoiler-link" href="personnages.html">Personnages</a>
+    <a href="loup-solitaire.html">Loup solitaire</a>
+    <a href="lexique.html">Lexique</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Équipement</summary>
+    <a class="spoiler-link" href="equipement.html">Équipement</a>
+    <a class="spoiler-link" href="uniques.html">Objets uniques</a>
+    <a href="armes-armures.html">Armes et armures</a>
+    <a href="consommables.html">Consommables</a>
+    <a href="marchands-artisanat.html">Marchands et artisanat</a>
+    <a href="arene.html">Arène</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Outils</summary>
+    <div class="tool-icons">
+      <a class="tool-icon" href="suggestions.html" title="Suggestions" aria-label="Suggestions"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2V17h6v-.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/></svg></a>
+      <a class="tool-icon" href="generateur.html" title="Générateur de builds" aria-label="Générateur de builds"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg></a>
+      <a class="tool-icon" href="verification.html" title="Vérification" aria-label="Vérification"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></a>
+      <a class="tool-icon" href="journal.html" title="Journal de test" aria-label="Journal de test"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="9" y1="7" x2="15" y2="7"/><line x1="9" y1="11" x2="15" y2="11"/><line x1="9" y1="15" x2="13" y2="15"/></svg></a>
+      <a class="tool-icon" href="calculateur.html" title="Calculateur" aria-label="Calculateur"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><line x1="16" y1="15" x2="16" y2="19"/><line x1="8" y1="19" x2="12" y2="19"/></svg></a>
+    </div>
+  </details>
+</nav>
+<main>
+
+  <h1>Classes et builds</h1>
+  <p class="subtitle">Divinity: Original Sin 2 · archétypes de départ selon RPGSoluce (version PS4)</p>
+
+  <div class="card">
+    <p>
+      Les classes sont des modèles de départ. Elles définissent surtout l'équipement et les sorts initiaux.
+      Une fois la partie lancée, tu peux modifier librement le personnage. Les attributs et compétences listés ci-dessous sont les points de départ recommandés.
+    </p>
+  </div>
+
+  <h2>Classes principales</h2>
+
+  <h3>Archer sanguin</h3>
+  <ul>
+    <li><strong>Attributs :</strong> Dextérité (2 points), puis Intelligence (1 point).</li>
+    <li><strong>Compétences :</strong> Chasseur, Nécromancien.</li>
+    <li><strong>Build :</strong> inflige des hémorragies et des dégâts physiques par le sang, avec le talent Tortionnaire. Il combine la compétence raciale elfe Sacrifice de chair avec les Pointes de flèches élémentaires. Un personnage non elfe peut utiliser d'autres compétences qui créent des flaques de sang, ou équiper le Masque de métamorphe pour devenir elfe.</li>
+  </ul>
+
+  <h3>Chevalier de la mort</h3>
+  <ul>
+    <li><strong>Attribut :</strong> Force.</li>
+    <li><strong>Compétences :</strong> Art de la guerre (jusqu'à 10, prioritaire), Nécromancie (1 point), quelques points en Métamorphose, Fripouille (Adrénaline), Hydrosophiste (Faim vampirique, Armure de givre).</li>
+    <li><strong>Build :</strong> guerrier très résistant, qui survit grâce à la Cage d'ossements et au vol de vie.</li>
+  </ul>
+
+  <h3>Druide</h3>
+  <ul>
+    <li><strong>Attributs :</strong> Mémoire en priorité, puis Intelligence.</li>
+    <li><strong>Compétences :</strong> Invocation, compétences d'Infusion, sorts de renforcement des incarnations.</li>
+    <li><strong>Build :</strong> invocateur qui utilise ses PA pour invoquer et renforcer ses créatures. Demande beaucoup de Mémoire.</li>
+  </ul>
+
+  <h3>Mage de combat</h3>
+  <ul>
+    <li><strong>Attributs :</strong> Intelligence, Perception, Constitution.</li>
+    <li><strong>Compétences :</strong> Pyrokinésie, Art de la guerre.</li>
+    <li><strong>Build :</strong> guerrier-mage aux dégâts de feu basés sur l'Intelligence, avec une forte résistance au feu. Correspond au build Pyro Battlemage du site.</li>
+  </ul>
+
+  <h3>Magicien du fléau</h3>
+  <ul>
+    <li><strong>Attributs :</strong> Intelligence (2 points), puis Perception (1 point).</li>
+    <li><strong>Compétences :</strong> Pyrokinésie, Géomancien.</li>
+    <li><strong>Build :</strong> combine brûlure et empoisonnement, avec le talent Tortionnaire.</li>
+  </ul>
+
+  <h3>Maître de marées</h3>
+  <ul>
+    <li><strong>Attributs :</strong> Intelligence, Perception.</li>
+    <li><strong>Compétences :</strong> Hydrosophiste.</li>
+    <li><strong>Build :</strong> spécialiste des dégâts d'eau et de givre, qui peut aussi soigner. Proche du Clerc du site.</li>
+  </ul>
+
+  <h3>Ranger</h3>
+  <ul>
+    <li><strong>Attributs :</strong> Dextérité (2 points), puis Perception (1 point).</li>
+    <li><strong>Compétences :</strong> Armes à distance (10), Invocation (10), Chasseur (3), Art de la guerre.</li>
+    <li><strong>Build :</strong> archer peu mobile aux lourds dégâts, capable d'invoquer des créatures.</li>
+    <li><strong>Autres sources (segmentnext, dos2.wiki) :</strong> Finesse (Dextérité) +2 et Perception +1. Race conseillée : Elfe (bonus de Finesse). Compétences de départ : Pointes de flèches élémentaires, Ricochet et Hâte. Talent conseillé : Arrow Recovery (récupérer une flèche après un tir). Compétences à prioriser : Chasseur (Huntsman), Pyrokinésie 1, Porte-bonheur 1. Ces sources ne parlent pas d'Invocation : elles diffèrent de RPGSoluce sur ce point, à vérifier en jeu.</li>
+  </ul>
+
+  <h3>Terramancien</h3>
+  <ul>
+    <li><strong>Attributs :</strong> Intelligence, Perception, Constitution.</li>
+    <li><strong>Compétences :</strong> Géomancien, Nécromancien.</li>
+    <li><strong>Build :</strong> mêle dégâts physiques et magiques, et récupère de la vie.</li>
+  </ul>
+
+  <h2>Classes pour le Loup solitaire</h2>
+
+  <h3>Chasseur de tempêtes</h3>
+  <ul>
+    <li><strong>Attributs :</strong> Intelligence, Mémoire, Perception.</li>
+    <li><strong>Compétences :</strong> Aérothurge (10), Chasseur (2), Hydrosophiste (1), Art de la guerre.</li>
+    <li><strong>Build :</strong> magicien-guerrier très mobile et esquivant, qui inflige de lourds dégâts d'air.</li>
+  </ul>
+
+  <h3>Assassin</h3>
+  <ul>
+    <li><strong>Attributs :</strong> Dextérité, Perception.</li>
+    <li><strong>Compétences :</strong> Fripouille (10), Art de la guerre (10), Chasseur (3).</li>
+    <li><strong>Build :</strong> lourds dégâts à distance tout en gardant une grande mobilité.</li>
+  </ul>
+
+  <h2>Conseils généraux</h2>
+  <ul>
+    <li>Pars d'une classe de création, puis modifie-la selon tes préférences.</li>
+    <li>Tiens compte des compétences et talents raciaux.</li>
+    <li>En Loup solitaire, la classe doit être complémentaire et autonome, car un seul compagnon est possible.</li>
+  </ul>
+
+  <h2>Source</h2>
+  <ul>
+    <li><a href="https://www.rpgsoluce.com/soluces/ps4/dos2/guides/classes.htm">RPGSoluce : classes et builds</a></li>
+  </ul>
+
+  <footer>Guide communautaire non officiel. Aucun lien avec Larian Studios. Version PS4 de la source : certains détails peuvent différer sur PC.</footer>
+</main>
+<script src="theme.js"></script>
+</body>
+</html>

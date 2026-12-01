@@ -1,0 +1,96 @@
+<p class="lead">Décris le combat, Claude propose l'équipe. Tu peux la retoucher, lui demander de revoir sa copie, puis l'appliquer.</p>
+
+<section class="panel">
+  <div class="row">
+    <label class="field">Combat
+      <select (change)="setChapter($event)" aria-label="Combat">
+        <option value="0" [selected]="chapterId() === null">Quête, escarmouche ou paralogue</option>
+        @for (c of chapters(); track c.id) {
+          <option [value]="c.id" [selected]="c.id === chapterId()">Chapitre {{ c.number }} · {{ c.title }}{{ c.done ? ' (terminé)' : '' }}</option>
+        }
+      </select>
+    </label>
+    <label class="field">Places <input type="number" min="1" max="15" [value]="slots()" (change)="slots.set(+val($event) || 6)"></label>
+    <label class="field">Objectif
+      <select (change)="goal.set(val($event))">
+        @for (g of goals; track g) { <option [value]="g" [selected]="g === goal()">{{ g }}</option> }
+      </select>
+    </label>
+  </div>
+  @if (chapter(); as c) { <p class="note">{{ c.objective }}@if (c.notes) { · {{ c.notes }} }</p> }
+  @else { <p class="note">Décris bien la carte dans la note : terrain, types d'ennemis, boss, ce qu'il faut protéger.</p> }
+
+  <h3>Ennemis présents</h3>
+  <div class="row" role="group" aria-label="Ennemis présents">
+    @for (f of foes; track f.key) {
+      <button type="button" class="chip" [attr.aria-pressed]="selectedFoes().includes(f.key)" (click)="toggle(selectedFoes, f.key)">{{ f.label }}</button>
+    }
+  </div>
+  <h3>Obligatoires</h3>
+  <div class="row" role="group" aria-label="Persos obligatoires">
+    @for (m of members(); track m.name) {
+      <button type="button" class="chip" [attr.aria-pressed]="forced().includes(m.name)" (click)="toggleForced(m.name)">{{ m.name }}</button>
+    }
+  </div>
+  <h3>Absents</h3>
+  <div class="row" role="group" aria-label="Persos absents">
+    @for (m of members(); track m.name) {
+      <button type="button" class="chip" [attr.aria-pressed]="absent().includes(m.name)" (click)="toggleAbsent(m.name)">{{ m.name }}</button>
+    }
+  </div>
+  <label class="field col">Note
+    <textarea rows="2" placeholder="Ce que tu vois sur la carte : plage, rivière, boss archer, renforts…" [value]="note()" (change)="note.set(val($event))"></textarea>
+  </label>
+  <div class="row">
+    <button type="button" class="primary" (click)="propose()" [disabled]="busy()">Proposer une équipe</button>
+    <span class="note" aria-live="polite">{{ message() }}</span>
+  </div>
+</section>
+
+@if (result(); as r) {
+  <section class="panel accent">
+    <h2>Équipe proposée ({{ r.titulaires.length }}/{{ slots() }})</h2>
+    @if (r.lecture) { <p><b>L'avis de Claude :</b> {{ r.lecture }}</p> }
+    <div class="tablebox">
+      <table>
+        <thead><tr><th>Perso</th><th>Rôle</th><th>Pourquoi</th></tr></thead>
+        <tbody>
+          @for (n of [...r.titulaires, ...r.remplacants]; track n) {
+            <tr [class.dim]="role(n) === 'R'">
+              <td data-label="Perso"><b>{{ n }}</b></td>
+              <td data-label="Rôle">
+                <select (change)="setRole(n, $event)" [attr.aria-label]="'Rôle de ' + n">
+                  <option value="T" [selected]="role(n) === 'T'">Titulaire</option>
+                  <option value="R" [selected]="role(n) === 'R'">Remplaçant</option>
+                  <option value="X">Retirer</option>
+                </select>
+              </td>
+              <td data-label="Pourquoi">{{ r.raisons[n] || '' }}</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+    @if (others().length) {
+      <label class="field">Ajouter
+        <select (change)="add($event)" aria-label="Ajouter un perso">
+          <option value="">—</option>
+          @for (n of others(); track n) { <option [value]="n">{{ n }}</option> }
+        </select>
+      </label>
+    }
+    @if (r.conseils.length) {
+      <h3>Conseils</h3>
+      <ul>@for (c of r.conseils; track c) { <li>{{ c }}</li> }</ul>
+    }
+    <label class="field col">Ta contre-proposition
+      <textarea rows="1" placeholder="Ex. : remplace Ninae par Alexandra, le sable ralentit les cavaliers" [value]="counter()" (input)="counter.set(val($event))"></textarea>
+    </label>
+    <div class="row">
+      <button type="button" (click)="propose(true)" [disabled]="busy()">Demander à Claude de revoir</button>
+      <button type="button" class="primary" (click)="apply(true)" [disabled]="busy()">Appliquer et aller à l'équipement</button>
+      <button type="button" (click)="apply(false)" [disabled]="busy()">Appliquer seulement l'équipe</button>
+      <button type="button" (click)="result.set(null)" [disabled]="busy()">Annuler</button>
+    </div>
+  </section>
+}

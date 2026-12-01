@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arène : DOS2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-spoiler>
+<nav class="site-nav">
+  <details class="nav-group" open>
+    <summary class="nav-title">Démarrer</summary>
+    <a href="index.html">Accueil</a>
+    <a href="debutant.html">Débutant</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Builds</summary>
+    <a href="pyro.html">Pyro</a>
+    <a href="physique.html">Physique</a>
+    <a href="clerc.html">Clerc (Ecclésiastique)</a>
+    <a href="duo.html">Duo</a>
+    <a href="support-loup-solitaire.html">Support loup solitaire</a>
+    <a href="builds-fextralife.html">Builds Fextralife</a>
+    <a href="archer-sanguin.html">Archer sanguin</a>
+    <a href="builds-maison.html">Builds maison</a>
+    <a href="classes.html">Classes</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Référence</summary>
+    <a href="races.html">Races</a>
+    <a href="creation-personnage.html">Création de personnage</a>
+    <a href="talents.html">Talents</a>
+    <a href="competences.html">Compétences</a>
+    <a class="spoiler-link" href="motscles.html">Mots-clés</a>
+    <a href="surfaces.html">Surfaces et états</a>
+    <a class="spoiler-link" href="personnages.html">Personnages</a>
+    <a href="loup-solitaire.html">Loup solitaire</a>
+    <a href="lexique.html">Lexique</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Équipement</summary>
+    <a class="spoiler-link" href="equipement.html">Équipement</a>
+    <a class="spoiler-link" href="uniques.html">Objets uniques</a>
+    <a href="armes-armures.html">Armes et armures</a>
+    <a href="consommables.html">Consommables</a>
+    <a href="marchands-artisanat.html">Marchands et artisanat</a>
+    <a href="arene.html" aria-current="page">Arène</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Outils</summary>
+    <div class="tool-icons">
+      <a class="tool-icon" href="suggestions.html" title="Suggestions" aria-label="Suggestions"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2V17h6v-.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/></svg></a>
+      <a class="tool-icon" href="generateur.html" title="Générateur de builds" aria-label="Générateur de builds"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg></a>
+      <a class="tool-icon" href="verification.html" title="Vérification" aria-label="Vérification"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></a>
+      <a class="tool-icon" href="journal.html" title="Journal de test" aria-label="Journal de test"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="9" y1="7" x2="15" y2="7"/><line x1="9" y1="11" x2="15" y2="11"/><line x1="9" y1="15" x2="13" y2="15"/></svg></a>
+      <a class="tool-icon" href="calculateur.html" title="Calculateur" aria-label="Calculateur"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><line x1="16" y1="15" x2="16" y2="19"/><line x1="8" y1="19" x2="12" y2="19"/></svg></a>
+    </div>
+  </details>
+</nav>
+<main>
+
+  <h1>Arène</h1>
+  <p class="subtitle">Combat multijoueur et personnages de l&#x27;Arène.</p>
+
+  <details class="toc" open><summary>Sommaire</summary><ul><li><a href="#acces-et-modes">Accès et modes</a></li><li><a href="#parametres-d-une-partie">Paramètres d'une partie</a></li><li><a href="#deroulement-d-un-combat">Déroulement d'un combat</a></li><li><a href="#personnages">Personnages</a></li><li><a href="#liste-des-seize-personnages">Liste des seize personnages</a></li><li><a href="#non-couvert-par-la-source">Non couvert par la source</a></li><li><a href="#sources">Sources</a></li></ul></details>
+
+  <div class="card warning">
+    <strong>Spoilers.</strong> La liste des personnages utilise des noms de l'histoire. Le guide recommande de finir la Campagne avant d'ouvrir cette page.
+  </div>
+
+  <h2 id="acces-et-modes">Accès et modes</h2>
+  <ul>
+    <li><strong>Accès :</strong> depuis l'écran-titre du jeu.</li>
+    <li><strong>Hot-Seat :</strong> combat en local, jusqu'à quatre joueurs sur une seule manette, chacun à son tour.</li>
+    <li><strong>En ligne :</strong> héberger une partie, ou rejoindre un salon public ouvert et respecter les règles fixées par l'hôte.</li>
+  </ul>
+
+  <h2 id="parametres-d-une-partie">Paramètres d'une partie</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Paramètre</th><th>Options</th></tr></thead>
+    <tbody>
+      <tr><td>Carte</td><td>Nombre de cartes selon le nombre de joueurs : 6 pour 2 joueurs, 4 pour 3, 3 pour 4.</td></tr>
+      <tr><td>Temps du tour</td><td>15, 30, 45, 60, 75 secondes ou illimité. Le temps limité est conseillé contre des inconnus.</td></tr>
+      <tr><td>Personnages par équipe</td><td>De 1 à 4. Un même personnage peut être choisi jusqu'à quatre fois.</td></tr>
+      <tr><td>Emplacements</td><td>Ouvrables ou fermables individuellement. Deux joueurs d'une même équipe combattent côte à côte.</td></tr>
+      <tr><td>Mode de jeu</td><td>Match à mort (vaincre tous les adversaires) ou Régicide (tuer le personnage marqué adverse en protégeant le sien).</td></tr>
+      <tr><td>Équipes</td><td>Chaque emplacement peut être ouvert, fermé ou confié à une IA. Les membres d'une équipe combattent côte à côte.</td></tr>
+      <tr><td>Mutateurs</td><td>Bonus ou malus activés après un nombre de tours : déplacement, combat, Source. La Mort subite réduit les PV des adversaires au minimum après un nombre de tours défini.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="deroulement-d-un-combat">Déroulement d'un combat</h2>
+  <ul>
+    <li>Chaque équipe démarre d'un côté de la carte.</li>
+    <li>Les personnages commencent avec un parchemin ou une grenade aléatoire, sans points de Source.</li>
+    <li>Tous possèdent la capacité Vampirisation de Source, qui vole un point de Source à un adversaire par utilisation.</li>
+  </ul>
+
+  <h2 id="personnages">Personnages</h2>
+  <ul>
+    <li>Seize personnages jouables, tous de niveau 10, avec une arme, un talent et des compétences fixes.</li>
+    <li>Ils ne sont pas personnalisables : compétences, talents et ordre des raccourcis sont fixés.</li>
+    <li>Les six héros de l'histoire ne sont pas jouables.</li>
+    <li>Chacun possède un seul talent. Exemples : Lohar (Pion), Tarquin (Ambidextrie), Slane (Complètement givré), Dallis (Bourreau), Radeka (Sortilège sauvage).</li>
+  </ul>
+
+  <h2 id="liste-des-seize-personnages">Liste des seize personnages</h2>
+  <div class="table-wrap long"><table>
+    <thead><tr><th>Personnage</th><th>Armes et compétences de combat</th><th>Talent</th></tr></thead>
+    <tbody>
+      <tr><td>Lohar</td><td>Deux armes, Fripouille, Métamorphose</td><td>Pion</td></tr>
+      <tr><td>Tarquin</td><td>Une arme, Invocation, Nécromancien</td><td>Ambidextrie</td></tr>
+      <tr><td>Slane le chevalier-dragon</td><td>Une main, Art de la guerre, Hydrosophiste</td><td>Complètement givré</td></tr>
+      <tr><td>Gareth</td><td>Une main, Art de la guerre, Géomancien</td><td>Empressement</td></tr>
+      <tr><td>Zandalor</td><td>Deux mains, Aérothurge, Hydrosophiste</td><td>Affinité élémentaire</td></tr>
+      <tr><td>Dallis, le Marteau</td><td>Deux mains, Art de la guerre, Métamorphose</td><td>Bourreau</td></tr>
+      <tr><td>Lucian</td><td>Deux mains, Art de la guerre, Pyrokinésie</td><td>Opportuniste</td></tr>
+      <tr><td>Ryker</td><td>Distance, Chasseur, Aérothurge, Invocation</td><td>En retrait</td></tr>
+      <tr><td>Seigneur Arhu</td><td>Invocation, Métamorphose</td><td>Revenant</td></tr>
+      <tr><td>Maladie</td><td>Deux mains, Art de la guerre, Aérothurge</td><td>Fortitude</td></tr>
+      <tr><td>Saheila</td><td>Distance, Chasseur, Géomancien</td><td>Ranger élémentaire</td></tr>
+      <tr><td>Braccus</td><td>Deux mains, Art de la guerre, Nécromancien</td><td>Santé de fer</td></tr>
+      <tr><td>Jahan</td><td>Deux armes, Géomancien, Pyrokinésie</td><td>Tortionnaire</td></tr>
+      <tr><td>Kniles le découpeur</td><td>Deux armes, Fripouille, Géomancien, Hydrosophiste, Nécromancien</td><td>Sangsue</td></tr>
+      <tr><td>Alexandar</td><td>Deux mains, Géomancien, Hydrosophiste</td><td>Armure vivante</td></tr>
+      <tr><td>Radeka la sorcière</td><td>Deux armes, Aérothurge, Hydrosophiste, Nécromancien</td><td>Sortilège sauvage</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="non-couvert-par-la-source">Non couvert par la source</h2>
+  <ul>
+    <li>Les récompenses de l'Arène ne sont pas détaillées sur la page consultée.</li>
+    <li>La page Fextralife de l'Arène n'a pas pu être consultée.</li>
+  </ul>
+
+  <h2 id="sources">Sources</h2>
+
+  <ul>
+    <li><a href="https://www.rpgsoluce.com/soluces/ps4/dos2/guides/arene.htm">RPGSoluce : arène</a></li>
+  </ul>
+
+  <footer>Guide communautaire non officiel. Aucun lien avec Larian Studios. Version PS4 de la source.</footer>
+</main>
+<script src="theme.js"></script>
+
+</body>
+</html>

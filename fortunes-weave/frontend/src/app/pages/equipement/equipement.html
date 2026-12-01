@@ -1,0 +1,85 @@
+<p class="lead">Choisis l'équipement de chacun, puis enregistre : l'API vérifie tout (stock, rangs, armes de la classe, doublons) et corrige ce qui ne va pas.</p>
+
+<section class="panel">
+  <div class="row stats">
+    <span><b [class.warn]="deployed() > (state.route()?.slots ?? 6)">{{ deployed() }}/{{ state.route()?.slots ?? 6 }}</b> déployés</span>
+    <span><b [class.warn]="potions().used > potions().stock">{{ potions().used }}/{{ potions().stock }}</b> potions</span>
+    @if (dirty()) { <span class="warn">Modifications non enregistrées</span> }
+  </div>
+  <div class="row">
+    <button type="button" class="primary" (click)="save()" [disabled]="busy() || !dirty()">Enregistrer</button>
+    <button type="button" (click)="reset()" [disabled]="busy() || !dirty()">Annuler les modifications</button>
+    <button type="button" (click)="propose()" [disabled]="busy()">Proposer avec Claude</button>
+    <span class="note" aria-live="polite">{{ message() }}</span>
+  </div>
+  @if (warnings().length) {
+    <ul class="note warn">@for (w of warnings(); track w) { <li>{{ w }}</li> }</ul>
+  }
+</section>
+
+@if (proposal(); as p) {
+  <section class="panel accent">
+    <h2>Proposition de Claude</h2>
+    @if (p.resume) { <p>{{ p.resume }}</p> }
+    <div class="tablebox">
+      <table>
+        <thead><tr><th>Perso</th>@for (s of slots; track s.key) { <th>{{ s.label }}</th> }<th>Potions</th></tr></thead>
+        <tbody>
+          @for (m of members(); track m.name) {
+            @if (m.deploy !== 'Banc') {
+              <tr>
+                <td data-label="Perso"><b>{{ m.name }}</b>@if (p.notes[m.name]) { <div class="note">{{ p.notes[m.name] }}</div> }</td>
+                @for (s of slots; track s.key) {
+                  <td [attr.data-label]="s.label" [class.changed]="changed(m.name, s.key)">{{ p.equipment[m.name]?.[s.key] || '—' }}</td>
+                }
+                <td data-label="Potions" [class.changed]="changed(m.name, 'pot')">{{ p.equipment[m.name]?.pot ?? 0 }}</td>
+              </tr>
+            }
+          }
+        </tbody>
+      </table>
+    </div>
+    @if (p.warnings.length) { <p class="note">Corrigé automatiquement : {{ p.warnings.join(' ; ') }}</p> }
+    <div class="row">
+      <button type="button" class="primary" (click)="applyProposal()">Appliquer et enregistrer</button>
+      <button type="button" (click)="proposal.set(null)">Annuler</button>
+    </div>
+  </section>
+}
+
+<div class="tablebox">
+  <table class="eq">
+    <thead><tr><th>Perso</th><th>Statut</th>@for (s of slots; track s.key) { <th>{{ s.label }}</th> }<th>Potions</th></tr></thead>
+    <tbody>
+      @for (g of groups(); track g.deploy) {
+        <tr class="group"><th colspan="8">{{ g.deploy === 'Oui' ? 'Au combat' : g.deploy === 'Remplaçant' ? 'Remplaçants' : 'Sur le banc' }} ({{ g.members.length }})</th></tr>
+        @for (m of g.members; track m.name) {
+          <tr [class.dim]="m.deploy !== 'Oui'">
+            <td data-label="Perso"><b>{{ m.name }}</b><div class="note">{{ m.class_name }}@if (m.level) { · niv. {{ m.level }} }</div></td>
+            <td data-label="Statut">
+              <select (change)="setDeploy(m, $event)" [attr.aria-label]="'Statut de ' + m.name">
+                @for (d of deploys; track d) { <option [value]="d" [selected]="d === m.deploy">{{ d }}</option> }
+              </select>
+            </td>
+            @for (s of slots; track s.key) {
+              <td [attr.data-label]="s.label">
+                <select (change)="set(m.name, s.key, $event)" [attr.aria-label]="m.name + ' : ' + s.label">
+                  <option value="" [selected]="!loadout(m.name)[s.key]">—</option>
+                  @if ((s.key === 'a1' || s.key === 'a2') && canCast(m)) {
+                    <option [value]="spells" [selected]="loadout(m.name)[s.key] === spells">{{ spells }}</option>
+                  }
+                  @for (i of options(m, s.key); track i.id) {
+                    <option [value]="i.name" [selected]="loadout(m.name)[s.key] === i.name">
+                      {{ i.name }}{{ i.rank ? ' (' + i.rank + ')' : '' }}{{ left(i, loadout(m.name)[s.key]) <= 0 && loadout(m.name)[s.key] !== i.name ? ' – épuisé' : '' }}
+                    </option>
+                  }
+                </select>
+              </td>
+            }
+            <td data-label="Potions"><input type="number" min="0" max="10" [value]="loadout(m.name).pot" (change)="set(m.name, 'pot', $event)" [attr.aria-label]="'Potions de ' + m.name"></td>
+          </tr>
+        }
+      }
+    </tbody>
+  </table>
+</div>

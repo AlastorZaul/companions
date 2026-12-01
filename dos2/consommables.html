@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Consommables : DOS2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="site-nav">
+  <details class="nav-group" open>
+    <summary class="nav-title">Démarrer</summary>
+    <a href="index.html">Accueil</a>
+    <a href="debutant.html">Débutant</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Builds</summary>
+    <a href="pyro.html">Pyro</a>
+    <a href="physique.html">Physique</a>
+    <a href="clerc.html">Clerc (Ecclésiastique)</a>
+    <a href="duo.html">Duo</a>
+    <a href="support-loup-solitaire.html">Support loup solitaire</a>
+    <a href="builds-fextralife.html">Builds Fextralife</a>
+    <a href="archer-sanguin.html">Archer sanguin</a>
+    <a href="builds-maison.html">Builds maison</a>
+    <a href="classes.html">Classes</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Référence</summary>
+    <a href="races.html">Races</a>
+    <a href="creation-personnage.html">Création de personnage</a>
+    <a href="talents.html">Talents</a>
+    <a href="competences.html">Compétences</a>
+    <a class="spoiler-link" href="motscles.html">Mots-clés</a>
+    <a href="surfaces.html">Surfaces et états</a>
+    <a class="spoiler-link" href="personnages.html">Personnages</a>
+    <a href="loup-solitaire.html">Loup solitaire</a>
+    <a href="lexique.html">Lexique</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Équipement</summary>
+    <a class="spoiler-link" href="equipement.html">Équipement</a>
+    <a class="spoiler-link" href="uniques.html">Objets uniques</a>
+    <a href="armes-armures.html">Armes et armures</a>
+    <a href="consommables.html" aria-current="page">Consommables</a>
+    <a href="marchands-artisanat.html">Marchands et artisanat</a>
+    <a href="arene.html">Arène</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Outils</summary>
+    <div class="tool-icons">
+      <a class="tool-icon" href="suggestions.html" title="Suggestions" aria-label="Suggestions"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2V17h6v-.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/></svg></a>
+      <a class="tool-icon" href="generateur.html" title="Générateur de builds" aria-label="Générateur de builds"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg></a>
+      <a class="tool-icon" href="verification.html" title="Vérification" aria-label="Vérification"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></a>
+      <a class="tool-icon" href="journal.html" title="Journal de test" aria-label="Journal de test"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="9" y1="7" x2="15" y2="7"/><line x1="9" y1="11" x2="15" y2="11"/><line x1="9" y1="15" x2="13" y2="15"/></svg></a>
+      <a class="tool-icon" href="calculateur.html" title="Calculateur" aria-label="Calculateur"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><line x1="16" y1="15" x2="16" y2="19"/><line x1="8" y1="19" x2="12" y2="19"/></svg></a>
+    </div>
+  </details>
+</nav>
+<main>
+
+  <h1>Consommables</h1>
+  <p class="subtitle">Potions, poisons, grenades, flèches, nourriture et mélanges : recettes de fabrication.</p>
+
+  <details class="toc" open><summary>Sommaire</summary><ul><li><a href="#poisons">Poisons</a></li><li><a href="#soins">Soins</a></li><li><a href="#attributs">Attributs</a></li><li><a href="#resistances-et-armure">Résistances et armure</a></li><li><a href="#autres-potions-et-melanges">Autres potions et mélanges</a></li><li><a href="#nourriture">Nourriture</a></li><li><a href="#grenades">Grenades</a></li><li><a href="#fleches">Flèches</a></li><li><a href="#autres-objets-de-fabrication">Autres objets de fabrication</a></li><li><a href="#sources">Sources</a></li></ul></details>
+
+  <div class="card warning">Recettes d'après RPGSoluce (version PS4). La source ne donne pas les effets de la nourriture ni de la plupart des potions : seules les recettes sont indiquées. Les effets sont à compléter en jeu.</div>
+
+  <div class="card warning"><strong>Effets selon le wiki Fextralife (source secondaire, non vérifiés en jeu).</strong> Potions d'armure physique et magique : 26, 92, 221 puis 431 points, durée 5 tours (les petites gagnent +5 % par niveau de Géomancien ou d'Hydrosophiste). Potions de résistance : 15 %, 50 %, 75 % puis 90 %, durées 3, 3, 2 puis 2 tours. Potions de soins : 30, 120, 290, 650 puis 1 220 PV. Élixir de soin : +70 PV et retire certains effets de statut. Les valeurs de soin peuvent venir d'une version antérieure : à vérifier.</div>
+
+  <p><input id="q" type="search" placeholder="Filtrer par nom, type ou effet…" class="filter-input"></p>
+  <h2 id="poisons">Poisons</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Résultat</th><th>Composants</th></tr></thead>
+    <tbody>
+      <tr><td>Bouteille moyenne de poison</td><td>Petite bouteille de poison + Augmentine, ou 2 × Petite bouteille de poison</td></tr>
+      <tr><td>Grande bouteille de poison</td><td>2 × Bouteille moyenne de poison, ou Bouteille moyenne de poison + Augmentine</td></tr>
+      <tr><td>Énorme fiole de poison</td><td>2 × Grande bouteille de poison, ou Grande bouteille de poison + Augmentine de grande qualité</td></tr>
+      <tr><td>Fiole de poison géante</td><td>Énorme fiole de poison + Augmentine ultime</td></tr>
+      <tr><td>Petite bouteille de poison</td><td>Petite potion de soins + Serre de Zaikk ; ou Bouteille vide + Amanite tue-mouches ; ou Bouteille vide + Tonneau de vase</td></tr>
+      <tr><td>Poison renforcé par le Néant</td><td>Fragments de bois de vie contaminés par le Néant + Petite bouteille de poison</td></tr>
+      <tr><td>Élixir de poison</td><td>Élixir de soins + Serre de Zaikk</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="soins">Soins</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Résultat</th><th>Composants</th></tr></thead>
+    <tbody>
+      <tr><td>Petite potion de soins</td><td>Bouteille vide + Cèpe ; ou Petite bouteille de poison + Teinture pour tissus rouge</td></tr>
+      <tr><td>Potion moyenne de soins</td><td>Petite potion de soins + Augmentine ; ou Bouteille moyenne de poison + Teinture pour tissus rouge ; ou 2 × Petite potion de soins</td></tr>
+      <tr><td>Potion de soins</td><td>2 × Potion moyenne de soins ; ou Grande bouteille de poison + Teinture pour tissus rouge</td></tr>
+      <tr><td>Grande potion de soins</td><td>Teinture pour tissus rouge + Poison renforcé par le Néant</td></tr>
+      <tr><td>Énorme potion de soins</td><td>2 × Potion de soins</td></tr>
+      <tr><td>Potion de soins géante</td><td>2 × Énorme potion de soins</td></tr>
+      <tr><td>Élixir de soins</td><td>Bouteille vide + Achillée</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="attributs">Attributs</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Résultat</th><th>Composants</th></tr></thead>
+    <tbody>
+      <tr><td>Petite potion d&#x27;Intelligence</td><td>Bouteille vide + Calocère</td></tr>
+      <tr><td>Petite potion de Constitution</td><td>Bouteille vide + Farhangite</td></tr>
+      <tr><td>Petite potion de Dextérité</td><td>Bouteille vide + Bolet</td></tr>
+      <tr><td>Petite potion de Force</td><td>Bouteille vide + Imposture d&#x27;améthyste</td></tr>
+      <tr><td>Petite potion de Perception</td><td>Bouteille vide + Vesse-de-loup</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="resistances-et-armure">Résistances et armure</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Résultat</th><th>Composants</th></tr></thead>
+    <tbody>
+      <tr><td>Petite potion de résistance générale</td><td>Bouteille vide + Trompette-des-morts</td></tr>
+      <tr><td>Petite potion de résistance à l&#x27;air</td><td>Bouteille vide + Champigelée</td></tr>
+      <tr><td>Potion de résistance au feu</td><td>Bouteille vide + Guépinie</td></tr>
+      <tr><td>Potion de résistance à l&#x27;eau</td><td>Bouteille vide + Lactarius indigo</td></tr>
+      <tr><td>Potion de résistance à la terre</td><td>Bouteille vide + Spathularia</td></tr>
+      <tr><td>Grande potion de résistance au feu</td><td>2 × Potion moyenne de résistance au feu</td></tr>
+      <tr><td>Grande potion de résistance à la terre</td><td>2 × Potion moyenne de résistance à la terre</td></tr>
+      <tr><td>Potion de volonté de fer</td><td>Bouteille vide + Essence de feu (au choix)</td></tr>
+      <tr><td>Petite potion d&#x27;armure magique</td><td>Bouteille vide + Bois-murmure</td></tr>
+      <tr><td>Potion moyenne d&#x27;armure magique</td><td>2 × Petite potion d&#x27;armure magique</td></tr>
+      <tr><td>Grande potion d&#x27;armure magique</td><td>2 × Potion moyenne d&#x27;armure magique</td></tr>
+      <tr><td>Potion d&#x27;armure physique</td><td>Bouteille vide + Amadouvier</td></tr>
+      <tr><td>Potion moyenne d&#x27;armure physique</td><td>2 × Potion d&#x27;armure physique</td></tr>
+      <tr><td>Grande potion d&#x27;armure physique</td><td>2 × Potion moyenne d&#x27;armure physique (la source signale un bug de nom corrigé, à vérifier en jeu)</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="autres-potions-et-melanges">Autres potions et mélanges</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Résultat</th><th>Composants</th></tr></thead>
+    <tbody>
+      <tr><td>Essence de rose de sang</td><td>Bouteille vide + Rose de sang</td></tr>
+      <tr><td>Infusion de sorcière</td><td>Œil de sorcière + Bolet + Augmentine (au choix)</td></tr>
+      <tr><td>Potion d&#x27;invisibilité</td><td>Bouteille vide + Chanterelle</td></tr>
+      <tr><td>Potion de Peau de méduse</td><td>Bouteille vide + Essence d&#x27;air (au choix)</td></tr>
+      <tr><td>Potion de Peau de pierre</td><td>Bouteille vide + Essence de terre (au choix)</td></tr>
+      <tr><td>Potions d&#x27;acrobaties</td><td>Bouteille vide + Essence d&#x27;eau (au choix)</td></tr>
+      <tr><td>Mélange d&#x27;herbes d&#x27;illumination</td><td>Drudanae + Calocère</td></tr>
+      <tr><td>Mélange d&#x27;herbes de férocité</td><td>Drudanae + Augmentine</td></tr>
+      <tr><td>Mélange d&#x27;herbes du courage</td><td>Drudanae + Farhangite</td></tr>
+      <tr><td>Puissant mélange d&#x27;herbes de férocité</td><td>Mélange d&#x27;herbes de férocité + Daurade cramoisie contaminée par le Néant</td></tr>
+      <tr><td>Puissant mélange d&#x27;herbes de vigilance</td><td>Mélange d&#x27;herbes de vigilance + Jaunet crêtevive contaminé par le Néant</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="nourriture">Nourriture</h2>
+  <div class="table-wrap long"><table>
+    <thead><tr><th>Nourriture</th><th>Composants</th></tr></thead>
+    <tbody>
+      <tr><td>Pain</td><td>Four + Pâte</td></tr>
+      <tr><td>Farine</td><td>Blé + Mortier et pilon</td></tr>
+      <tr><td>Pâte</td><td>Farine + Source d&#x27;eau (au choix) ; ou Farine + Lait (au choix) + Oeuf ; ou Farine + Lait (au choix)</td></tr>
+      <tr><td>Pâte à pain au fromage</td><td>Fromage + Pâte</td></tr>
+      <tr><td>Pâte à pizza</td><td>Sauce tomate + Pâte</td></tr>
+      <tr><td>Pâte à tarte aux pommes</td><td>Pomme + Pâte</td></tr>
+      <tr><td>Pâte à tourte au poisson</td><td>Poisson (au choix) + Pâte</td></tr>
+      <tr><td>Porridge</td><td>Blé + Lait</td></tr>
+      <tr><td>Porridge de pomme de terre</td><td>Pomme de terre + Lait (au choix)</td></tr>
+      <tr><td>Pomme de terre cuite</td><td>Marmite en train de bouillir + Pomme de terre</td></tr>
+      <tr><td>Frites froides</td><td>Dague (au choix) + Pomme de terre ; ou Couteau (au choix) + Pomme de terre</td></tr>
+      <tr><td>Frites de Rivellon</td><td>Marmite en train de bouillir + Frites froides</td></tr>
+      <tr><td>Purée froide</td><td>Pomme de terre + Marteau (au choix)</td></tr>
+      <tr><td>Purée</td><td>Four + Purée froide ; ou Pomme de terre cuite + Lait (au choix) ; ou Marmite en train de bouillir + Purée froide</td></tr>
+      <tr><td>Sauce tomate</td><td>Tomate + Marteau (au choix)</td></tr>
+      <tr><td>Soupe de citrouille</td><td>Marmite en train de bouillir + Citrouille</td></tr>
+      <tr><td>Dîner</td><td>Marmite en train de bouillir + Viande (au choix) ; ou Marmite en train de bouillir + Œuf ; ou Four + Poisson (au choix) ; ou Four + Œuf ; ou Four + Viande (au choix) ; ou Marmite en train de bouillir + Poisson (au choix)</td></tr>
+      <tr><td>Ragoût de nain</td><td>Dîner + Source de bière (au choix)</td></tr>
+      <tr><td>Ragoût à la mode elfique</td><td>Dîner + Sauce tomate</td></tr>
+      <tr><td>Cuisine portative</td><td>Marmite + Feu de camp</td></tr>
+      <tr><td>Pot de miel</td><td>Ruche + Pot de miel vide</td></tr>
+      <tr><td>Bouteille de vin</td><td>Tonneau de vin + Bouteille de vin vide</td></tr>
+    </tbody>
+  </table></div>
+
+
+  <h2 id="grenades">Grenades</h2>
+  <p>Recettes selon RPGSoluce. La source ne donne pas les effets.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Résultat</th><th>Composants</th></tr></thead>
+    <tbody>
+      <tr><td>Bombe à clous</td><td>Grenade vide + Bouteille cassée ; ou Grenade vide + Clous</td></tr>
+      <tr><td>Bombe à eau</td><td>Intestins + Source d'eau (au choix)</td></tr>
+      <tr><td>Grenade cauchemardesque</td><td>Boîte vide + Âme tourmentée (au choix)</td></tr>
+      <tr><td>Grenade chimique</td><td>Boîte vide + Intestins</td></tr>
+      <tr><td>Grenade de givre</td><td>Grenade vide + Essence d'eau (au choix)</td></tr>
+      <tr><td>Grenade de tempête ardente</td><td>Bouteille remplie de pétrole + Mèche</td></tr>
+      <tr><td>Grenade foudroyante</td><td>Boîte vide + Essence d'air (au choix)</td></tr>
+      <tr><td>Grenade sismique</td><td>Boîte vide + Essence de terre (au choix)</td></tr>
+      <tr><td>Grenade toxique</td><td>Boîte vide + Œufs pourris ; ou Boîte vide + Source de poison (au choix)</td></tr>
+      <tr><td>Grenade à fragmentation</td><td>Grenade vide + Essence de feu (au choix)</td></tr>
+      <tr><td>Grenade à vers mentaux</td><td>Grenade vide + Jarre de vers mentaux</td></tr>
+      <tr><td>Grenade éblouissante</td><td>Boîte vide + Potion de résistance à l'air (au choix) ; ou Boîte vide + Champigelée</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="fleches">Flèches</h2>
+  <p>Recettes selon RPGSoluce. La source ne décrit l'effet d'aucune flèche.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Résultat</th><th>Composants</th></tr></thead>
+    <tbody>
+      <tr><td>Flèche</td><td>Fût de flèche + Pointe de flèche</td></tr>
+      <tr><td>Flèche d'eau</td><td>Flèche ou fût (au choix) + Pointe de flèche d'eau</td></tr>
+      <tr><td>Flèche d'eau bénite</td><td>Orbe ensorcelé + Flèche d'eau</td></tr>
+      <tr><td>Flèche de choc</td><td>Flèche ou fût (au choix) + Pointe de flèche de choc</td></tr>
+      <tr><td>Flèche de feu</td><td>Flèche ou fût (au choix) + Pointe de flèche de feu</td></tr>
+      <tr><td>Flèche empoisonnée</td><td>Flèche ou fût (au choix) + Pointe de flèche empoisonnée</td></tr>
+      <tr><td>Flèche explosive</td><td>Flèche ou fût (au choix) + Pointe de flèche explosive</td></tr>
+      <tr><td>Flèche givrante</td><td>Flèche ou fût (au choix) + Pointe de flèche givrante</td></tr>
+      <tr><td>Flèche renversante</td><td>Flèche ou fût (au choix) + Pointe de flèche renversante</td></tr>
+      <tr><td>Flèche à nuage empoisonné</td><td>Flèche ou fût (au choix) + Pointe de flèche à nuage empoisonné</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="autres-objets-de-fabrication">Autres objets de fabrication</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Résultat</th><th>Composants</th></tr></thead>
+    <tbody>
+      <tr><td>Bouillie de bois</td><td>Copeaux de bois + Source d'eau (au choix)</td></tr>
+      <tr><td>Ragoût contaminé</td><td>Ragoût plein de viande + Poisson contaminé par le Néant (au choix)</td></tr>
+      <tr><td>Idole de renaissance brillante</td><td>Parchemin de Résurrection + Idole de renaissance ternie (utile pour la quête « La toile du désir », voir la page <a href="duo.html">Duo</a>)</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="sources">Sources</h2>
+  <ul>
+    <li><a href="https://www.rpgsoluce.com/soluces/ps4/dos2/guides/art-potions.htm">RPGSoluce : potions</a></li>
+    <li><a href="https://www.rpgsoluce.com/soluces/ps4/dos2/guides/art-nourriture.htm">RPGSoluce : nourriture</a></li>
+    <li><a href="https://www.rpgsoluce.com/soluces/ps4/dos2/guides/art-grenades.htm">RPGSoluce : grenades</a></li>
+    <li><a href="https://www.rpgsoluce.com/soluces/ps4/dos2/guides/art-fleches.htm">RPGSoluce : flèches</a></li>
+    <li><a href="https://www.rpgsoluce.com/soluces/ps4/dos2/guides/art-objets.htm">RPGSoluce : objets</a></li>
+  </ul>
+
+  <footer>Guide communautaire non officiel. Aucun lien avec Larian Studios. Version PS4 de la source.</footer>
+</main>
+<script src="theme.js"></script>
+<script>
+(function(){var q=document.getElementById('q');if(!q)return;q.addEventListener('input',function(e){var v=e.target.value.toLowerCase();document.querySelectorAll('tbody tr').forEach(function(r){r.style.display=r.textContent.toLowerCase().indexOf(v)>-1?'':'none';});});})();
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<header class="top">
+  <div class="wrap brand">
+    <h1>Fortune's Weave Companion</h1>
+    @if (state.routes().length) {
+      <label class="route">Route
+        <select [value]="state.current()" (change)="onRoute($event)" aria-label="Route de jeu">
+          @for (r of state.routes(); track r.id) {
+            <option [value]="r.id" [selected]="r.id === state.current()">{{ r.label }}</option>
+          }
+        </select>
+      </label>
+    }
+  </div>
+  <nav class="wrap tabs" aria-label="Sections">
+    @for (t of tabs; track t.path) {
+      <a [routerLink]="t.path" routerLinkActive="active" ariaCurrentWhenActive="page">{{ t.label }}</a>
+    }
+  </nav>
+</header>
+
+<main class="wrap">
+  @if (state.error()) {
+    <p class="panel accent warn" role="alert">{{ state.error() }}</p>
+  } @else {
+    <router-outlet />
+  }
+</main>

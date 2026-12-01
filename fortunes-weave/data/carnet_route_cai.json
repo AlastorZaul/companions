@@ -1,0 +1,1955 @@
+{
+  "baseTeam": [
+    "Cai",
+    "Peter",
+    "Tialla",
+    "Guzran",
+    "Ultand"
+  ],
+  "bird": {
+    "Alexandra": [
+      [
+        "Foyer à Tellus",
+        "Déployer les ailes"
+      ],
+      [
+        "Plumes",
+        "Se lisser les plumes"
+      ],
+      [
+        "Ragots",
+        "Être intimidant"
+      ],
+      [
+        "Endroits dangereux",
+        "Hocher la tête"
+      ],
+      [
+        "Rencontre avec Bucephalus",
+        "Hocher la tête"
+      ],
+      [
+        "Planer",
+        "Déployer les ailes"
+      ],
+      [
+        "Confiance au combat",
+        "Fixer du regard"
+      ],
+      [
+        "Surnom « Vierge d'argent »",
+        "Déployer les ailes"
+      ],
+      [
+        "Longues chevauchées",
+        "Déployer les ailes"
+      ],
+      [
+        "Souvenirs heureux de ses parents",
+        "Chanter une belle mélodie"
+      ]
+    ],
+    "Cai": [
+      [
+        "Comment on devient adulte, au juste ?",
+        "Fixer du regard"
+      ],
+      [
+        "Tu crois que je serai un jour meilleur à la lance que mon père ?",
+        "Hocher la tête"
+      ],
+      [
+        "Ça fait du bien de se détendre un peu, hein ?",
+        "Chanter une belle mélodie"
+      ],
+      [
+        "On dirait parfois que les gens devinent ce que je pense…",
+        "Pencher la tête"
+      ],
+      [
+        "Ce serait amusant de jouer à cache-cache avec toi !",
+        "Battre des ailes"
+      ],
+      [
+        "Je ne supporte pas la lâcheté…",
+        "Hocher la tête"
+      ],
+      [
+        "C'est fou comme les oiseaux sont rapides, tu pourrais esquiver n'importe quoi !",
+        "Déployer les ailes"
+      ],
+      [
+        "J'entends parfois un joli chant d'oiseau. C'est toi ?",
+        "Chanter une belle mélodie"
+      ],
+      [
+        "Je me demande à quoi ressemble le monde vu par tes yeux.",
+        "Fixer du regard"
+      ],
+      [
+        "Journée parfaite pour la pêche !",
+        "Déployer les ailes"
+      ]
+    ],
+    "Catania": [
+      [
+        "Apparence",
+        "Déployer les ailes"
+      ],
+      [
+        "Partenaire idéal",
+        "Chanter doucement"
+      ],
+      [
+        "S'amuser seule",
+        "Déployer les ailes"
+      ],
+      [
+        "Cicatrice",
+        "Hocher la tête"
+      ],
+      [
+        "Voix chantée",
+        "Chanter une belle mélodie"
+      ],
+      [
+        "Conduite",
+        "Hocher la tête"
+      ],
+      [
+        "Qualité",
+        "Fixer du regard"
+      ],
+      [
+        "Poches vides",
+        "Être intimidant"
+      ],
+      [
+        "Chute d'une noble",
+        "Chanter doucement"
+      ],
+      [
+        "Palais du pégase",
+        "Chanter doucement"
+      ]
+    ],
+    "Dante": [
+      [
+        "Visages d'oiseaux",
+        "Fixer du regard"
+      ],
+      [
+        "Substances enivrantes",
+        "Pencher la tête"
+      ],
+      [
+        "Chants d'oiseaux chez lui",
+        "Chanter une belle mélodie"
+      ],
+      [
+        "Chef-d'œuvre de son père",
+        "Hocher la tête"
+      ],
+      [
+        "Ailes pour ses recherches",
+        "Déployer les ailes"
+      ],
+      [
+        "Langues humaines",
+        "Pencher la tête"
+      ],
+      [
+        "La ville",
+        "Fixer du regard"
+      ],
+      [
+        "Idées d'histoire au temple",
+        "Hocher la tête"
+      ],
+      [
+        "Prochain chef-d'œuvre",
+        "Déployer les ailes"
+      ],
+      [
+        "Voix de démon",
+        "Pencher la tête"
+      ]
+    ],
+    "Esmeralda": [
+      [
+        "Sa mère",
+        "Déployer les ailes"
+      ],
+      [
+        "Offre de poisson",
+        "Déployer les ailes"
+      ],
+      [
+        "Chanter en pêchant",
+        "Chanter une belle mélodie"
+      ],
+      [
+        "Son père et la mer",
+        "Hocher la tête"
+      ],
+      [
+        "Fêtes nobles",
+        "Danser"
+      ],
+      [
+        "Déteste les menteurs",
+        "Hocher la tête"
+      ],
+      [
+        "Jolis yeux",
+        "Fixer du regard"
+      ],
+      [
+        "Les gars de Dagsion",
+        "Hocher la tête"
+      ],
+      [
+        "Ne pas sentir l'oiseau",
+        "Être intimidant"
+      ],
+      [
+        "Être méprisée",
+        "Pencher la tête"
+      ]
+    ],
+    "Guzran": [
+      [
+        "Envie de dormir",
+        "Faire un salto"
+      ],
+      [
+        "Vivre pleinement",
+        "Déployer les ailes"
+      ],
+      [
+        "Frappé par une dame",
+        "Pencher la tête"
+      ],
+      [
+        "Cicatrices et surnom",
+        "Hocher la tête"
+      ],
+      [
+        "Regard déterminé",
+        "Hocher la tête"
+      ],
+      [
+        "Mercenaires aguerris",
+        "Hocher la tête"
+      ],
+      [
+        "Gens qu'il a aidés",
+        "Pencher la tête"
+      ],
+      [
+        "Cris de guerre",
+        "Hocher la tête"
+      ],
+      [
+        "Vraie forme d'oiseau",
+        "Pencher la tête"
+      ],
+      [
+        "Repas",
+        "Hocher la tête"
+      ]
+    ],
+    "Halvin": [
+      [
+        "Étui à accessoires",
+        "Chanter doucement"
+      ],
+      [
+        "Artisanat",
+        "Déployer les ailes"
+      ],
+      [
+        "Oiseau de magicien",
+        "Pencher la tête"
+      ],
+      [
+        "Talent au combat",
+        "Hocher la tête"
+      ],
+      [
+        "Sucreries",
+        "Fixer du regard"
+      ],
+      [
+        "Nasshim",
+        "Déployer les ailes"
+      ],
+      [
+        "Tour de spectacle",
+        "Faire un salto"
+      ],
+      [
+        "Inquiétude pour l'avenir",
+        "Battre des ailes"
+      ],
+      [
+        "Famille et village natal",
+        "Chanter une belle mélodie"
+      ],
+      [
+        "Légumes",
+        "Hocher la tête"
+      ]
+    ],
+    "Inyoni": [
+      [
+        "Perdre la notion du temps",
+        "Chanter une belle mélodie"
+      ],
+      [
+        "Mots horribles",
+        "Chanter une belle mélodie"
+      ],
+      [
+        "Famille et amis",
+        "Hocher la tête"
+      ],
+      [
+        "Chasser les oiseaux",
+        "Être intimidant"
+      ],
+      [
+        "Ne laisser aucune impression",
+        "Pencher la tête"
+      ],
+      [
+        "Arc d'Ugo",
+        "Pencher la tête"
+      ],
+      [
+        "Hommes qui la harcèlent",
+        "Être intimidant"
+      ],
+      [
+        "Discours du village",
+        "Pencher la tête"
+      ],
+      [
+        "Ordre de Mithras",
+        "Hocher la tête"
+      ]
+    ],
+    "Mikaela": [
+      [
+        "Mariage de sa mère",
+        "Hocher la tête"
+      ],
+      [
+        "Chanter",
+        "Chanter une belle mélodie"
+      ],
+      [
+        "Bagarre de taverne",
+        "Pencher la tête"
+      ],
+      [
+        "Cuisine de sa sœur",
+        "Déployer les ailes"
+      ],
+      [
+        "Serrer fort",
+        "Être intimidant"
+      ],
+      [
+        "Dettes",
+        "Hocher la tête"
+      ],
+      [
+        "Argent",
+        "Pencher la tête"
+      ],
+      [
+        "Gens suspects",
+        "Hocher la tête"
+      ],
+      [
+        "Mari",
+        "Pencher la tête"
+      ],
+      [
+        "Protéger ses proches",
+        "Déployer les ailes"
+      ]
+    ],
+    "Mu": [
+      [
+        "Son père lui manque",
+        "Pencher la tête"
+      ],
+      [
+        "Plantes médicinales",
+        "Hocher la tête"
+      ],
+      [
+        "Chant de sa mère",
+        "Chanter une belle mélodie"
+      ],
+      [
+        "Sirocco coureur de jupons",
+        "Hocher la tête"
+      ],
+      [
+        "Offre de cuisiner",
+        "Hocher timidement la tête"
+      ],
+      [
+        "Regard gentil",
+        "Fixer du regard"
+      ],
+      [
+        "Traitée comme une enfant",
+        "Déployer les ailes"
+      ],
+      [
+        "Mère insistante",
+        "Pencher la tête"
+      ],
+      [
+        "Envie d'aider",
+        "Déployer les ailes"
+      ],
+      [
+        "Entraînement avec sa mère",
+        "Être intimidant"
+      ]
+    ],
+    "Ninae": [
+      [
+        "Nuages",
+        "Regarder le ciel"
+      ],
+      [
+        "Être crainte",
+        "Fixer du regard"
+      ],
+      [
+        "Solitude",
+        "Hocher la tête"
+      ],
+      [
+        "Esprits",
+        "Déployer les ailes"
+      ],
+      [
+        "Compagnons invisibles",
+        "Pencher la tête"
+      ],
+      [
+        "Insectes",
+        "Hocher la tête"
+      ],
+      [
+        "Être incomprise",
+        "Pencher la tête"
+      ],
+      [
+        "La mort",
+        "Pencher la tête"
+      ],
+      [
+        "Prier",
+        "Chanter une belle mélodie"
+      ]
+    ],
+    "Noctula": [
+      [
+        "Défis du mariage",
+        "Hocher la tête"
+      ],
+      [
+        "Tradition du combat loyal",
+        "Chanter fièrement"
+      ],
+      [
+        "Savoir-faire de montagne",
+        "Hocher la tête"
+      ],
+      [
+        "Se battre à mains nues",
+        "Hocher la tête"
+      ],
+      [
+        "Entraînement au mont Orgus",
+        "Être intimidant"
+      ],
+      [
+        "Nouvelle prise de lutte dansée",
+        "Faire un salto"
+      ],
+      [
+        "Un surnom",
+        "Pencher la tête"
+      ],
+      [
+        "Frère voyageur",
+        "Battre des ailes"
+      ],
+      [
+        "Quelque chose arrive bientôt",
+        "Fixer du regard"
+      ],
+      [
+        "Être seule",
+        "Déployer les ailes"
+      ]
+    ],
+    "Nuzzuo": [
+      [
+        "Vie en ville",
+        "Battre des ailes"
+      ],
+      [
+        "Repas",
+        "Battre des ailes"
+      ],
+      [
+        "Vivre avec la nature",
+        "Déployer les ailes"
+      ],
+      [
+        "Plumes en bataille",
+        "Rester immobile"
+      ],
+      [
+        "Rester fidèle à soi",
+        "Déployer les ailes"
+      ],
+      [
+        "Anciens chefs",
+        "Chanter doucement"
+      ],
+      [
+        "Flèches empoisonnées",
+        "Être intimidant"
+      ],
+      [
+        "Présages",
+        "Être intimidant"
+      ],
+      [
+        "Loi du plus fort",
+        "Hocher la tête"
+      ],
+      [
+        "Isolement",
+        "Hocher la tête"
+      ]
+    ],
+    "Olympia": [
+      [
+        "Reconnue comme la Rose bleue",
+        "Déployer les ailes"
+      ],
+      [
+        "Rivalité avec Leilidahna",
+        "Déployer les ailes"
+      ],
+      [
+        "Kalla",
+        "Hocher la tête"
+      ],
+      [
+        "Répétition manquée",
+        "Chanter une belle mélodie"
+      ],
+      [
+        "Travaux manuels",
+        "Pencher la tête"
+      ],
+      [
+        "Émotions dans la musique",
+        "Hocher la tête"
+      ],
+      [
+        "Confiance en son chant",
+        "Chanter doucement"
+      ],
+      [
+        "Composer un poème",
+        "Faire un salto"
+      ],
+      [
+        "Maternité",
+        "Pencher la tête"
+      ],
+      [
+        "Arbres en fleurs",
+        "Hocher la tête"
+      ]
+    ],
+    "Peter": [
+      [
+        "Sentiments pour Tialla",
+        "Chanter une belle mélodie"
+      ],
+      [
+        "Peur de se battre",
+        "Déployer les ailes"
+      ],
+      [
+        "Jambes qui tremblent",
+        "Déployer les ailes"
+      ],
+      [
+        "Bruits d'animaux",
+        "Hocher la tête"
+      ],
+      [
+        "Arbre ginji",
+        "Déployer les ailes"
+      ],
+      [
+        "Rêve d'un bel oiseau",
+        "Pencher la tête"
+      ],
+      [
+        "Nuages",
+        "Déployer les ailes"
+      ],
+      [
+        "Rester éveillé",
+        "Hocher la tête"
+      ],
+      [
+        "Bruits de la forêt",
+        "Chanter une belle mélodie"
+      ],
+      [
+        "Affronter les épreuves",
+        "Fixer du regard"
+      ]
+    ],
+    "Sirocco": [
+      [
+        "Hommes mal fagotés",
+        "Hocher la tête"
+      ],
+      [
+        "Être envié",
+        "Fixer du regard"
+      ],
+      [
+        "Tempête de grêle",
+        "Hocher la tête"
+      ],
+      [
+        "Gazouillis",
+        "Hocher la tête"
+      ],
+      [
+        "Jouer un air ensemble",
+        "Chanter une belle mélodie"
+      ],
+      [
+        "Reconnaître une volée",
+        "Déployer les ailes"
+      ],
+      [
+        "Beauté de Kalla",
+        "Fixer du regard"
+      ],
+      [
+        "Voir le monde",
+        "Fixer du regard"
+      ],
+      [
+        "Nom venu de Kalla",
+        "Hocher la tête"
+      ],
+      [
+        "Poésie ratée",
+        "Chanter une belle mélodie"
+      ]
+    ],
+    "Sofia": [
+      [
+        "Trop proche quand elle a faim",
+        "Fixer du regard"
+      ],
+      [
+        "Seigneur Solel",
+        "Hocher la tête"
+      ],
+      [
+        "Festins de son père",
+        "Déployer les ailes"
+      ],
+      [
+        "Gros appétit",
+        "Chanter doucement"
+      ],
+      [
+        "Noms mignons",
+        "Pencher la tête"
+      ],
+      [
+        "Plats épicés",
+        "Pencher la tête"
+      ],
+      [
+        "Jamais pompette",
+        "Pencher la tête"
+      ],
+      [
+        "Fort de Lyoshan",
+        "Hocher la tête"
+      ],
+      [
+        "Surnom « petit oiseau »",
+        "Déployer les ailes"
+      ],
+      [
+        "Te cuisiner",
+        "Être intimidant"
+      ]
+    ],
+    "Tialla": [
+      [
+        "Je vois tant d'intelligence dans tes yeux",
+        "Fixer du regard"
+      ],
+      [
+        "J'aime m'allonger au soleil, toi aussi ?",
+        "Déployer les ailes"
+      ],
+      [
+        "Je manque d'expérience, mais j'ai beaucoup étudié",
+        "Déployer les ailes"
+      ],
+      [
+        "J'aimerais être un oiseau et voler jusqu'à la bibliothèque du temple",
+        "Battre des ailes"
+      ],
+      [
+        "Le barde entendu avec grand-père",
+        "Chanter une belle mélodie"
+      ],
+      [
+        "Si le pire doit arriver, à quoi bon lutter ?",
+        "Pencher la tête"
+      ],
+      [
+        "Trop réfléchir, ça embrouille la tête",
+        "Chanter une belle mélodie"
+      ],
+      [
+        "La technique sans le savoir ne sert pas à grand-chose",
+        "Hocher la tête"
+      ],
+      [
+        "Ces lunettes de grand-père sont jolies, non ?",
+        "Hocher la tête"
+      ],
+      [
+        "Tu as un si beau plumage, je peux regarder ?",
+        "Déployer les ailes"
+      ]
+    ],
+    "Ultand": [
+      [
+        "Aurai-je une famille heureuse plus tard ?",
+        "Hocher la tête"
+      ],
+      [
+        "Mes économies ne vont pas grossir toutes seules…",
+        "Pencher la tête"
+      ],
+      [
+        "Je pourrais écouter les bardes toute la journée",
+        "Chanter une belle mélodie"
+      ],
+      [
+        "Pas que du poisson tous les jours, quand même ?",
+        "Pencher la tête"
+      ],
+      [
+        "Parfois, on ne peut pas s'empêcher de répondre à ses supérieurs",
+        "Hocher la tête"
+      ],
+      [
+        "Elle te plaît, cette coiffure ?",
+        "Hocher la tête"
+      ],
+      [
+        "Je suis épuisée, j'aurais besoin d'être chouchoutée…",
+        "Chanter une belle mélodie"
+      ],
+      [
+        "Te regarder m'apaise",
+        "Fixer du regard"
+      ],
+      [
+        "Comment se faire remarquer de quelqu'un qu'on aime ?",
+        "Déployer les ailes"
+      ],
+      [
+        "Tu es trop mignon, je peux t'emmener chez moi ?",
+        "Être intimidant"
+      ]
+    ]
+  },
+  "chGoals": {
+    "7": {
+      "avant": [
+        [
+          "c7-fish",
+          "Pêcher 1 Poisson du paradis au lac Brontès (pour Ninae)"
+        ],
+        [
+          "c7-bows",
+          "Acheter 3 Arcs en fer (pour Nuzzuo)"
+        ],
+        [
+          "c7-fianna",
+          "Fianna (soutien 3 au renom 8) : un cadeau adoré chaque semaine, puis l'inviter à l'auberge"
+        ],
+        [
+          "c7-ninae",
+          "Ninae (soutien 3) : un cadeau adoré chaque semaine et des repas à l'auberge"
+        ],
+        [
+          "c7-gold",
+          "Mettre 3 000 G de côté pour Fianna"
+        ],
+        [
+          "c7-dates",
+          "Planter tes Dattes dans le champ de Cai dès que tu en as (Halvin)"
+        ]
+      ],
+      "pendant": [
+        [
+          "c7-lame",
+          "Tour 1 : ramasser la Lame purificatrice lâchée par Talimun"
+        ],
+        [
+          "c7-cav",
+          "Déployer des cavaliers : les obstacles sont bas"
+        ],
+        [
+          "c7-undead",
+          "Morts-vivants (Faveur des Enfers, −50 % de dégâts non efficaces) : Lame purificatrice et Séraphin"
+        ]
+      ]
+    },
+    "8": {
+      "avant": [
+        [
+          "c8-exam",
+          "Examen avancé de Cai : Cavalerie légère (licence avancée chez l'examinateur de Dagsion)"
+        ],
+        [
+          "c8-olympia",
+          "Lancer les 3 quêtes d'Olympia"
+        ],
+        [
+          "c8-horse",
+          "Capturer un Cheval de Ferghana pour Cai (Sunset Road, appât légumes de bonne qualité) ; vérifier à l'écurie qu'il a Canto (débloqué au lien 3)"
+        ],
+        [
+          "c8-prom-tialla",
+          "Tialla niveau 20 : examen Prêtre (Physic au rang C de magie blanche)"
+        ],
+        [
+          "c8-prom-ultand",
+          "Ultand niveau 20 : examen Prêtre"
+        ],
+        [
+          "c8-prom-noctula",
+          "Noctula niveau 20 : examen Lutteur (pugilat, son meilleur rang) ou Brigand (hache)"
+        ],
+        [
+          "c8-tialla",
+          "Tialla : viser Troubadour pour la magie noire"
+        ]
+      ],
+      "pendant": [
+        [
+          "c8-leda",
+          "Arène : vaincre Leda et la bête démoniaque (Cai ne doit pas tomber)"
+        ],
+        [
+          "c8-kills",
+          "Laisser les coups fatals à Tialla, Ultand et Noctula (Ninae et Alexandra affaiblissent)"
+        ]
+      ]
+    },
+    "9": {
+      "avant": [
+        [
+          "c9-short",
+          "Temps libre court (3/9 – 11/9) : fais d'abord les priorités"
+        ],
+        [
+          "c9-dates",
+          "Quête des Dattes (« Huge, Hairy Beasts », colporteur de la Compagnie Vandahl) avant le 11/9"
+        ],
+        [
+          "c9-star",
+          "Fin de l'enquête au temple d'Aurora : récupérer la Lance étoilée (Lance C, efficace contre la cavalerie, capacité « Blinding Starlight » = attaque magique à portée 1-2) et l'ajouter au convoi"
+        ],
+        [
+          "c9-heal",
+          "Ultand absente pendant tout le chapitre (quêtes comprises) : Tialla est la seule soigneuse, prends des potions en plus"
+        ]
+      ],
+      "pendant": []
+    },
+    "10": {
+      "avant": [
+        [
+          "c10-bertrand",
+          "Paralogue de Bertrand (17/9 – 25/9) : Peppe, Gaitz, Très gros lingot"
+        ],
+        [
+          "c10-talimun",
+          "Paralogue de Talimun (17/9 – 22/9 ou 1/10 – 12/10) : Ursula, Lame purificatrice"
+        ],
+        [
+          "c10-solel",
+          "Paralogue de Solel (24/9 – 5/10) : Orichalque"
+        ]
+      ],
+      "pendant": [
+        [
+          "c10-gold",
+          "Ramasser les deux armes dorées lancées par le public"
+        ]
+      ]
+    },
+    "11": {
+      "avant": [
+        [
+          "c11-orchel",
+          "Paralogue d'Orchel (18/10 – 20/10) : Diego, Bâton de soin"
+        ]
+      ],
+      "pendant": []
+    },
+    "12": {
+      "avant": [
+        [
+          "c12-last",
+          "Dernières recrues avant la fin de la Partie I : elles reviennent en Partie III"
+        ]
+      ],
+      "pendant": []
+    }
+  },
+  "chapters": [
+    [
+      "Prol. 2",
+      "La Terre en ruine",
+      "The Ruined Land",
+      "Vaincre Lind",
+      "Tutoriel. Coffre de la Grotte des hérétiques : une Concoction, perdue sinon."
+    ],
+    [
+      "1",
+      "Tumulte à Ribeira",
+      "Uproar in Ribeira",
+      "Prendre le Joyau rouge, vaincre Nero",
+      "Frappe avec Peter ou Tialla, achève avec Cai pour le soutien. Les fourrés protègent Cai."
+    ],
+    [
+      "2",
+      "La Route de la capitale",
+      "Road to the Capital",
+      "Vaincre tous les ennemis, protéger la caravane",
+      "Castor gère seul le coin nord-est. Manquable : scène Castor/Centurio à l'est."
+    ],
+    [
+      "3",
+      "Séparations et espoirs",
+      "Partings and Hopes",
+      "Vaincre Goliath",
+      "Ultand en invité. Questions de Yang Jie. Quête « Barrette perdue » avant le 28/2."
+    ],
+    [
+      "4",
+      "Le Festival des forts",
+      "Festival of the Strong",
+      "Vaincre Zarcone",
+      "Theodora et Orchel combattent avec toi (défaite s'ils tombent). 24 tours de temps libre (non vérifié). Scène optionnelle avec Bertrand sous l'arène : rang d'épée de Cai en plus."
+    ],
+    [
+      "5",
+      "Le Combat de Cai",
+      "Cai's Battle",
+      "Vaincre Benditz",
+      "Cai devient Cavalier Ornius. Coffres manquables (Zambato au sud, Écu en fer au nord) : tue les porteurs de clés. 104 tours de temps libre."
+    ],
+    [
+      "6",
+      "Vers la terre de Cybèle",
+      "To the Land of Cybele",
+      "Vaincre Nuzzuo",
+      "Ultand rejoint. Manquables : coffre de lingots au nord-ouest (clé sur un Devin), scène de la fresque de Tialla. 120 tours de temps libre."
+    ],
+    [
+      "7",
+      "Intérêts opposés",
+      "Opposed Agendas",
+      "Vaincre Inyoni",
+      "Lame purificatrice lâchée par Talimun : prends-la au tour 1. Obstacles bas : prends des cavaliers. Morts-vivants avec la Faveur des Enfers."
+    ],
+    [
+      "8",
+      "Sentiments inébranlables",
+      "Unyielding Feelings",
+      "Arène : vaincre Leda et la bête démoniaque",
+      "Buccar rejoint en invité. Pas de récompense d'arme : la Lance étoilée est donnée au chapitre 9."
+    ],
+    [
+      "9",
+      "Mystère au temple d'Aurora",
+      "Mystery at Aurora's Temple",
+      "Vaincre Zenzele",
+      "Lance étoilée offerte à la fin de l'enquête au temple, avant le combat. Temps libre court (3/9–11/9). Ultand absente dès le début du chapitre, quêtes du temps libre comprises."
+    ],
+    [
+      "10",
+      "Un temps précieux",
+      "Precious Time",
+      "Demi-finale : vaincre Theodora",
+      "Le public lance deux armes dorées : ramasse-les, elles sont manquables."
+    ],
+    [
+      "11",
+      "Le Chaudron de Dagda",
+      "Dagda's Cauldron",
+      "Vaincre tous les ennemis",
+      "Paralogue d'Orchel entre le 18/10 et le 20/10."
+    ],
+    [
+      "12",
+      "Un seul souhait",
+      "Just One Wish",
+      "Vaincre Bertrand et Castor",
+      "Fin de la Partie I. La Partie II est la même que pour Leda."
+    ]
+  ],
+  "classes": [
+    [
+      "Cai",
+      "Cavalier Ornius (ch. 5)",
+      "Cavalerie légère (Cheval de Ferghana, Canto tôt)",
+      "Cavalier bardé",
+      "Chevalier aurichal → Le Cavalier (divine)"
+    ],
+    [
+      "Guzran",
+      "Chasseur",
+      "Escroc",
+      "Shido ou Rôdeur",
+      "Cherchombre"
+    ],
+    [
+      "Peter",
+      "Chasseur",
+      "Aurige",
+      "Cavalier sylvain ou Archer d'élite",
+      "Bow Adept"
+    ],
+    [
+      "Tialla",
+      "Devin",
+      "Prêtre (Physic au rang C)",
+      "Troubadour (montée, magie blanche et noire)",
+      "Valkyrium (temple de Jurah restauré)"
+    ],
+    [
+      "Ultand",
+      "Devin",
+      "Prêtre",
+      "Évêque pour l'instant ; Guardian (infanterie, soins +10) seulement une fois débloquée sur la route de Dietrich ou de Théodora",
+      "Sentinel (Partie III)"
+    ],
+    [
+      "Sofia",
+      "Devin",
+      "Prêtre",
+      "Évêque ou Troubadour",
+      "Polymathe"
+    ],
+    [
+      "Esmeralda",
+      "Soldat",
+      "Combattant cuirassé (sa classe actuelle)",
+      "Hoplite",
+      "Chevalier forteresse"
+    ],
+    [
+      "Goliath",
+      "Soldat",
+      "Combattant en armure",
+      "Hoplite",
+      "Chevalier forteresse"
+    ],
+    [
+      "Mu",
+      "Gladiateur",
+      "Épéiste",
+      "Shido ou Guerrier",
+      "Guerroyeur"
+    ],
+    [
+      "Noctula",
+      "Gladiateur",
+      "Brigand ou Lutteur",
+      "Guerrier",
+      "Guerroyeur"
+    ],
+    [
+      "Mikaela",
+      "Gladiateur",
+      "Brigand ou Lutteur",
+      "Guerrier",
+      "Guerroyeur"
+    ],
+    [
+      "Olympia",
+      "Devin",
+      "Prêtre",
+      "Évêque",
+      "Polymathe"
+    ],
+    [
+      "Sirocco",
+      "Devin",
+      "Shaman",
+      "Troubadour ou Vate",
+      "High Savant"
+    ],
+    [
+      "Dante",
+      "Devin",
+      "Shaman",
+      "Vate",
+      "Druide"
+    ],
+    [
+      "Fianna",
+      "Devin",
+      "Shaman",
+      "Troubadour",
+      "—"
+    ],
+    [
+      "Ninae",
+      "— (arrive en Cavalerie légère)",
+      "Cavalerie légère",
+      "Cavalier bardé",
+      "Chevalier aurichal"
+    ],
+    [
+      "Halvin",
+      "Chasseur",
+      "Archer (sa classe actuelle)",
+      "Cavalier sylvain (Équitation C, à cheval) ou Archer d'élite",
+      "Bow Knight ou Bow Adept"
+    ],
+    [
+      "Inyoni",
+      "Chasseur",
+      "Escroc",
+      "Archer d'élite",
+      "Bow Adept"
+    ],
+    [
+      "Catania",
+      "Chasseur ou Gladiateur",
+      "Épéiste",
+      "Shido",
+      "Sword Master"
+    ],
+    [
+      "Nuzzuo",
+      "Chasseur",
+      "Escroc (sa classe actuelle)",
+      "Rôdeur ou Shido",
+      "Cherchombre"
+    ],
+    [
+      "Loretta",
+      "Gladiateur",
+      "Épéiste",
+      "Shido",
+      "Sword Master"
+    ],
+    [
+      "Ludia",
+      "Gladiateur",
+      "Épéiste",
+      "Shido",
+      "Sword Master"
+    ],
+    [
+      "Gaitz",
+      "Gladiateur",
+      "Épéiste",
+      "Shido",
+      "Sword Master"
+    ],
+    [
+      "Lilian",
+      "Chasseur",
+      "Archer (sa classe actuelle)",
+      "Archer d'élite",
+      "Bow Adept"
+    ],
+    [
+      "Ursula",
+      "Chasseur",
+      "Escroc",
+      "Archer d'élite",
+      "Bow Adept"
+    ],
+    [
+      "Benditz",
+      "Chasseur",
+      "Aurige",
+      "Cavalier sylvain",
+      "Bow Knight"
+    ],
+    [
+      "Peppe",
+      "Chasseur",
+      "Aurige",
+      "Cavalier sylvain",
+      "Bow Knight"
+    ],
+    [
+      "Diego",
+      "Chasseur",
+      "Escroc",
+      "Rôdeur ou Shido",
+      "Cherchombre"
+    ],
+    [
+      "Alexandra",
+      "—",
+      "Soldat ailé (sa classe actuelle)",
+      "Chevalier pégase (à confirmer chez l'examinateur)",
+      "Celestial Trooper"
+    ],
+    [
+      "Yang Jie",
+      "Gladiateur ou Devin",
+      "Lutteur ou Prêtre",
+      "War Monk (pugilat + magie blanche)",
+      "Battle Master (alternative)"
+    ]
+  ],
+  "convoy": [
+    [
+      "Épées",
+      "Épée en bois",
+      "E",
+      1,
+      ""
+    ],
+    [
+      "Épées",
+      "Épée en bronze",
+      "D",
+      2,
+      ""
+    ],
+    [
+      "Épées",
+      "Épée d'élu",
+      "E",
+      1,
+      "Confère +1 à la jauge d'embrasement des alliés adjacents (risque de Burst si elle se remplit)."
+    ],
+    [
+      "Épées",
+      "Épée royale",
+      "E",
+      1,
+      "Permet d'utiliser la capacité Feu d'Ennea EX."
+    ],
+    [
+      "Épées",
+      "Zambato",
+      "D",
+      1,
+      "Efficace contre la cavalerie."
+    ],
+    [
+      "Lances",
+      "Lance en bois",
+      "D",
+      1,
+      ""
+    ],
+    [
+      "Lances",
+      "Lance en bronze",
+      "D",
+      1,
+      ""
+    ],
+    [
+      "Lances",
+      "Hallebarde",
+      "C",
+      1,
+      "Efficace contre la cavalerie et les armures."
+    ],
+    [
+      "Lances",
+      "Lance d'élu",
+      "C",
+      1,
+      "Arme légendaire d'une princesse des glaces (pas d'effet indiqué)."
+    ],
+    [
+      "Haches",
+      "Hache de fer",
+      "E",
+      1,
+      ""
+    ],
+    [
+      "Haches",
+      "Massue",
+      "D",
+      1,
+      ""
+    ],
+    [
+      "Arcs",
+      "Arc en bois",
+      "D",
+      1,
+      ""
+    ],
+    [
+      "Arcs",
+      "Arc en bronze",
+      "D",
+      1,
+      ""
+    ],
+    [
+      "Arcs",
+      "Arc de chasseur",
+      "C",
+      1,
+      "Efficace contre les bêtes."
+    ],
+    [
+      "Arcs",
+      "Arc anti cavalerie",
+      "C",
+      1,
+      "Efficace contre la cavalerie et les volants."
+    ],
+    [
+      "Gantelets",
+      "Gantelets en bronze",
+      "D",
+      1,
+      ""
+    ],
+    [
+      "Gantelets",
+      "Gantelets en fer",
+      "E",
+      1,
+      ""
+    ],
+    [
+      "Gantelets",
+      "Breidablik",
+      "E",
+      1,
+      "Attaque magique. Augmente les points de soutien gagnés. Capacité Lumière d'union."
+    ],
+    [
+      "Écus",
+      "Écu en fer",
+      "",
+      1,
+      ""
+    ],
+    [
+      "Écus",
+      "Écu talisman",
+      "",
+      1,
+      "Défense +1, Résistance +2."
+    ],
+    [
+      "Accessoires",
+      "Bâton de soin",
+      "",
+      1,
+      "Augmente les soins."
+    ],
+    [
+      "Accessoires",
+      "Gemme Frénésie",
+      "",
+      1,
+      "Dégâts ×1,5 en attaquant avec une capacité. Activation 10 %."
+    ],
+    [
+      "Accessoires",
+      "Gemme Miracle",
+      "",
+      1,
+      "Aucun dégât subi lors d'une attaque. Activation 3 %."
+    ],
+    [
+      "Accessoires",
+      "Amulette anti-arc",
+      "",
+      1,
+      "Précision et Esquive +15 contre un ennemi armé d'un arc."
+    ],
+    [
+      "Accessoires",
+      "Anneau d'archer",
+      "",
+      1,
+      "Précision +5."
+    ],
+    [
+      "Potions",
+      "Potion",
+      "",
+      8,
+      ""
+    ]
+  ],
+  "id": "cai",
+  "label": "Cai",
+  "mountGoal": {
+    "Alexandra": "Son pégase",
+    "Cai": "Objectif : Cheval de Ferghana",
+    "Halvin": "Plus tard : un cheval pour Cavalier sylvain",
+    "Tialla": "Plus tard : un cheval pour Troubadour"
+  },
+  "order": [
+    "Cai",
+    "Tialla",
+    "Guzran",
+    "Ultand",
+    "Noctula",
+    "Peter",
+    "Mikaela",
+    "Yang Jie"
+  ],
+  "paralogues": [
+    [
+      "Bertrand",
+      "Match amical contre le roi de Brigid",
+      "Friendly Match with Brigid's King",
+      "17/9 – 25/9",
+      "Recrute Peppe et Gaitz, Très gros lingot"
+    ],
+    [
+      "Talimun",
+      "Le Secret de la carriole disparue",
+      "Secret of the Vanished Carriage",
+      "17/9 – 22/9, ou 1/10 – 12/10",
+      "Recrute Ursula, Lame purificatrice"
+    ],
+    [
+      "Solel",
+      "Le Secret doré (non vérifié)",
+      "Golden Secret",
+      "24/9 – 5/10",
+      "Orichalque, boutique de nuit d'Anna"
+    ],
+    [
+      "Orchel",
+      "Les Regrets d'Orchel",
+      "Orchel's Regret",
+      "18/10 – 20/10",
+      "Recrute Diego, Bâton de soin"
+    ]
+  ],
+  "progress": [
+    [
+      "barrette",
+      "Chapitre 3 : quête de gentillesse « Barrette perdue » avant le 28/2"
+    ],
+    [
+      "ornius",
+      "Chapitre 5 : Cai devient Cavalier Ornius aux écuries"
+    ],
+    [
+      "lame",
+      "Chapitre 7 : Lame purificatrice ramassée au tour 1"
+    ],
+    [
+      "bertrand",
+      "Paralogue de Bertrand (Peppe, Gaitz), entre le 17/9 et le 25/9"
+    ],
+    [
+      "talimun",
+      "Paralogue de Talimun (Ursula, Lame purificatrice)"
+    ],
+    [
+      "solel",
+      "Paralogue de Solel (Orichalque, boutique de nuit d'Anna)"
+    ],
+    [
+      "orchel",
+      "Paralogue d'Orchel (Diego), entre le 18/10 et le 20/10"
+    ],
+    [
+      "fin",
+      "Partie I terminée avec Cai"
+    ]
+  ],
+  "recItems": {
+    "Dadao": "2 Kothar Gar",
+    "Goliath": "3 Viandes de géant",
+    "Halvin": "10 Dattes",
+    "Kiroc": "8 Eaux pures",
+    "Loretta": "3 Épées en fer",
+    "Lysander": "5 Lances en fer",
+    "Mu": "3 Glirmosa",
+    "Nezha": "3 Viandes de ver des sables",
+    "Ninae": "1 Poisson du paradis",
+    "Nuzzuo": "3 Arcs en fer",
+    "Nydine": "2 Haches de bronze"
+  },
+  "recruits": [
+    {
+      "cond": "—",
+      "leda": false,
+      "name": "Noctula",
+      "prio": 0,
+      "renown": 4,
+      "support": 1
+    },
+    {
+      "cond": "Objectif long terme (Dattes lentes à réunir). 10 Dattes : quête « Huge, Hairy Beasts » (colporteur de la Compagnie Vandahl à Dagsion, combat au col Moonwatch, avant le 11/9) = 2 Dattes, puis les planter avec le talent Champ de Cai et replanter une partie de chaque récolte",
+      "leda": true,
+      "name": "Halvin",
+      "prio": 1,
+      "renown": 5,
+      "support": 3
+    },
+    {
+      "cond": "3 000 G",
+      "leda": false,
+      "name": "Mikaela",
+      "prio": 0,
+      "renown": 5,
+      "support": 3
+    },
+    {
+      "cond": "1 Poisson du paradis (lac Brontès)",
+      "leda": true,
+      "name": "Ninae",
+      "prio": 2,
+      "renown": 6,
+      "support": 3
+    },
+    {
+      "cond": "3 Arcs en fer",
+      "leda": false,
+      "name": "Nuzzuo",
+      "prio": 0,
+      "renown": 6,
+      "support": 2
+    },
+    {
+      "cond": "—",
+      "leda": false,
+      "name": "Alexandra",
+      "prio": 0,
+      "renown": 7,
+      "support": 2
+    },
+    {
+      "cond": "Quête : bêtes marines près du cap Damasen",
+      "leda": false,
+      "name": "Esmeralda",
+      "prio": 0,
+      "renown": 7,
+      "support": 2
+    },
+    {
+      "cond": "6 000 G",
+      "leda": true,
+      "name": "Inyoni",
+      "prio": 2,
+      "renown": 8,
+      "support": 3
+    },
+    {
+      "cond": "3 quêtes (ou 3 Gouttes écarlates selon une autre source)",
+      "leda": true,
+      "name": "Olympia",
+      "prio": 2,
+      "renown": 8,
+      "support": 3
+    },
+    {
+      "cond": "3 Glirmosa",
+      "leda": true,
+      "name": "Mu",
+      "prio": 2,
+      "renown": 9,
+      "support": 3
+    },
+    {
+      "cond": "Quête de recrutement",
+      "leda": true,
+      "name": "Sirocco",
+      "prio": 2,
+      "renown": 9,
+      "support": 3
+    },
+    {
+      "cond": "—",
+      "leda": false,
+      "name": "Sofia",
+      "prio": 0,
+      "renown": 9,
+      "support": 3
+    },
+    {
+      "cond": "—",
+      "leda": true,
+      "name": "Catania",
+      "prio": 2,
+      "renown": 10,
+      "support": 3
+    },
+    {
+      "cond": "Paralogue de Bertrand (17/9 – 25/9)",
+      "leda": false,
+      "name": "Peppe",
+      "prio": 3,
+      "renown": 9,
+      "support": 1
+    },
+    {
+      "cond": "Paralogue de Talimun, répondre « Oui » trois fois",
+      "leda": false,
+      "name": "Ursula",
+      "prio": 3,
+      "renown": 10,
+      "support": 3
+    },
+    {
+      "cond": "Paralogue d'Orchel (18/10 – 20/10)",
+      "leda": false,
+      "name": "Diego",
+      "prio": 3,
+      "renown": 10,
+      "support": 3
+    },
+    {
+      "cond": "3 Viandes de géant",
+      "leda": false,
+      "name": "Goliath",
+      "prio": 1,
+      "renown": 7,
+      "support": 3
+    },
+    {
+      "cond": "3 Épées en fer",
+      "leda": false,
+      "name": "Loretta",
+      "prio": 1,
+      "renown": 7,
+      "support": 3
+    },
+    {
+      "cond": "5 000 G",
+      "leda": false,
+      "name": "Lilian",
+      "prio": 1,
+      "renown": 8,
+      "support": 2
+    },
+    {
+      "cond": "—",
+      "leda": false,
+      "name": "Benditz",
+      "prio": 1,
+      "renown": 9,
+      "support": 3
+    },
+    {
+      "cond": "Quête de recrutement",
+      "leda": false,
+      "name": "Ludia",
+      "prio": 1,
+      "renown": 9,
+      "support": 3
+    },
+    {
+      "cond": "8 000 G",
+      "leda": true,
+      "name": "Dante",
+      "prio": 1,
+      "renown": 10,
+      "support": 3
+    },
+    {
+      "cond": "Répondre Fromage, Lune, Pommes de terre",
+      "leda": false,
+      "name": "Yang Jie",
+      "prio": 4,
+      "renown": 3,
+      "support": 2
+    },
+    {
+      "cond": "3 Viandes de ver des sables",
+      "leda": false,
+      "name": "Nezha",
+      "prio": 4,
+      "renown": 6,
+      "support": 3
+    },
+    {
+      "cond": "2 Kothar Gar (pêche au pont d'Alcineus)",
+      "leda": true,
+      "name": "Dadao",
+      "prio": 4,
+      "renown": 7,
+      "support": 3
+    },
+    {
+      "cond": "8 Eaux pures",
+      "leda": true,
+      "name": "Kiroc",
+      "prio": 4,
+      "renown": 8,
+      "support": 3
+    },
+    {
+      "cond": "5 Lances en fer",
+      "leda": false,
+      "name": "Lysander",
+      "prio": 4,
+      "renown": 8,
+      "support": 3
+    },
+    {
+      "cond": "Pile ou face à 500 G : choisir Face",
+      "leda": true,
+      "name": "Simon",
+      "prio": 4,
+      "renown": 8,
+      "support": 3
+    },
+    {
+      "cond": "Négociation : refuser les premiers prix, pas une quatrième fois",
+      "leda": true,
+      "name": "Zarcone",
+      "prio": 4,
+      "renown": 8,
+      "support": 3
+    },
+    {
+      "cond": "3 quêtes",
+      "leda": false,
+      "name": "Jester",
+      "prio": 4,
+      "renown": 10,
+      "support": 3
+    },
+    {
+      "cond": "3 000 G",
+      "leda": false,
+      "name": "Fianna",
+      "prio": 0,
+      "renown": 8,
+      "support": 3
+    },
+    {
+      "cond": "Lui dire trois fois que tu as besoin de lui",
+      "leda": false,
+      "name": "Majide",
+      "prio": 5,
+      "renown": 5,
+      "support": 2
+    },
+    {
+      "cond": "2 Haches de bronze",
+      "leda": false,
+      "name": "Nydine",
+      "prio": 5,
+      "renown": 6,
+      "support": 1
+    },
+    {
+      "cond": "Quête de recrutement (niveau 30-35 conseillé)",
+      "leda": false,
+      "name": "Seteth",
+      "prio": 5,
+      "renown": 6,
+      "support": 3
+    },
+    {
+      "cond": "2 000 G",
+      "leda": true,
+      "name": "Jasmine",
+      "prio": 5,
+      "renown": 8,
+      "support": 1
+    },
+    {
+      "cond": "4 000 G",
+      "leda": true,
+      "name": "Io",
+      "prio": 5,
+      "renown": 10,
+      "support": 3
+    }
+  ],
+  "stateDoc": "guide/etat",
+  "team": [
+    [
+      "Cai",
+      "Cavalier Ornius",
+      "Épée D+, Lance C+, Hache D+",
+      "Oui",
+      {
+        "a1": "Lance d'élu",
+        "a2": "Hallebarde",
+        "a3": "Lance en bronze",
+        "acc": "Amulette anti-arc",
+        "ecu": "Écu en fer",
+        "pot": 1
+      }
+    ],
+    [
+      "Peter",
+      "Chasseur",
+      "Épée D, Arc D+",
+      "Oui",
+      {
+        "a1": "Arc en bronze",
+        "a2": "Arc en bois",
+        "a3": "Épée en bronze",
+        "acc": "Anneau d'archer",
+        "ecu": "",
+        "pot": 1
+      }
+    ],
+    [
+      "Tialla",
+      "Devin → Prêtre → Troubadour",
+      "Magie noire C, Magie blanche D+, Hache D",
+      "Oui",
+      {
+        "a1": "Sorts (grimoire)",
+        "a2": "Breidablik",
+        "a3": "",
+        "acc": "Gemme Miracle",
+        "ecu": "Écu talisman",
+        "pot": 1
+      }
+    ],
+    [
+      "Guzran",
+      "Chasseur",
+      "Épée C, Arc E+",
+      "Oui",
+      {
+        "a1": "Zambato",
+        "a2": "Épée en bronze",
+        "a3": "Épée royale",
+        "acc": "Gemme Frénésie",
+        "ecu": "",
+        "pot": 1
+      }
+    ],
+    [
+      "Ultand",
+      "Devin → Prêtre",
+      "Magie blanche D, Magie noire D",
+      "Oui",
+      {
+        "a1": "Sorts (grimoire)",
+        "a2": "",
+        "a3": "",
+        "acc": "Bâton de soin",
+        "ecu": "",
+        "pot": 1
+      }
+    ],
+    [
+      "Noctula",
+      "Gladiateur",
+      "Épée D+, Pugilat D+, Hache D",
+      "Oui",
+      {
+        "a1": "Gantelets en bronze",
+        "a2": "Hache de fer",
+        "a3": "Épée en bois",
+        "acc": "",
+        "ecu": "",
+        "pot": 1
+      }
+    ],
+    [
+      "Mikaela",
+      "Gladiateur",
+      "Épée D, Pugilat D, Hache D+",
+      "Remplaçant",
+      {
+        "a1": "Massue",
+        "a2": "Gantelets en fer",
+        "a3": "",
+        "acc": "",
+        "ecu": "",
+        "pot": 1
+      }
+    ]
+  ],
+  "training": [
+    [
+      "Exercices d'infanterie",
+      "Épée, Arc, Infanterie",
+      "Guzran + Nuzzuo",
+      "Deux Escrocs sur le même chemin (Rôdeur ou Shido, puis Cherchombre) : Épée et Arc pour les deux. Sinon Lilian + Peter (Arc et Infanterie)"
+    ],
+    [
+      "Exercices de combat",
+      "Épée, Hache, Pugilat",
+      "Noctula + Guzran",
+      "Noctula (Lutteur) : le Pugilat, sa seule arme. Guzran : la Hache D+ vers C, le rang qui lui manque pour la Véroquine (il a déjà Épée B). Sinon Mikaela"
+    ],
+    [
+      "Exercice en armure",
+      "Lance, Hache, Autorité, Cuirassé",
+      "Esmeralda + Ninae",
+      "Esmeralda (Combattant cuirassé) monte les quatre rangs d'un coup : Lance, Hache et Cuirassé pour Hoplite puis Chevalier forteresse. Ninae : Lance et Cuirassé pour Cavalier bardé. Sinon Mikaela pour la Hache"
+    ],
+    [
+      "Exercices de magie",
+      "Magie noire, Magie blanche, Autorité",
+      "Tialla + Ultand",
+      "Les deux Prêtres : magie blanche pour les soins, magie noire pour Troubadour (Tialla) et Évêque (Ultand). Pendant le chapitre 9 (Ultand absente) : Tialla + Yang Jie"
+    ],
+    [
+      "Exercice sur monture",
+      "Lance, Autorité, Équitation, Vol",
+      "Cai + Alexandra",
+      "Cai : Lance et Équitation. Alexandra : Lance et Vol. Sinon Halvin + Ninae : Équitation pour le futur Cavalier sylvain d'Halvin"
+    ]
+  ]
+}

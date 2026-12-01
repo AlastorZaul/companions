@@ -1,0 +1,777 @@
+{
+ "allocSig": "Amulette anti-arc:1|Anneau d'archer:1|Arc anti cavalerie:1|Arc de chasseur:1|Arc en bronze +2:1|Arc en fer:1|Arc long:1|Arc tempétueux:2|Arc venin:1|Breidablik:1|Bâton de soin:2|Bâton magique:1|Ecu anti-magie:1|Epée d'élu:1|Epée orage:1|Epée royale:1|Fer létal:2|Flagelleur curatif:1|Flissa:2|Gantelets en bronze +2:1|Gantelets en fer +1:1|Gemme Frénésie:1|Gemme Glorieuse:1|Gemme Miracle:1|Hache de fer:3|Hallebarde:1|Javelot:1|Lame purificatrice:2|Lance d'élue:1|Lance en bronze:1|Lance en fer +1:3|Marteau:1|Masque tourmente:1|Massue:1|Potion:1|Roue du cosmos:1|Veroquine:1|Zambato:1|Écu en fer:2|Écu talisman:1|Épée de bronze +2:1|Épée en fer +2:2",
+ "bird": "Cai",
+ "bless": {
+  "Aurora": 3,
+  "Credna": 0,
+  "Jurah": 1,
+  "Kalla": 1,
+  "Mars": 0,
+  "Smyrnos": 0
+ },
+ "chapters": {
+  "0": true,
+  "1": true,
+  "2": true,
+  "3": true,
+  "4": true,
+  "5": true,
+  "6": true,
+  "7": true,
+  "8": true
+ },
+ "combat": {
+  "absent": {
+   "Ultand": true
+  },
+  "chap": -1,
+  "foes": {
+   "bete": true,
+   "boss": false
+  },
+  "forced": {
+   "Ultand": false
+  },
+  "goal": "Vaincre tous les ennemis",
+  "note": "la carte est une plage avec des bêtes d'un côté et des épéistes de l'autre",
+  "slots": 6
+ },
+ "combatLast": {
+  "conseils": [
+   "Commence par regrouper l'équipe côté plage des bêtes et utilise les archers avec l'Arc de chasseur pour les abattre avant de te tourner vers les épéistes.",
+   "Garde Tialla derrière Noctula et Guzran, à portée de soin, et place Alexandra en flanc pour intercepter les épéistes qui contournent.",
+   "Contre les épéistes, laisse-les venir sur le sable en les attendant en formation serrée, puis achève-les avec Guzran et Lilian pour limiter les ripostes."
+  ],
+  "lecture": "Escarmouche sur une plage où il faut vaincre tous les ennemis : des bêtes d'un côté et des épéistes de l'autre, donc des archers munis de l'Arc de chasseur contre les bêtes, de la précision et des coups puissants contre les épéistes très esquivants, un soigneur solide et un terrain sableux qui ralentit les cavaliers.",
+  "quand": "2026-10-27T14:32:40.623Z",
+  "raisons": {
+   "Alexandra": "Soldat ailée qui ignore le sable, avec le Flagelleur curatif pour se soigner seule et une bonne résistance ; l'absence d'archers ennemis rend son vol sans risque, et elle peut harceler les deux fronts.",
+   "Guzran": "Escroc au rang B en épée avec le Zambato et le Fer létal, il offre des coups précis et puissants contre les épéistes et reste mobile sur le sable.",
+   "Halvin": "Rang C en arc et il possède déjà l'Arc de chasseur, efficace contre les bêtes, tandis que sa Gemme Glorieuse lui permet de se soigner seul.",
+   "Lilian": "Archère de niveau 25 avec un rang C+ en arc, elle apporte de la précision et des dégâts à distance contre les épéistes et les bêtes, et son Arc tempétueux aide à toucher les cibles esquivantes.",
+   "Mikaela": "Remplaçante en retard (niveau 15) avec un rang C en hache, utilisable pour gagner de l'expérience contre les épéistes si l'équipe est bien encadrée.",
+   "Ninae": "Remplaçante solide en cavalerie avec une forte résistance et un soin en duo, utile si le sable devient moins gênant ou s'il faut un second soutien.",
+   "Noctula": "Lutteuse de niveau 21 avec la Roue du cosmos, elle encaisse bien et frappe fort au corps à corps contre les épéistes à faible défense, avec la Gemme Miracle comme filet de sécurité.",
+   "Peter": "Remplaçant en retard (niveau 15) avec un rang C en arc, à faire entrer seulement pour récupérer des coups fatals sur des bêtes déjà affaiblies.",
+   "Tialla": "Soigneuse principale avec Bâton de soin, bonne résistance et Breidablik, elle maintient l'équipe en vie sur un combat à deux fronts."
+  },
+  "rem": [
+   "Ninae",
+   "Peter",
+   "Mikaela"
+  ],
+  "tit": [
+   "Halvin",
+   "Lilian",
+   "Tialla",
+   "Guzran",
+   "Noctula",
+   "Alexandra"
+  ]
+ },
+ "deploy": {
+  "Alexandra": "Oui",
+  "Cai": "Banc",
+  "Guzran": "Oui",
+  "Halvin": "Oui",
+  "Lilian": "Oui",
+  "Mikaela": "Remplaçant",
+  "Ninae": "Remplaçant",
+  "Noctula": "Oui",
+  "Nuzzuo": "Banc",
+  "Peter": "Remplaçant",
+  "Tialla": "Oui",
+  "Ultand": "Banc",
+  "Yang Jie": "Banc"
+ },
+ "equip": {
+  "Alexandra": {
+   "a1": "Lance en fer +1",
+   "a2": "Javelot",
+   "a3": "Hallebarde",
+   "acc": "Amulette anti-arc",
+   "ecu": "Écu talisman",
+   "pot": 1
+  },
+  "Cai": {
+   "a1": "",
+   "a2": "",
+   "a3": "",
+   "acc": "",
+   "ecu": "",
+   "pot": 0
+  },
+  "Guzran": {
+   "a1": "Fer létal",
+   "a2": "Zambato",
+   "a3": "Flissa",
+   "acc": "Gemme Frénésie",
+   "ecu": "",
+   "pot": 2
+  },
+  "Halvin": {
+   "a1": "Arc tempétueux",
+   "a2": "Arc long",
+   "a3": "Arc de chasseur",
+   "acc": "Gemme Glorieuse",
+   "ecu": "",
+   "pot": 1
+  },
+  "Lilian": {
+   "a1": "Arc tempétueux",
+   "a2": "Arc anti cavalerie",
+   "a3": "Arc venin",
+   "acc": "Anneau d'archer",
+   "ecu": "",
+   "pot": 1
+  },
+  "Mikaela": {
+   "a1": "Massue",
+   "a2": "Hache de fer",
+   "a3": "Marteau",
+   "acc": "",
+   "ecu": "",
+   "pot": 0
+  },
+  "Ninae": {
+   "a1": "Lance en fer +1",
+   "a2": "Lance en bronze",
+   "a3": "",
+   "acc": "",
+   "ecu": "",
+   "pot": 0
+  },
+  "Noctula": {
+   "a1": "Roue du cosmos",
+   "a2": "Gantelets en fer +1",
+   "a3": "Gantelets en bronze +2",
+   "acc": "Flagelleur curatif",
+   "ecu": "Écu en fer",
+   "pot": 2
+  },
+  "Nuzzuo": {
+   "a1": "",
+   "a2": "",
+   "a3": "",
+   "acc": "",
+   "ecu": "",
+   "pot": 0
+  },
+  "Peter": {
+   "a1": "Arc en fer",
+   "a2": "Arc en bronze +2",
+   "a3": "Fer létal",
+   "acc": "",
+   "ecu": "",
+   "pot": 0
+  },
+  "Tialla": {
+   "a1": "Sorts (grimoire)",
+   "a2": "Breidablik",
+   "a3": "",
+   "acc": "Bâton de soin",
+   "ecu": "Ecu anti-magie",
+   "pot": 1
+  },
+  "Ultand": {
+   "a1": "",
+   "a2": "",
+   "a3": "",
+   "acc": "",
+   "ecu": "",
+   "pot": 0
+  },
+  "Yang Jie": {
+   "a1": "",
+   "a2": "",
+   "a3": "",
+   "acc": "",
+   "ecu": "",
+   "pot": 0
+  }
+ },
+ "extraItems": {
+  "Arc en bronze +2": {
+   "cat": "Arcs",
+   "desc": "",
+   "qty": 1,
+   "rank": "E"
+  },
+  "Arc en fer": {
+   "cat": "Arcs",
+   "desc": "",
+   "qty": 1,
+   "rank": "D"
+  },
+  "Arc long": {
+   "cat": "Arcs",
+   "desc": "",
+   "qty": 1,
+   "rank": "C"
+  },
+  "Arc tempétueux": {
+   "cat": "Arcs",
+   "desc": "",
+   "qty": 2,
+   "rank": "C"
+  },
+  "Arc venin": {
+   "cat": "Arcs",
+   "desc": "",
+   "qty": 1,
+   "rank": "D"
+  },
+  "Bâton magique": {
+   "cat": "Accessoires",
+   "desc": "Magie +3",
+   "qty": 1,
+   "rank": ""
+  },
+  "Ecu anti-magie": {
+   "cat": "Écus",
+   "desc": "Défense +1, Résistance +5",
+   "qty": 1,
+   "rank": ""
+  },
+  "Epée d'élu": {
+   "cat": "Épées",
+   "desc": "Bcl +1",
+   "qty": 1,
+   "rank": "E"
+  },
+  "Epée orage": {
+   "cat": "Épées",
+   "desc": "Attaque magique",
+   "qty": 1,
+   "rank": "C"
+  },
+  "Epée royale": {
+   "cat": "Épées",
+   "desc": "Permet d'utiliser Feu d'Ennea EX",
+   "qty": 1,
+   "rank": "E"
+  },
+  "Fer létal": {
+   "cat": "Épées",
+   "desc": "",
+   "qty": 1,
+   "rank": "C"
+  },
+  "Flagelleur curatif": {
+   "cat": "Accessoires",
+   "desc": "Langue imprégnée d'une aura funèbre. Restaure des PV à l'unité après avoir vaincu un ennemi.",
+   "qty": 1,
+   "rank": ""
+  },
+  "Flissa": {
+   "cat": "Épées",
+   "desc": "",
+   "qty": 1,
+   "rank": "C"
+  },
+  "Gantelets en bronze +2": {
+   "cat": "Gantelets",
+   "desc": "",
+   "qty": 1,
+   "rank": "E"
+  },
+  "Gemme Glorieuse": {
+   "cat": "Accessoires",
+   "desc": "Restaure quelques pv à l'unité après avoir éliminé un ennemi",
+   "qty": 1,
+   "rank": ""
+  },
+  "Hallebarde": {
+   "cat": "Lances",
+   "desc": "Efficace contre les armures, Haches (D)",
+   "qty": 1,
+   "rank": "D"
+  },
+  "Javelot": {
+   "cat": "Lances",
+   "desc": "",
+   "qty": 1,
+   "rank": "D"
+  },
+  "Lame purificatrice": {
+   "cat": "Épées",
+   "desc": "",
+   "qty": 2,
+   "rank": "E"
+  },
+  "Lance en fer +1": {
+   "cat": "Lances",
+   "desc": "",
+   "qty": 3,
+   "rank": "D"
+  },
+  "Marteau": {
+   "cat": "Haches",
+   "desc": "Efficace contre les armures",
+   "qty": 1,
+   "rank": "D"
+  },
+  "Masque tourmente": {
+   "cat": "Accessoires",
+   "desc": "Masque imprégné d'une aura funèbre. Multiplie par 1,5 les dégâts infligés par l'unité si l'ennemi est dans un état de confusion",
+   "qty": 1,
+   "rank": ""
+  },
+  "Roue du cosmos": {
+   "cat": "Gantelets",
+   "desc": "Epée (Rang D)",
+   "qty": 1,
+   "rank": "C"
+  },
+  "Veroquine": {
+   "cat": "Épées",
+   "desc": "Haches (C), Fine épée magique imprégnée d'un pouvoir lugubre. Permet d'utiliser la capacité Elagage",
+   "qty": 1,
+   "rank": "B"
+  }
+ },
+ "filter": "0",
+ "giftScope": "cai",
+ "goals": {
+  "c7-cav": true,
+  "c7-lame": true,
+  "c7-undead": true,
+  "c8-exam": true,
+  "c8-horse": true,
+  "c8-kills": true,
+  "c8-prom-noctula": true,
+  "c8-prom-tialla": true,
+  "c8-prom-ultand": true,
+  "c9-heal": true
+ },
+ "hideRecruited": false,
+ "itemEdits": {
+  "Bâton de soin": {
+   "desc": "Augmente les soins de 10 PV"
+  },
+  "Gantelets en fer": {
+   "name": "Gantelets en fer +1",
+   "rank": "D"
+  },
+  "Hallebarde": {
+   "desc": "",
+   "name": "Lance de fer"
+  },
+  "Lance d'élu": {
+   "name": "Lance d'élue"
+  },
+  "Écu en fer": {
+   "desc": "Défense +3"
+  },
+  "Épée d'élu": {
+   "desc": "",
+   "name": "Épée de bronze +2"
+  },
+  "Épée royale": {
+   "desc": "",
+   "name": "Épée en fer +2"
+  }
+ },
+ "itemOrder": {
+  "Accessoires": [
+   "Bâton magique",
+   "Bâton de soin",
+   "Masque tourmente",
+   "Anneau d'archer",
+   "Gemme Frénésie",
+   "Gemme Glorieuse",
+   "Gemme Miracle",
+   "Amulette anti-arc",
+   "Flagelleur curatif"
+  ],
+  "Arcs": [
+   "Arc en bronze +2",
+   "Arc en fer",
+   "Arc de chasseur",
+   "Arc long",
+   "Arc anti cavalerie",
+   "Arc tempétueux",
+   "Arc venin"
+  ],
+  "Gantelets": [
+   "Gantelets en bronze +2",
+   "Gantelets en fer",
+   "Roue du cosmos",
+   "Breidablik"
+  ],
+  "Haches": [
+   "Hache de fer",
+   "Marteau",
+   "Massue"
+  ],
+  "Lances": [
+   "Lance en bronze",
+   "Lance en fer +1",
+   "Javelot",
+   "Hallebarde",
+   "Lance d'élu"
+  ],
+  "Épées": [
+   "Épée d'élu",
+   "Épée royale",
+   "Zambato",
+   "Fer létal",
+   "Flissa",
+   "Epée orage",
+   "Lame purificatrice",
+   "Veroquine"
+  ]
+ },
+ "lastTab": {
+  "cai": "persos",
+  "commun": "meca"
+ },
+ "persos": {
+  "Alexandra": {
+   "cls": "Soldat ailé",
+   "lvl": 23,
+   "mount": "Bucephalus (Duo: Enchainement, Frc +1, Vit +1, Res +1)",
+   "ranks": {
+    "Arc": "E",
+    "Autorité": "D",
+    "Cuirassé": "E",
+    "Hache": "D",
+    "Infanterie": "E",
+    "Lance": "C+",
+    "Magie blanche": "E",
+    "Magie noire": "E",
+    "Pugilat": "E",
+    "Vol": "C+",
+    "Épée": "C",
+    "Équitation": "D+"
+   },
+   "weapons": {
+    "Lance": true,
+    "Épée": true
+   }
+  },
+  "Cai": {
+   "cls": "Cavalerie légère",
+   "lvl": 21,
+   "mount": "Cheval de Ferghana (Mobilité, Frc +1, Tec +1)",
+   "ranks": {
+    "Arc": "D",
+    "Autorité": "C",
+    "Cuirassé": "D+",
+    "Infanterie": "C",
+    "Lance": "B",
+    "Magie blanche": "D+",
+    "Magie noire": "D",
+    "Pugilat": "D",
+    "Vol": "D+",
+    "Équitation": "C"
+   },
+   "weapons": {
+    "Hache": true,
+    "Lance": true,
+    "Épée": true
+   }
+  },
+  "Esmeralda": {
+   "cls": "Combattant cuirassé",
+   "lvl": 25,
+   "ranks": {
+    "Arc": "E",
+    "Autorité": "E",
+    "Cuirassé": "C+",
+    "Hache": "C",
+    "Infanterie": "E",
+    "Lance": "C+",
+    "Magie blanche": "E",
+    "Magie noire": "E",
+    "Pugilat": "E",
+    "Vol": "E",
+    "Épée": "E",
+    "Équitation": "E"
+   },
+   "weapons": {
+    "Hache": true,
+    "Lance": true,
+    "Épée": true
+   }
+  },
+  "Guzran": {
+   "cls": "Escroc",
+   "lvl": 25,
+   "ranks": {
+    "Arc": "C",
+    "Autorité": "D",
+    "Cuirassé": "E+",
+    "Hache": "D+",
+    "Infanterie": "C+",
+    "Lance": "D",
+    "Magie blanche": "E",
+    "Magie noire": "E",
+    "Pugilat": "D+",
+    "Vol": "E",
+    "Épée": "B",
+    "Équitation": "E"
+   },
+   "weapons": {
+    "Arc": true,
+    "Épée": true
+   }
+  },
+  "Halvin": {
+   "cls": "Archer",
+   "lvl": 23,
+   "ranks": {
+    "Arc": "C",
+    "Autorité": "E",
+    "Cuirassé": "E",
+    "Hache": "E",
+    "Infanterie": "E",
+    "Lance": "E",
+    "Magie blanche": "E",
+    "Magie noire": "E",
+    "Pugilat": "E",
+    "Vol": "E",
+    "Épée": "D",
+    "Équitation": "C"
+   },
+   "weapons": {
+    "Arc": true
+   }
+  },
+  "Lilian": {
+   "cls": "Archer",
+   "lvl": 25,
+   "ranks": {
+    "Arc": "C+",
+    "Autorité": "E",
+    "Cuirassé": "E",
+    "Hache": "E",
+    "Infanterie": "C+",
+    "Lance": "E",
+    "Magie blanche": "E",
+    "Magie noire": "E",
+    "Pugilat": "E",
+    "Vol": "E",
+    "Épée": "D",
+    "Équitation": "E"
+   },
+   "weapons": {
+    "Arc": true
+   }
+  },
+  "Mikaela": {
+   "lvl": 15,
+   "ranks": {
+    "Arc": "D+",
+    "Autorité": "D+",
+    "Cuirassé": "D+",
+    "Hache": "C",
+    "Infanterie": "E+",
+    "Lance": "D+",
+    "Magie blanche": "E",
+    "Magie noire": "E",
+    "Pugilat": "D+",
+    "Vol": "E",
+    "Épée": "D+",
+    "Équitation": "E+"
+   },
+   "weapons": {
+    "Hache": true,
+    "Épée": true
+   }
+  },
+  "Ninae": {
+   "cls": "Cavalerie légère",
+   "lvl": 24,
+   "mount": "Monoceros (Duo : Soin, Tec +1)",
+   "ranks": {
+    "Arc": "E",
+    "Autorité": "D",
+    "Cuirassé": "D",
+    "Hache": "D+",
+    "Infanterie": "E",
+    "Lance": "C+",
+    "Magie blanche": "C",
+    "Magie noire": "E",
+    "Pugilat": "E",
+    "Vol": "E",
+    "Épée": "C",
+    "Équitation": "C"
+   },
+   "weapons": {
+    "Hache": true,
+    "Lance": true,
+    "Épée": true
+   }
+  },
+  "Noctula": {
+   "cls": "Lutteur",
+   "lvl": 21,
+   "ranks": {
+    "Arc": "D",
+    "Autorité": "D",
+    "Cuirassé": "D",
+    "Hache": "C",
+    "Infanterie": "D+",
+    "Lance": "D",
+    "Magie blanche": "E",
+    "Magie noire": "E",
+    "Pugilat": "C",
+    "Vol": "E",
+    "Épée": "C",
+    "Équitation": "E"
+   },
+   "weapons": {
+    "Gantelets": true
+   }
+  },
+  "Nuzzuo": {
+   "cls": "Escroc",
+   "lvl": 23,
+   "ranks": {
+    "Arc": "C",
+    "Autorité": "E",
+    "Cuirassé": "E",
+    "Hache": "E",
+    "Infanterie": "E",
+    "Lance": "E",
+    "Magie blanche": "E",
+    "Magie noire": "E",
+    "Pugilat": "E+",
+    "Vol": "E",
+    "Épée": "C",
+    "Équitation": "E"
+   },
+   "weapons": {
+    "Arc": true,
+    "Épée": true
+   }
+  },
+  "Peter": {
+   "lvl": 15,
+   "ranks": {
+    "Arc": "C",
+    "Autorité": "D+",
+    "Cuirassé": "E",
+    "Hache": "E+",
+    "Infanterie": "C",
+    "Lance": "D+",
+    "Magie blanche": "E",
+    "Magie noire": "E",
+    "Pugilat": "E",
+    "Vol": "D",
+    "Épée": "C",
+    "Équitation": "D+"
+   },
+   "weapons": {
+    "Arc": true,
+    "Épée": true
+   }
+  },
+  "Tialla": {
+   "cls": "Prêtre → Troubadour",
+   "lvl": 23,
+   "ranks": {
+    "Arc": "E",
+    "Autorité": "C",
+    "Cuirassé": "E+",
+    "Infanterie": "D+",
+    "Lance": "D",
+    "Magie blanche": "C",
+    "Pugilat": "E+",
+    "Vol": "E",
+    "Épée": "E+",
+    "Équitation": "E"
+   },
+   "weapons": {
+    "Gantelets": true,
+    "Hache": true,
+    "Sorts": true
+   }
+  },
+  "Ultand": {
+   "cls": "Prêtre",
+   "lvl": 20,
+   "ranks": {
+    "Arc": "E",
+    "Autorité": "D+",
+    "Cuirassé": "D",
+    "Hache": "D",
+    "Infanterie": "D",
+    "Lance": "D+",
+    "Magie blanche": "D+",
+    "Magie noire": "D+",
+    "Pugilat": "E",
+    "Vol": "E",
+    "Épée": "E",
+    "Équitation": "E"
+   },
+   "weapons": {
+    "Gantelets": true,
+    "Hache": true,
+    "Sorts": true
+   }
+  },
+  "Yang Jie": {
+   "lvl": 13,
+   "ranks": {
+    "Arc": "E",
+    "Autorité": "E",
+    "Cuirassé": "E",
+    "Hache": "E+",
+    "Infanterie": "E",
+    "Lance": "E",
+    "Magie blanche": "D+",
+    "Magie noire": "D",
+    "Pugilat": "E",
+    "Vol": "E",
+    "Épée": "E",
+    "Équitation": "E"
+   },
+   "weapons": {
+    "Gantelets": true,
+    "Hache": true,
+    "Sorts": true,
+    "Épée": true
+   }
+  }
+ },
+ "prio": {},
+ "progress": {
+  "barrette": true,
+  "lame": true,
+  "ornius": true
+ },
+ "qty": {
+  "Bâton de soin": 2,
+  "Fer létal": 2,
+  "Flissa": 2,
+  "Hache de fer": 3,
+  "Hallebarde": 1,
+  "Potion": 1,
+  "Écu en fer": 2,
+  "Épée en fer +2": 2
+ },
+ "recruited": {
+  "Alexandra": true,
+  "Esmeralda": true,
+  "Halvin": true,
+  "Lilian": true,
+  "Mikaela": true,
+  "Ninae": true,
+  "Noctula": true,
+  "Nuzzuo": true,
+  "Yang Jie": true
+ },
+ "removed": {
+  "Arc en bois": true,
+  "Arc en bronze": true,
+  "Gantelets en bronze": true,
+  "Hallebarde": true,
+  "Lance en bois": true,
+  "Épée en bois": true,
+  "Épée en bronze": true
+ },
+ "renown": 8,
+ "slots": 6
+}

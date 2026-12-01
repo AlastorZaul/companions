@@ -1,0 +1,9 @@
+header.top { position: sticky; top: 0; z-index: 5; background: var(--surface); border-bottom: 1px solid var(--line); }
+.brand { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; padding-top: 12px; padding-bottom: 6px; }
+h1 { font-size: 1.6rem; margin: 0; letter-spacing: .02em; }
+.route { margin-left: auto; display: inline-flex; gap: 8px; align-items: center; font-weight: 600; color: var(--muted); }
+.tabs { display: flex; gap: 4px; overflow-x: auto; padding-bottom: 8px; }
+.tabs a { text-decoration: none; color: var(--muted); padding: 6px 12px; border-radius: 999px; border: 1px solid transparent; white-space: nowrap; font-weight: 500; }
+.tabs a:hover { color: var(--ink); }
+.tabs a.active { color: var(--sea); background: var(--sea-soft); border-color: var(--sea); }
+main { padding-top: 18px; padding-bottom: 48px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }

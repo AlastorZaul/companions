@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support loup solitaire : DOS2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="site-nav">
+  <details class="nav-group" open>
+    <summary class="nav-title">Démarrer</summary>
+    <a href="index.html">Accueil</a>
+    <a href="debutant.html">Débutant</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Builds</summary>
+    <a href="pyro.html">Pyro</a>
+    <a href="physique.html">Physique</a>
+    <a href="clerc.html">Clerc (Ecclésiastique)</a>
+    <a href="duo.html">Duo</a>
+    <a href="support-loup-solitaire.html" aria-current="page">Support loup solitaire</a>
+    <a href="builds-fextralife.html">Builds Fextralife</a>
+    <a href="archer-sanguin.html">Archer sanguin</a>
+    <a href="builds-maison.html">Builds maison</a>
+    <a href="classes.html">Classes</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Référence</summary>
+    <a href="races.html">Races</a>
+    <a href="creation-personnage.html">Création de personnage</a>
+    <a href="talents.html">Talents</a>
+    <a href="competences.html">Compétences</a>
+    <a class="spoiler-link" href="motscles.html">Mots-clés</a>
+    <a href="surfaces.html">Surfaces et états</a>
+    <a class="spoiler-link" href="personnages.html">Personnages</a>
+    <a href="loup-solitaire.html">Loup solitaire</a>
+    <a href="lexique.html">Lexique</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Équipement</summary>
+    <a class="spoiler-link" href="equipement.html">Équipement</a>
+    <a class="spoiler-link" href="uniques.html">Objets uniques</a>
+    <a href="armes-armures.html">Armes et armures</a>
+    <a href="consommables.html">Consommables</a>
+    <a href="marchands-artisanat.html">Marchands et artisanat</a>
+    <a href="arene.html">Arène</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Outils</summary>
+    <div class="tool-icons">
+      <a class="tool-icon" href="suggestions.html" title="Suggestions" aria-label="Suggestions"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2V17h6v-.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/></svg></a>
+      <a class="tool-icon" href="generateur.html" title="Générateur de builds" aria-label="Générateur de builds"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg></a>
+      <a class="tool-icon" href="verification.html" title="Vérification" aria-label="Vérification"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></a>
+      <a class="tool-icon" href="journal.html" title="Journal de test" aria-label="Journal de test"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="9" y1="7" x2="15" y2="7"/><line x1="9" y1="11" x2="15" y2="11"/><line x1="9" y1="15" x2="13" y2="15"/></svg></a>
+      <a class="tool-icon" href="calculateur.html" title="Calculateur" aria-label="Calculateur"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><line x1="16" y1="15" x2="16" y2="19"/><line x1="8" y1="19" x2="12" y2="19"/></svg></a>
+    </div>
+  </details>
+</nav>
+<main>
+
+  <h1>Support loup solitaire</h1>
+  <p class="subtitle">Un seul personnage qui assure le soutien : contrôle, soin, buffs et placement. Build tiré du guide « DOS2 Lone Wolf Support ». Non testé sur ce site.</p>
+
+  <details class="toc" open><summary>Sommaire</summary><ul><li><a href="#principe-du-build">Principe du build</a></li><li><a href="#deroule-par-acte">Déroulé par acte</a></li><li><a href="#progression-des-attributs">Progression des attributs</a></li><li><a href="#talents">Talents</a></li><li><a href="#competences-par-niveau">Compétences par niveau</a></li><li><a href="#competences-a-prendre-ensuite">Compétences à prendre ensuite</a></li><li><a href="#equipement-et-uniques">Équipement et uniques</a></li><li><a href="#race-et-personnages-d-origine">Race et personnages d'origine</a></li><li><a href="#sequences-de-tour">Séquences de tour</a></li><li><a href="#conseils-de-fin-de-build">Conseils de fin de build</a></li><li><a href="#limites">Limites</a></li><li><a href="#sources">Sources</a></li></ul></details>
+
+  <div class="card warning">
+    <p>Ce build est pensé pour jouer seul en mode Loup solitaire. Il peut aussi tenir le rôle de soutien dans un duo, mais la source ne le teste pas avec un partenaire. Les règles du mode sont sur la page <a href="loup-solitaire.html">Loup solitaire</a>, et l'organisation à deux sur la page <a href="duo.html">Duo</a>.</p>
+  </div>
+
+  <h2 id="principe-du-build">Principe du build</h2>
+  <p>Le personnage peut tout faire seul : soutenir, encaisser, soigner, renforcer les alliés, déplacer les ennemis et, si besoin, infliger des dégâts par invocation. Sa force est la mobilité : il attrape les ennemis, les regroupe et les immobilise, pour que le partenaire frappe une cible groupée. Le build n'a pas besoin des compétences de dégâts de niveau 16 et arrive à maturité plus tôt que la plupart des builds.</p>
+
+  <h2 id="deroule-par-acte">Déroulé par acte</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Acte</th><th>Priorité</th></tr></thead>
+    <tbody>
+      <tr><td>Acte 1</td><td>Aider à éliminer les ennemis pour faciliter la transition vers l'acte 2. Utiliser Incarnation, Tremblement de ver (l'emmêlement est irrésistible avec le Tortionnaire) et les tirs automatiques de l'arbalète sur les ennemis au corps à corps.</td></tr>
+      <tr><td>Acte 2</td><td>Regrouper et immobiliser les ennemis avec les outils de placement : Téléportation, Échange du néant (Nether Swap), Adrénaline, Sacrifice de chair et Greffe de peau.</td></tr>
+      <tr><td>Actes 3 et 4</td><td>Le build est déjà prêt. Apothéose arrive vers la fin de l'acte 2, puis Porte planaire. L'idée : rendre la porte gratuite grâce à Apothéose, puis utiliser Pion et Échange du néant pour aller presque partout, vite et à bas coût.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="progression-des-attributs">Progression des attributs</h2>
+  <p>Les abréviations (FIN, WIT, MEM, CON) sont celles de la source.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Niveau</th><th>Points et choix</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Loup solitaire, 2 Invocation, 2 Géomancien, 14 FIN, 12 WIT</td></tr>
+      <tr><td>2</td><td>4 Invocation, 16 FIN, 12 MEM</td></tr>
+      <tr><td>3</td><td>Tortionnaire, 6 Invocation, 20 FIN</td></tr>
+      <tr><td>4</td><td>8 Invocation, 24 FIN</td></tr>
+      <tr><td>5</td><td>10 Invocation, 16 MEM</td></tr>
+      <tr><td>6</td><td>2 Hydrosophiste, 18 MEM, 26 FIN</td></tr>
+      <tr><td>7</td><td>1 Polymorphe, 14 WIT, 20 MEM</td></tr>
+      <tr><td>8</td><td>Pion, 2 Polymorphe, 30 FIN</td></tr>
+      <tr><td>9</td><td>2 Aérothurge, 24 MEM</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Respécialisation au miroir magique</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Niveau</th><th>Changement</th></tr></thead>
+    <tbody>
+      <tr><td>Au niveau 9</td><td>-20 FIN, +16 MEM, +4 WIT, puis 40 MEM et 18 WIT au total</td></tr>
+      <tr><td>10</td><td>14 CON</td></tr>
+      <tr><td>11</td><td>16 CON, 22 WIT</td></tr>
+      <tr><td>12</td><td>18 CON, 24 WIT</td></tr>
+      <tr><td>13 à 17</td><td>40 WIT</td></tr>
+      <tr><td>18</td><td>Au choix du joueur</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="talents">Talents</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Niveau</th><th>Talent</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Loup solitaire</td></tr>
+      <tr><td>3</td><td>Tortionnaire</td></tr>
+      <tr><td>8</td><td>Pion</td></tr>
+      <tr><td>13</td><td>Far Out Man, All Skilled Up ou Mnemonic</td></tr>
+      <tr><td>18</td><td>Far Out Man, All Skilled Up ou Mnemonic</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="competences-par-niveau">Compétences par niveau</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Niveau</th><th>Compétences</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Fossil Strike (à remplacer par Éruption dès que possible), Conjure Incarnate, Elemental Totem</td></tr>
+      <tr><td>2</td><td>Farsight Infusion, Power Infusion</td></tr>
+      <tr><td>3</td><td>Worm Tremor</td></tr>
+      <tr><td>4</td><td>Haste (demande 1 Pyrokinésie, à obtenir tôt via l'équipement)</td></tr>
+      <tr><td>5</td><td>Mend Metal, Fortify, Peace of Mind (demande 1 Pyrokinésie)</td></tr>
+      <tr><td>6</td><td>Restoration, Soothing Cold, Armour of Frost, Adrenaline (demande 1 Scoundrel)</td></tr>
+      <tr><td>7</td><td>Chameleon Cloak</td></tr>
+      <tr><td>8</td><td>Heart of Steel, Spider Legs</td></tr>
+      <tr><td>9</td><td>Teleportation, Nether Swap, Uncanny Evasion</td></tr>
+    </tbody>
+  </table></div>
+  <p>Le niveau 4 demande Haste et le niveau 5 Peace of Mind : il faut donc une Pyrokinésie venant de l'équipement pour les obtenir. L'Iluminator (masse à une main) convient, mais demande 11 de Force. On peut atteindre ce seuil avec le Masque de force, équipé grâce à un Dîner ou à Peace of Mind.</p>
+  <p>Éruption est utile au début mais peut être retirée vers le niveau 12, quand Greffe de peau devient disponible.</p>
+
+  <h2 id="competences-a-prendre-ensuite">Compétences à prendre ensuite</h2>
+  <p>Après le niveau 9, le choix est libre. La source classe les compétences ainsi :</p>
+  <ul>
+    <li><strong>Obligatoires</strong> : Greffe de peau (réinitialise les cooldowns, donne des téléportations, des PA et de la mobilité) et Cape et dague (mobilité, utile avec Adrénaline).</li>
+    <li><strong>Presque obligatoires</strong> : Porte planaire (la pièce maîtresse des tours de placement, à utiliser avec Apothéose et Pion), Apothéose (rend la porte gratuite et permet de la lancer deux fois avec Greffe de peau ; uniquement si l'on suit la route Porte planaire), Phoenix Dive (mobilité ; à prendre plutôt pour les CC physiques) et Retraite tactique (mobilité et hâte sur soi-même).</li>
+    <li><strong>Très fortes</strong> : Pluie (révèle les ennemis furtifs et renforce l'état Mouillé, presque obligatoire avec un mage aérien), Bélier et Piétinement (CC physiques, à prendre avec un DD physique) et Ignition (ignore l'armure avec le Tortionnaire ; presque obligatoire avec un build pyro).</li>
+    <li><strong>Utiles</strong> : Rituel de guérison, Nettoyer les blessures, Premiers soins, Cage d'os, Vœu de mort, Survivre sur le fil, Bouclier rebondissant, Griffe du poulet, Empalement et Stase cryogénique (bouton d'urgence pour un allié ou un PNJ).</li>
+    <li><strong>Niche</strong> : Farsight, Frappe sanglante, Âme sœur, Toucher de décomposition, Provocation, Totem élémentaire, infusions électrique, poison ou feu, infusions maudites électrique, acide et nécrofeu (à lancer sous Apothéose), Défi et Ailes.</li>
+    <li><strong>À éviter</strong> : Chaînes de douleur (l'IA pense moins à attaquer le personnage, ce qui est l'inverse du but), Ange gardien (il faut être près du DD, ce qui gêne le placement), Bénédiction, infusion d'eau et infusion maudite d'eau.</li>
+  </ul>
+
+  <h2 id="equipement-et-uniques">Équipement et uniques</h2>
+  <h3>Acte 1</h3>
+  <ul>
+    <li>Chercher de la Finesse, de la Guerre ou de la Distance pour booster l'arbalète, et une pièce avec +1 Pyromancien.</li>
+    <li><strong>Larmes d'Astarté</strong> ou <strong>Anneau de Migo</strong> : donnent Restauration avant d'obtenir Hydrosophiste.</li>
+    <li><strong>Gants de téléportation</strong> : donnent Téléportation avant d'obtenir Aérothurge.</li>
+    <li><strong>Iluminator</strong> : +1 Pyro, seule raison de l'utiliser.</li>
+    <li><strong>Casque de force</strong> : +1 Force, pour équiper l'Iluminator au début.</li>
+  </ul>
+  <h3>Acte 2</h3>
+  <ul>
+    <li>Chercher de l'Initiative et de la Ruse, en gardant les points de combat utiles. Éviter de dépenser des points pour une seule compétence à un point (comme Pyromancien).</li>
+    <li>Un bouclier et une arme à une main. Attention à la CON : Sacrifice de chair peut faire tomber le bouclier.</li>
+    <li><strong>Lame de l'anneau noir</strong> : applique Décomposition aux cibles sans armure physique. Peu utile, mais intéressante si un ennemi survit aux premiers tours.</li>
+    <li><strong>Discipline de Loïc</strong> : baguette qui donne 3 MEM et 2 Pyro, sans emplacement de rune.</li>
+    <li><strong>Shattergrasp</strong> : 2 MEM et 2 Hydro, avec un emplacement de rune.</li>
+    <li><strong>Justice flamboyante</strong> : arme à une main optionnelle. Il faut vaincre Dallis deux fois pour l'obtenir. Déconseillée aux débutants.</li>
+  </ul>
+  <h3>Actes 3 et 4</h3>
+  <ul>
+    <li><strong>Lame de tempête éternelle</strong> : meilleure arme de soutien grâce à ses 3 MEM et 6 Initiative, avec un emplacement de rune. Souvent prise par le DD en premier.</li>
+    <li>Plusieurs uniques de l'acte 4 donnent beaucoup d'Initiative. Il faut ajuster l'ordre d'action avec le DD, quitte à se prêter du matériel. Ne pas jeter les anciennes pièces avec une bonne Initiative avant d'avoir mieux.</li>
+    <li><strong>Deflecteur de Kenn</strong> : bouclier de déflexion permanent et +6 CON.</li>
+    <li><strong>Ceinture antique</strong> : 10 à toutes les résistances et une régénération.</li>
+    <li><strong>Kallisteis</strong> : bottes avec 2 WIT et 6 Initiative. Les DD ont parfois besoin des 3 FIN de ces bottes : à donner si le DD en a besoin.</li>
+  </ul>
+
+  <h3>Runes et cadres de rune</h3>
+  <p>Un cadre de rune permet de placer plus d'effets, mais il ne peut pas être retiré et la rune ne peut plus être améliorée après la fusion. À n'utiliser que sur les grandes runes.</p>
+  <ul>
+    <li>Arme : Rune de maîtrise mystique, +1 à +3 WIT.</li>
+    <li>Plastron : Rune de maîtrise mystique, +1 à +3 CON.</li>
+    <li>Bouclier : Rune de maîtrise mystique, +1 à +3 CON.</li>
+    <li>Amulette : Rune de flamme mystique, +1 Pyromancien (indispensable pour ce build).</li>
+    <li>Amulette : Rune de maîtrise mystique, +1 à +3 MEM.</li>
+  </ul>
+  <p>Les artefacts éternels n'ont pas de choix évident. Ils peuvent être laissés au DD.</p>
+
+  <h2 id="race-et-personnages-d-origine">Race et personnages d'origine</h2>
+  <ul>
+    <li><strong>Humain personnalisé</strong> : bonne base, grâce à Dôme de protection et à Encourager. Il faut un masque de changement de race pour devenir elfe et utiliser Sacrifice de chair, puis retirer le masque (0 PA) pour Encourager. Plus simple si l'on oublie de redevenir elfe.</li>
+    <li><strong>Elfe personnalisé</strong> : Sacrifice de chair et Dôme de protection. Pour Encourager, commencer le combat en humain avec le masque, puis retirer le masque gratuitement. C'est la meilleure option pour préparer Encourager avant le combat.</li>
+    <li><strong>Lohse</strong> : Dôme de protection est utile, mais Chant de démence est peu intéressant, surtout avec une équipe physique.</li>
+    <li><strong>Sebille</strong> : Briser les chaînes ne servira probablement jamais, mais le personnage reste correct. Mêmes limites d'Encourager que pour l'elfe personnalisé.</li>
+    <li><strong>Fane</strong> : Distorsion temporelle est très utile, mais coûte 2 PA. Il est souvent meilleur pour le DD.</li>
+  </ul>
+
+  <h2 id="sequences-de-tour">Séquences de tour</h2>
+  <p>Le cœur du build : regrouper les ennemis.</p>
+  <p><code>Téléportation &gt; Blink* &gt; Échange du néant &gt; Sacrifice de chair &gt; Adrénaline &gt; Greffe de peau &gt; Adrénaline &gt; Sacrifice de chair &gt; Téléportation &gt; Blink &gt; Échange du néant &gt; Tremblement de ver</code></p>
+  <p>Plus rare, pour atteindre des ennemis éloignés avec Porte planaire :</p>
+  <p><code>Apothéose &gt; Porte planaire &gt; Pas libre &gt; Échange du néant &gt; Adrénaline &gt; Sacrifice de chair &gt; Téléportation &gt; Greffe de peau &gt; Adrénaline &gt; Sacrifice de chair &gt; Porte planaire &gt; Pas libre &gt; Échange du néant &gt; Téléportation &gt; Toile d'araignée</code></p>
+  <p><em>* Blink désigne les compétences comme Retraite tactique, Cape et dague et Phoenix Dive.</em></p>
+
+  <h2 id="conseils-de-fin-de-build">Conseils de fin de build</h2>
+  <ul>
+    <li>Sauter dans un combat avec Retraite tactique pour gagner des PA, ou préparer des buffs avec le partenaire avant l'engagement.</li>
+    <li>Quand le DD agit tôt dans le combat, on peut souvent se passer de Tremblement de ver et de Toile d'araignée : un seul ennemi agit avant le regroupement.</li>
+    <li>Le build est conçu pour le regroupement : il est plus efficace avec un DD qui fait des dégâts de zone.</li>
+    <li>Une vidéo d'exemple est proposée dans la source (voir Sources).</li>
+  </ul>
+
+  <h2 id="limites">Limites</h2>
+  <ul>
+    <li>Build issu d'une source externe, non testé sur ce site ni vérifié en jeu.</li>
+    <li>Les noms de compétences restent en anglais, comme dans la source. Vérifier les équivalents français sur la page <a href="competences.html">Compétences</a>.</li>
+    <li>Les éléments marqués spoilers par la source (Leçons d'académie et Dragon Stately, obtenus en fin de jeu) ne sont pas repris.</li>
+    <li>Les liens du planificateur (netlify) peuvent changer ou disparaître.</li>
+  </ul>
+
+  <h2 id="sources">Sources</h2>
+  <ul>
+    <li><a href="https://docs.google.com/spreadsheets/d/1s4sZahVvR1PFS5-VEMjzIyuqxreIGIbK1Nv2IWB-PkE/edit?usp=sharing">Guide « DOS2 Lone Wolf Support » (feuille partagée, auteur non indiqué)</a></li>
+    <li><a href="https://www.youtube.com/watch?v=7XP_IT3t5VI">Vidéo d'exemple citée par le guide</a></li>
+    <li><a href="https://divinity-2-planner.netlify.com/en/character/2/edit?data=v3-2,18,H,4m2w9cf3sw6m12w2ms3mc,egy6ohuoa3uoswu,2p4bp,waI_J,,T,s,h,YrYtYeFnAeGfYqCoCfCwSaSlNvPhHtYyPcPdPsAuWpWkClNnNdNrHiGzCpPaFhGnAnYnYcCjHf">Planificateur : build loup solitaire cité par le guide</a></li>
+  </ul>
+
+  <footer>Guide communautaire non officiel. Aucun lien avec Larian Studios. Contenu adapté d'un guide externe, à attribuer à son auteur.</footer>
+
+</main>
+<script src="theme.js"></script>
+</body>
+</html>

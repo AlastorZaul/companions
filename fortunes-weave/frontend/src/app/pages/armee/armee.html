@@ -1,0 +1,48 @@
+<p class="lead">Niveau, classe, rangs et armes autorisées par la classe de chaque perso. Tout s'enregistre dès que tu quittes un champ.</p>
+
+<div class="row" role="group" aria-label="Filtrer par statut">
+  @for (f of filters; track f) {
+    <button type="button" class="chip" [attr.aria-pressed]="filter() === f" (click)="filter.set(f)">{{ f }} ({{ counts()[f] }})</button>
+  }
+  <span class="note" aria-live="polite">{{ message() }}</span>
+</div>
+
+@if (loading()) {
+  <p class="note">Chargement de l'armée…</p>
+} @else {
+  <div class="grid">
+    @for (m of shown(); track m.name) {
+      <article class="panel card" [class.bench]="m.deploy === 'Banc'">
+        <div class="head">
+          <h3>{{ m.name }}</h3>
+          <label>Niv. <input type="number" min="1" max="99" [value]="m.level ?? ''" (change)="setLevel(m, $event)" [attr.aria-label]="'Niveau de ' + m.name"></label>
+        </div>
+        <label class="line">Classe <input type="text" [value]="m.class_name ?? ''" (change)="save(m, { class_name: value($event) || null })" [attr.aria-label]="'Classe de ' + m.name"></label>
+        <label class="line">Statut
+          <select (change)="setDeploy(m, $event)" [attr.aria-label]="'Statut de ' + m.name">
+            @for (d of deploys; track d) { <option [value]="d" [selected]="d === m.deploy">{{ d }}</option> }
+          </select>
+        </label>
+        <label class="line">Monture <input type="text" [value]="m.mount ?? ''" placeholder="—" (change)="save(m, { mount: value($event) || null })" [attr.aria-label]="'Monture de ' + m.name"></label>
+        <div class="weapons" role="group" [attr.aria-label]="'Armes de la classe de ' + m.name">
+          <span class="note">Armes de sa classe</span>
+          @for (t of weaponTypes; track t) {
+            <button type="button" class="chip small" [attr.aria-pressed]="m.class_weapons.includes(t)" (click)="toggleWeapon(m, t)">{{ t }}</button>
+          }
+          @if (!m.class_weapons.length) { <span class="note">non renseigné : toutes autorisées</span> }
+        </div>
+        <div class="skills">
+          @for (s of skills; track s) {
+            <label [class.has]="!!m.ranks[s]">
+              <span>{{ s }}</span>
+              <select (change)="setRank(m, s, $event)" [attr.aria-label]="s + ' de ' + m.name">
+                @for (r of ranks; track r) { <option [value]="r" [selected]="r === (m.ranks[s] || '')">{{ r || '—' }}</option> }
+              </select>
+            </label>
+          }
+        </div>
+        @if (m.plan) { <p class="note">Plan : {{ m.plan }}</p> }
+      </article>
+    }
+  </div>
+}

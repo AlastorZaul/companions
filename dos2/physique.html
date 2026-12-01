@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Physique Battlemage : DOS2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="site-nav">
+  <details class="nav-group" open>
+    <summary class="nav-title">Démarrer</summary>
+    <a href="index.html">Accueil</a>
+    <a href="debutant.html">Débutant</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Builds</summary>
+    <a href="pyro.html">Pyro</a>
+    <a href="physique.html" aria-current="page">Physique</a>
+    <a href="clerc.html">Clerc (Ecclésiastique)</a>
+    <a href="duo.html">Duo</a>
+    <a href="support-loup-solitaire.html">Support loup solitaire</a>
+    <a href="builds-fextralife.html">Builds Fextralife</a>
+    <a href="archer-sanguin.html">Archer sanguin</a>
+    <a href="builds-maison.html">Builds maison</a>
+    <a href="classes.html">Classes</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Référence</summary>
+    <a href="races.html">Races</a>
+    <a href="creation-personnage.html">Création de personnage</a>
+    <a href="talents.html">Talents</a>
+    <a href="competences.html">Compétences</a>
+    <a class="spoiler-link" href="motscles.html">Mots-clés</a>
+    <a href="surfaces.html">Surfaces et états</a>
+    <a class="spoiler-link" href="personnages.html">Personnages</a>
+    <a href="loup-solitaire.html">Loup solitaire</a>
+    <a href="lexique.html">Lexique</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Équipement</summary>
+    <a class="spoiler-link" href="equipement.html">Équipement</a>
+    <a class="spoiler-link" href="uniques.html">Objets uniques</a>
+    <a href="armes-armures.html">Armes et armures</a>
+    <a href="consommables.html">Consommables</a>
+    <a href="marchands-artisanat.html">Marchands et artisanat</a>
+    <a href="arene.html">Arène</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Outils</summary>
+    <div class="tool-icons">
+      <a class="tool-icon" href="suggestions.html" title="Suggestions" aria-label="Suggestions"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2V17h6v-.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/></svg></a>
+      <a class="tool-icon" href="generateur.html" title="Générateur de builds" aria-label="Générateur de builds"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg></a>
+      <a class="tool-icon" href="verification.html" title="Vérification" aria-label="Vérification"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></a>
+      <a class="tool-icon" href="journal.html" title="Journal de test" aria-label="Journal de test"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="9" y1="7" x2="15" y2="7"/><line x1="9" y1="11" x2="15" y2="11"/><line x1="9" y1="15" x2="13" y2="15"/></svg></a>
+      <a class="tool-icon" href="calculateur.html" title="Calculateur" aria-label="Calculateur"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><line x1="16" y1="15" x2="16" y2="19"/><line x1="8" y1="19" x2="12" y2="19"/></svg></a>
+    </div>
+  </details>
+</nav>
+<main>
+
+  <h1>Battlemage physique</h1>
+  <p class="subtitle">Divinity: Original Sin 2 · Solo · Difficulté Classique</p>
+
+  <details class="toc" open><summary>Sommaire</summary><ul><li><a href="#principe">Principe</a></li><li><a href="#race-et-attributs">Race et attributs</a></li><li><a href="#competences-cles">Compétences clés</a></li><li><a href="#talents-recommandes">Talents recommandés</a></li><li><a href="#plan-de-base-par-niveau">Plan de base par niveau</a></li><li><a href="#equipement">Équipement</a></li><li><a href="#combat">Combat</a></li><li><a href="#sources">Sources</a></li></ul></details>
+
+  <div class="card warning">
+    <strong>Avertissement.</strong> Ce guide repose sur des guides communautaires et sur le wiki de DOS2. Les noms de compétences, les paliers de niveau et les valeurs peuvent changer selon la version et les patchs. Vérifie chaque point en jeu.
+  </div>
+
+  <h2 id="principe">Principe</h2>
+  <p>
+    Ce build privilégie le corps à corps. La Force sert d'attribut principal, avec une arme à deux mains.
+    La Art de la guerre augmente tous tes dégâts physiques. Les attaques de mêlée infligent des dégâts physiques bonus
+    aux ennemis qui saignent.
+  </p>
+
+  <h2 id="race-et-attributs">Race et attributs</h2>
+  <ul>
+    <li><strong>Race :</strong> au choix. Une race à Force élevée est préférable (le Nain, avec Sturdy, convient bien).</li>
+    <li><strong>Attribut principal :</strong> Force.</li>
+    <li><strong>Attribut secondaire :</strong> Constitution, pour tenir au corps à corps.</li>
+    <li><strong>Intelligence :</strong> minimum, uniquement pour les équipements qui la demandent.</li>
+  </ul>
+
+  <h2 id="competences-cles">Compétences clés</h2>
+  <ul>
+    <li><strong>Art de la guerre :</strong> monter le plus haut possible. Elle donne le bonus multiplicatif aux dégâts physiques.</li>
+    <li><strong>La totale :</strong> compétence spéciale réservée aux armes à deux mains (3 PA), selon le site ; non vérifiée sur RPGSoluce.</li>
+    <li><strong>Polymorph :</strong> pour les attributs supplémentaires une fois les compétences de combat au maximum.</li>
+  </ul>
+
+  <h2 id="talents-recommandes">Talents recommandés</h2>
+  <p>Choisis selon ton arme. Talents de corps à corps selon RPGSoluce :</p>
+  <ul>
+    <li><strong>Santé de fer :</strong> +3 % de vitalité par point en Art de la guerre. Requiert Art de la guerre 1.</li>
+    <li><strong>Bourreau :</strong> +2 PA après un coup fatal. Requiert Art de la guerre 1 ; incompatible avec Pion.</li>
+    <li><strong>Taille XXL :</strong> +2 points d'attributs immédiatement. Requiert le niveau 2.</li>
+    <li><strong>Tête brûlée :</strong> +10 % de critique et +10 % de précision tant que la vitalité est au maximum.</li>
+    <li><strong>Revenant (Comeback Kid) :</strong> une fois par combat, survit à un coup fatal avec 20 % de vitalité.</li>
+  </ul>
+
+  <h2 id="plan-de-base-par-niveau">Plan de base par niveau</h2>
+  <div class="card warning">
+    Ce plan suit les mêmes règles de progression que la version Pyro. Il ne s'agit pas de valeurs vérifiées : valide-les en jeu.
+  </div>
+  <div class="table-wrap"><table>
+    <thead>
+      <tr><th>Niveaux</th><th>Attributs</th><th>Compétences</th><th>Talents</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>1</td><td>2 Force, 1 Constitution</td><td>Art de la guerre 1, La totale</td><td>1 (Revenant)</td></tr>
+      <tr><td>2</td><td>2 Force</td><td>Art de la guerre 2</td><td>—</td></tr>
+      <tr><td>3</td><td>2 Force</td><td>La totale</td><td>1</td></tr>
+      <tr><td>4 à 8</td><td>2 Force par niveau</td><td>Art de la guerre jusqu'à 5 ; La totale</td><td>Talent vers le niveau 8</td></tr>
+      <tr><td>9 à 13</td><td>2 Force par niveau</td><td>Art de la guerre jusqu'à 10 ; La totale</td><td>Talent au niveau 13</td></tr>
+      <tr><td>14 et plus</td><td>2 Force par niveau ; Polymorph pour les attributs restants</td><td>Polymorph et compétences de confort</td><td>Talents selon les paliers</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="equipement">Équipement</h2>
+  <ul>
+    <li><strong>Arme :</strong> arme à deux mains de Force.</li>
+    <li><strong>Armure :</strong> armure de Force, avec résistance physique.</li>
+    <li><strong>Accessoires :</strong> anneau ou amulette de Force.</li>
+  </ul>
+
+  <h2 id="combat">Combat</h2>
+  <ul>
+    <li>Entre au contact et enchaîne les attaques de mêlée.</li>
+    <li>Applique le saignement quand c'est possible : tes dégâts physiques sont renforcés sur les cibles qui saignent.</li>
+    <li>Tiens la ligne avec ta Constitution, mais repositionne-toi si plusieurs ennemis t'entourent.</li>
+  </ul>
+
+  <h2 id="sources">Sources</h2>
+  <ul>
+    <li><a href="https://divinity.fandom.com/wiki/Battlemage_(Original_Sin_2)">Wiki DOS2 Fandom : Battlemage</a></li>
+    <li><a href="https://fextralife.com/divinity-original-sin-2-builds-battlemage/">Fextralife : Battlemage (page magique : ne couvre pas ce build physique)</a></li>
+    <li><a href="https://www.gamesradar.com/divinity-original-sin-2-builds">GamesRadar+ : builds DOS2</a></li>
+  </ul>
+
+  <footer>Guide communautaire non officiel. Aucun lien avec Larian Studios.</footer>
+</main>
+<script src="theme.js"></script>
+</body>
+</html>

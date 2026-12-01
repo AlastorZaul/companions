@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Builds Fextralife : DOS2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="site-nav">
+  <details class="nav-group" open>
+    <summary class="nav-title">Démarrer</summary>
+    <a href="index.html">Accueil</a>
+    <a href="debutant.html">Débutant</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Builds</summary>
+    <a href="pyro.html">Pyro</a>
+    <a href="physique.html">Physique</a>
+    <a href="clerc.html">Clerc (Ecclésiastique)</a>
+    <a href="duo.html">Duo</a>
+    <a href="support-loup-solitaire.html">Support loup solitaire</a>
+    <a href="builds-fextralife.html" aria-current="page">Builds Fextralife</a>
+    <a href="archer-sanguin.html">Archer sanguin</a>
+    <a href="builds-maison.html">Builds maison</a>
+    <a href="classes.html">Classes</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Référence</summary>
+    <a href="races.html">Races</a>
+    <a href="creation-personnage.html">Création de personnage</a>
+    <a href="talents.html">Talents</a>
+    <a href="competences.html">Compétences</a>
+    <a class="spoiler-link" href="motscles.html">Mots-clés</a>
+    <a href="surfaces.html">Surfaces et états</a>
+    <a class="spoiler-link" href="personnages.html">Personnages</a>
+    <a href="loup-solitaire.html">Loup solitaire</a>
+    <a href="lexique.html">Lexique</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Équipement</summary>
+    <a class="spoiler-link" href="equipement.html">Équipement</a>
+    <a class="spoiler-link" href="uniques.html">Objets uniques</a>
+    <a href="armes-armures.html">Armes et armures</a>
+    <a href="consommables.html">Consommables</a>
+    <a href="marchands-artisanat.html">Marchands et artisanat</a>
+    <a href="arene.html">Arène</a>
+  </details>
+  <details class="nav-group" open>
+    <summary class="nav-title">Outils</summary>
+    <div class="tool-icons">
+      <a class="tool-icon" href="suggestions.html" title="Suggestions" aria-label="Suggestions"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2V17h6v-.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/></svg></a>
+      <a class="tool-icon" href="generateur.html" title="Générateur de builds" aria-label="Générateur de builds"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg></a>
+      <a class="tool-icon" href="verification.html" title="Vérification" aria-label="Vérification"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></a>
+      <a class="tool-icon" href="journal.html" title="Journal de test" aria-label="Journal de test"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="9" y1="7" x2="15" y2="7"/><line x1="9" y1="11" x2="15" y2="11"/><line x1="9" y1="15" x2="13" y2="15"/></svg></a>
+      <a class="tool-icon" href="calculateur.html" title="Calculateur" aria-label="Calculateur"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><line x1="16" y1="15" x2="16" y2="19"/><line x1="8" y1="19" x2="12" y2="19"/></svg></a>
+    </div>
+  </details>
+</nav>
+<main>
+  <h1>Builds Fextralife</h1>
+  <p class="subtitle">Trente builds détaillés de la page « Builds » du wiki Fextralife, classés par classe. Non testés sur ce site.</p>
+
+  <details class="toc" open><summary>Sommaire</summary><ul><li><a href="#undeath-incarnate-tank-invocateur">Undeath Incarnate (tank invocateur)</a></li><li><a href="#elusive-enchanter-mage-de-controle">Elusive Enchanter (mage de contrôle)</a></li><li><a href="#occult-flamewielder-mage-hybride-feu-et-necromancie">Occult Flamewielder (mage hybride feu et nécromancie)</a></li><li><a href="#blazing-champion-lone-wolf-tres-agressif">Blazing Champion (lone wolf, très agressif)</a></li><li><a href="#the-foot-cataphract-assassin-physique">The Foot Cataphract (assassin physique)</a></li><li><a href="#builds-communautaires">Builds communautaires</a></li><li><a href="#builds-mage">Builds Mage</a></li><li><a href="#builds-ranger">Builds Ranger</a></li><li><a href="#builds-rogue-et-duelist">Builds Rogue et Duelist</a></li><li><a href="#builds-summoner">Builds Summoner</a></li><li><a href="#builds-warrior">Builds Warrior</a></li><li><a href="#limites">Limites</a></li><li><a href="#sources">Sources</a></li></ul></details>
+
+  <div class="card warning">
+    <p>Les détails viennent de résumés des pages, pas d'une lecture complète : les valeurs de départ, les talents et les dates de patch sont à vérifier sur le <a href="https://divinityoriginalsin2.wiki.fextralife.com/Builds">wiki</a> avant de les suivre. Beaucoup de pages datent de 2017-2018 ; la mention de version est indiquée sous chaque build quand la page la donne. Le wiki ne donne pas de niveau de difficulté pour la plupart des builds.</p>
+  </div>
+
+  <h2 id="undeath-incarnate-tank-invocateur">Undeath Incarnate (tank invocateur)</h2>
+  <p class="muted">Version : Definitive Edition mentionnée (légende d'image, page du 1er avril 2020).</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Classe</th><td>Conjurer</td></tr>
+      <tr><th>Races</th><td>Nain mort-vivant ou toute race Undead</td></tr>
+      <tr><th>Départ</th><td>Wits +3 ; Géomancien +1, Invocation +1, Télékinésie +1</td></tr>
+      <tr><th>Équipement</th><td>Baguette, épée ou dague ; bouclier en main gauche ; armure basée sur la Force ou l'Intelligence</td></tr>
+      <tr><th>Talents</th><td>Mnemonic, Glass Cannon, Living Armour, Walk It Off</td></tr>
+    </tbody>
+  </table></div>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Niveau</th><th>Compétences</th></tr></thead>
+    <tbody>
+      <tr><td>Création</td><td>Elemental Totem, Conjure Incarnate, Fortify</td></tr>
+      <tr><td>1 à 3</td><td>Contamination, Poison Infusion, Fossil Strike, Farsight Infusion, Adrenaline</td></tr>
+      <tr><td>4 à 8</td><td>Power Infusion, Heart of Steel, Impalement</td></tr>
+      <tr><td>9 et plus</td><td>Soul Mate, Dominate Mind, Deflective Barrier, Earthquake</td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>Concept :</strong> attirer les ennemis par des provocations et restaurer l'armure, pendant que l'Incarnate attaque. Jouer en premier, maximiser l'armure (Living Armour, Fortify, Dôme de protection) et viser l'immunité aux altérations.</p>
+
+  <h2 id="elusive-enchanter-mage-de-controle">Elusive Enchanter (mage de contrôle)</h2>
+  <p class="muted">Version : Definitive Edition mentionnée (légende d'image, page du 17 janvier 2020). Talents : la ligne Savage Sortilege du tableau du wiki semble être une erreur de mise en page ; à vérifier.</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Classe</th><td>Enchanter</td></tr>
+      <tr><th>Races</th><td>Toutes</td></tr>
+      <tr><th>Départ</th><td>Intelligence +3, puis Intelligence au maximum, puis Wits ; Hydrosophiste +1, Aérothurge +1, Érudit +1 (puis Métamorphose)</td></tr>
+      <tr><th>Équipement</th><td>Baguette et bouclier, ou deux baguettes ; armure basée sur l'Intelligence</td></tr>
+      <tr><th>Talents</th><td>Mnemonic, Elemental Affinity, Savage Sortilege, Executioner, Hothead</td></tr>
+    </tbody>
+  </table></div>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Niveau</th><th>Compétences</th></tr></thead>
+    <tbody>
+      <tr><td>Création</td><td>Rain, Hail Strike, Electric Discharge</td></tr>
+      <tr><td>1 à 3</td><td>Armour of Frost, Shocking Touch, Chameleon Cloak</td></tr>
+      <tr><td>4 à 8</td><td>Winter Blast, Ice Fan, Dazing Bolt, Uncanny Evasion</td></tr>
+      <tr><td>9 à 12</td><td>Global Cooling, Pressure Spike, Chain Lightning, Skin Graft</td></tr>
+      <tr><td>16 et plus</td><td>Ice Breaker, Hail Storm, Thunderstorm</td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>Concept :</strong> immobiliser les ennemis par le gel, l'étourdissement et l'état Mouillé. Limiter les mêlées alliées (risque de glissade sur la glace), poser des totems sur l'eau avec un invocateur, et prévoir Bull Rush ou Retraite tactique pour la mobilité.</p>
+
+  <h2 id="occult-flamewielder-mage-hybride-feu-et-necromancie">Occult Flamewielder (mage hybride feu et nécromancie)</h2>
+  <p class="muted">Vidéo de la playlist Fextralife : <a href="https://www.youtube.com/watch?v=Nti3emdLBhE" target="_blank" rel="noopener">voir sur YouTube</a></p>
+  <p class="muted">Version : Definitive Edition mentionnée (page du 4 janvier 2019).</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Classe</th><td>Magicien</td></tr>
+      <tr><th>Races</th><td>Humain, Elfe ou Elfe mort-vivant</td></tr>
+      <tr><th>Départ</th><td>Intelligence +2, Constitution +1, puis Intelligence au maximum, puis Wits</td></tr>
+      <tr><th>Équipement</th><td>Baguette et bouclier recommandés (ou deux baguettes, ou bâton) ; bouclier associé à une baguette de feu ; armure basée sur l'Intelligence</td></tr>
+      <tr><th>Talents</th><td>Torturer, Elemental Affinity, Savage Sortilege, Executioner, Far Out Man</td></tr>
+      <tr><th>Capacités</th><td>Nécromancien, Pyrokinésie, Guerre (pour Bouncing Shield), Métamorphose (pour Bull Horns et Bleed Fire)</td></tr>
+    </tbody>
+  </table></div>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Niveau</th><th>Compétences</th></tr></thead>
+    <tbody>
+      <tr><td>Création</td><td>Ignition, Searing Daggers, Mosquito Swarm</td></tr>
+      <tr><td>1 à 3</td><td>Corpse Explosion, Bleed Fire, Bouncing Shield, Bull Rush</td></tr>
+      <tr><td>4 à 8</td><td>Fireball, Spontaneous Combustion, Infect</td></tr>
+      <tr><td>9 et plus</td><td>Laser Ray, Mass Corpse Explosion, Bone Cage, Silencing Stare, Deflective Barrier, Challenge</td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>Concept :</strong> combiner pyrokinésie et nécromancie, avec Corpse Explosion et Mass Corpse Explosion. Garder les mêlées sur les bords du combat, et calculer les dégâts de feu pour ne pas toucher ses alliés.</p>
+
+  <h2 id="blazing-champion-lone-wolf-tres-agressif">Blazing Champion (lone wolf, très agressif)</h2>
+  <p class="muted">Pas de page dédiée sur le wiki : build communautaire, version non précisée.</p>
+  <p><strong>Concept :</strong> build explosif avec bâton, compétences Guerre et buffs de Pyrokinésie, pour des coups critiques massifs, y compris à distance. Entrer au combat avec les sorts de déplacement, combiner Sparking Swings et Blitz Attack, et mettre des runes de feu sur les armes et bijoux.</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Races</th><td>Humain (plus de critiques) ou Lézard (plus de résistance au feu)</td></tr>
+      <tr><th>Attributs au niveau 15 (lone wolf)</th><td>Force 10, Dextérité 10, Intelligence 25 (40 avec Loup solitaire), Constitution 10, Mémoire 15 (20), Wits 20 (30)</td></tr>
+      <tr><th>Ensuite</th><td>Intelligence, Mémoire et Wits en ratio 2:1:1 jusqu'à maximiser l'Intelligence, puis tout dans Wits</td></tr>
+      <tr><th>Capacités</th><td>Guerre 4, Pyrokinésie 10, Scoundrel 10, Deux mains 10, Métamorphose 2 (optionnel)</td></tr>
+      <tr><th>Talents (niveau 20)</th><td>Executioner, Savage Sortilege ou Demon (niveau 18), Opportunist, Loup solitaire, Sophisticated ou Ingenious, Spellsong, Thrifty ou Undead, Elemental Affinity</td></tr>
+      <tr><th>Compétences</th><td>Blitz Attack, Phoenix Dive, Whirlwind, Enrage, Thick of the Fight, Battle Stomp, Cloak and Dagger, Adrenaline, Bless, Flaming Skin, Wind-Up Toy, Fire Slug, Peace of Mind</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="the-foot-cataphract-assassin-physique">The Foot Cataphract (assassin physique)</h2>
+  <p class="muted">Pas de page dédiée sur le wiki : build communautaire, version non précisée.</p>
+  <p><strong>Concept :</strong> assassin au corps à corps, peu de Scoundrel. Il repose sur des dashes pour répartir les affaiblissements et éliminer vite les cibles importantes. La géométrie des dashes compte beaucoup, et le set Vulture Armour évite les dégâts de surface pendant les dashes.</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Races</th><td>Humain ou Lézard (les Lézards sont jugés plus faibles à cause des surfaces de feu)</td></tr>
+      <tr><th>Attributs</th><td>Dextérité, Constitution et Wits (variante plus tanky : Force et Constitution)</td></tr>
+      <tr><th>Talents</th><td>Lone Wolf (à vérifier), Opportunist, The Pawn ou Executioner, Parry Master, Picture of Health, Torturer, Comeback Kid, Leech</td></tr>
+      <tr><th>Capacités</th><td>Guerre, Métamorphose, Scoundrel, Dual Wielding</td></tr>
+      <tr><th>Ordre conseillé</th><td>Bull Horns, Battering Ram et Tentacle Lash au départ ; puis Battle Stomp, Chicken Claw, deux niveaux de Scoundrel pour Rupture Tendons, puis Spread Your Wings</td></tr>
+    </tbody>
+  </table></div>
+  <p>Compétences disponibles : Métamorphose (Bull Horns, Tentacle Lash, Chicken Claw, Spread Your Wings, Heart of Steel, Forced Exchange, Skin Graft, Apotheosis) ; Guerre (Battering Ram, Battle Stomp, Crippling Blow, Challenge, Overpower) ; Scoundrel (Rupture Tendons, Adrenaline en situation).</p>
+
+  <h2 id="builds-communautaires">Builds communautaires</h2>
+  <h3>Supportive Build (soutien hors combat)</h3>
+  <p class="muted">Pas de page dédiée sur le wiki : build communautaire, version non précisée.</p>
+  <p>Personnage de soutien pour les échanges, les interactions et la recherche de trésors cachés : il ouvre les serrures et peut faire le mort pour éviter les combats. Classe au choix, race Undead, Wits et Intelligence en priorité. Talents : Pet Pal, Trader's Secrets, Thrifty, Spellsong. Le wiki ne détaille pas les compétences, l'arme ni l'armure.</p>
+
+  <h2 id="builds-mage">Builds Mage</h2>
+
+  <h3>Battlemage (feu, bâton)</h3>
+  <p class="muted">Version : aucune date ni mention DE trouvée sur la page.</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Concept</th><td>Hybride guerrier-mage : bâton au corps à corps et sorts de feu (Pyrokinésie). Joué idéalement avec un Élémentaliste dans le groupe.</td></tr>
+      <tr><th>Classe et races</th><td>Mage. Lézard ou Prince rouge recommandés (Lézard : +10 % de résistance au feu et Dragon's Blaze). Toute race possible.</td></tr>
+      <tr><th>Attributs</th><td>Intelligence en priorité, puis Ruse, Constitution et un peu de Mémoire. Une fois l'Intelligence au maximum, les points vont en Deux mains.</td></tr>
+      <tr><th>Talents</th><td>Elemental Affinity, Executioner, Opportunist, Savage Sortilege, Far Out Man, Torturer, Demon.</td></tr>
+      <tr><th>Capacités</th><td>Pyrokinésie 10, Guerre 2-3, Métamorphose (reste), Deux mains (reste), Géomancien 1 (Fortify).</td></tr>
+      <tr><th>Compétences clés</th><td>Ignition, Fireball, Spontaneous Combustion, Supernova, Laser Ray, Epidemic of Fire, Whirlwind, Phoenix Dive, Challenge, Thick of the Fight, Flaming Skin, Skin Graft.</td></tr>
+      <tr><th>Équipement</th><td>Bâton, idéalement de feu. Armure basée sur l'Intelligence, avec runes de Pouvoir de flamme ; collier avec une rune Intelligence et critique.</td></tr>
+      <tr><th>Conseils</th><td>Se tenir dans le feu pour réduire le coût de Supernova et Laser Ray. Surtout vulnérable physiquement : Fortify aide. Éviter le feu amical.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Bloodmage (nécromancie, sang)</h3>
+  <p class="muted">Version : pas de mention DE. Publié le 22 octobre 2017, patchs de février 2018 cités.</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Concept</th><td>Mage de nécromancie basé sur Intelligence et Guerre, qui inflige des dégâts physiques et se soigne. Soutien à l'acte 1, dégâts principaux ensuite.</td></tr>
+      <tr><th>Classe et races</th><td>Race elfe recommandée : Sacrifice de chair crée une flaque de sang, utile à Elemental Affinity.</td></tr>
+      <tr><th>Attributs</th><td>Intelligence en premier, ratio 3 Intelligence pour 1 Ruse. Guerre élevée.</td></tr>
+      <tr><th>Talents</th><td>Elemental Affinity, Executioner, Savage Sortilege (indispensable, début acte 2), Hothead, Far Out Man.</td></tr>
+      <tr><th>Capacités</th><td>Nécromancien 2-3, Hydrosophiste 1-3, Pyrokinésie 1-2, le reste en Guerre, puis Scoundrel.</td></tr>
+      <tr><th>Compétences clés</th><td>Blood Sucker, Mosquito Swarm, Raining Blood, Grasp of the Starved, Blood Storm (la plus puissante), Bone Cage, Corpse Explosion, Mass Corpse Explosion, Deflective Barrier, Challenge.</td></tr>
+      <tr><th>Équipement</th><td>Baguette pour ses bonus d'attributs. Bouclier avec emplacements de runes Masterwork pour Bouncing Shield. Armure Intelligence.</td></tr>
+      <tr><th>Conseils</th><td>Faible à l'acte 1, fort ensuite. Flesh Sacrifice après s'être déplacé. Les dégâts physiques ignorent la résistance.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Crystalline Cleric (eau, soin, armure)</h3>
+  <p class="muted">Version : pas de mention DE. Publié le 20 janvier 2018, patch de février 2018 cité.</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Concept</th><td>Hybride mage-guerrier : dégâts d'eau et physiques, très efficace contre les morts-vivants. Présenté comme l'un des builds les plus résistants.</td></tr>
+      <tr><th>Attributs</th><td>Intelligence principale, puis Ruse une fois l'Intelligence presque au maximum. Force et Constitution en appoint.</td></tr>
+      <tr><th>Talents</th><td>Elemental Affinity, Savage Sortilege (acte 2), Hothead, The Pawn, Living Armour (facultatif), Opportunist (une main), Lone Wolf.</td></tr>
+      <tr><th>Capacités</th><td>Acte 1 : Hydrosophiste 2, Nécromancien 2, Guerre 2. Ensuite Hydrosophiste et Guerre en 3:2. Huntsman 1 (First Aid) et 2 (Tactical Retreat).</td></tr>
+      <tr><th>Compétences clés</th><td>Armour of Frost, Rain, Restoration, Cleanse Wounds, Cryotherapy, Global Cooling, Healing Ritual, Winter Blast, Mass Cleanse Wounds, Ice Breaker ; Blood Storm, Grasp of the Starved ; Bouncing Shield, Deflective Barrier, Phoenix Dive, Challenge.</td></tr>
+      <tr><th>Conseils</th><td>Combattre sur la glace en alternant Pluie et Pluie de sang. Armure hybride, légèrement physique. Clous sur les chaussures pour la glace.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Elementalist (quatre écoles élémentaires)</h3>
+  <p class="muted">Version : pas de mention DE. Publié le 5 octobre 2017.</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Concept</th><td>Mage aux quatre écoles (Géomancie, Hydrosophie, Pyrokinésie, Aérothéurgie), avec le minimum dans chacune et le reste en Métamorphose pour gagner de l'Intelligence.</td></tr>
+      <tr><th>Classe et races</th><td>Mage. Humain recommandé, pour le taux de critique.</td></tr>
+      <tr><th>Attributs</th><td>Intelligence, Constitution et Mémoire, ratio 2:1:1.</td></tr>
+      <tr><th>Talents</th><td>Mnemonic, Elemental Affinity, Savage Sortilege, Far Out Man, Hothead, Executioner, Torturer.</td></tr>
+      <tr><th>Capacités</th><td>Géomancie, Hydrosophie, Pyrokinésie, Aérothéurgie à 3 chacune ; Métamorphose 10 ; Chasseur en dernier.</td></tr>
+      <tr><th>Compétences clés</th><td>Fossil Strike, Impalement, Teleportation, Chain Lightning, Armour of Frost, Winter Blast, Fireball, Meteor Shower, Tactical Retreat, Farsight, Apotheosis.</td></tr>
+      <tr><th>Équipement</th><td>Baguette (pour l'Intelligence), bouclier conseillé.</td></tr>
+      <tr><th>Conseils</th><td>Démarrage lent : le build devient efficace vers le niveau 9. Un coéquipier qui couvre une école peut suffire. Réfléchir avant chaque action.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Sanguine Bowman (rôdeur et nécromancien, saignement)</h3>
+  <p class="muted">Vidéo de la playlist Fextralife : <a href="https://www.youtube.com/watch?v=Ah3CzoUUaWk" target="_blank" rel="noopener">voir sur YouTube</a></p>
+  <p class="muted">Version : Definitive Edition mentionnée (publié le 14 septembre 2018). Fiche détaillée : <a href="archer-sanguin.html">Archer sanguin</a>.</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Concept</th><td>Hybride rôdeur-nécromancien centré sur les dégâts physiques et le saignement. Deux attributs offensifs (Dextérité et Intelligence), compensés par Guerre.</td></tr>
+      <tr><th>Classe et races</th><td>Ranger, elfe indispensable pour Flesh Sacrifice. Option morts-vivants possible.</td></tr>
+      <tr><th>Attributs</th><td>Retirer le point de Ruse pour le mettre en Intelligence au départ. Ensuite Dextérité, puis Guerre.</td></tr>
+      <tr><th>Talents</th><td>Elemental Affinity, Torturer, Savage Sortilege, Executioner, Living Armour, Far Out Man, Hothead.</td></tr>
+      <tr><th>Compétences clés</th><td>Ricochet, Elemental Arrowheads, Mosquito Swarm, Bull Rush, Chameleon Cloak, Tactical Retreat, Sky Shot, Infect, Death Wish, Ballistic Shot, Assassinate, Grasp of the Starved, Challenge.</td></tr>
+      <tr><th>Équipement</th><td>Arc ou arbalète, critique en priorité. Armure équilibrée, avec Warfare en priorité.</td></tr>
+      <tr><th>Conseils</th><td>Commencer les combats à très basse vie pour Death Wish, en ayant la meilleure initiative. Le saignement ignore l'armure. Encourage et Peace of Mind aident beaucoup.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Scourge Wizard (feu, poison, nécrofeu)</h3>
+  <p class="muted">Vidéo de la playlist Fextralife : <a href="https://www.youtube.com/watch?v=iyOKTjuFrGk" target="_blank" rel="noopener">voir sur YouTube</a></p>
+  <p class="muted">Version : Definitive Edition mentionnée (publié le 5 septembre 2018).</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Concept</th><td>Mage de zone qui applique brûlure, poison et nécrofeu directement sur l'armure magique grâce à Torturer, puis la retire. Rôle de tank au centre des ennemis.</td></tr>
+      <tr><th>Classe et races</th><td>Magicien. Elfe le meilleur choix (plus de dégâts et un PA de plus).</td></tr>
+      <tr><th>Attributs</th><td>Intelligence, Mémoire, Ruse ; Constitution minimale, juste pour un bouclier.</td></tr>
+      <tr><th>Talents</th><td>Torturer (obligatoire), Savage Sortilege, The Pawn (Executioner en Lone Wolf), Living Armour, Parry Master (double baguette).</td></tr>
+      <tr><th>Compétences clés</th><td>Ignition, Contamination, Blinding Radiance, Supernova, Fireball, Uncanny Evasion, Chameleon Cloak, Skin Graft, Flaming Tongues, Poison Wave, Adrenaline, Cloak and Dagger, Vacuum Aura, Superconductor.</td></tr>
+      <tr><th>Conseils</th><td>Positionnement essentiel. Ne pas combiner avec un mage d'eau (éteint le feu). Les PA sont rares : l'elfe est avantageux.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Stormchaser (air, étourdissement, lone wolf)</h3>
+  <p class="muted">Version : pas de mention DE. Publié le 20 octobre 2017.</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Concept</th><td>Mage lone wolf qui étourdit et réduit au silence avec l'air. Esquive plutôt qu'armure physique. Doit avoir une forte résistance à l'air, car ses propres sorts peuvent le toucher.</td></tr>
+      <tr><th>Classe et races</th><td>Mage à école unique (aérothéurgie). Bête (Blinding Squall) ou elfe (Flesh Sacrifice) recommandés.</td></tr>
+      <tr><th>Attributs</th><td>Intelligence d'abord, Mémoire si besoin, puis Ruse au milieu de l'acte 2.</td></tr>
+      <tr><th>Talents</th><td>Lone Wolf (indispensable), Executioner, Savage Sortilege, Mnemonic, Hothead, Far Out Man, Elemental Affinity.</td></tr>
+      <tr><th>Capacités</th><td>Aérothéurgie au maximum en premier, Chasseur 2, Nécromancien 2, Hydrosophiste 1, Guerre 1, reste en Métamorphose puis Ruse.</td></tr>
+      <tr><th>Compétences clés</th><td>Blinding Radiance, Electric Discharge, Shocking Touch, Erratic Wisp, Vacuum Touch, Uncanny Evasion, Teleportation, Evasive Aura, Vacuum Aura, Dazing Bolt, Superconductor, Chain Lightning ; Rain, Armour of Frost, Tactical Retreat.</td></tr>
+      <tr><th>Équipement</th><td>Baguette pour ses bonus, bouclier et armure avec Intelligence et résistance à l'air.</td></tr>
+      <tr><th>Conseils</th><td>Tour 1 : Rain, puis Erratic Wisp, puis une attaque ou Tactical Retreat, puis Uncanny Evasion. Risque d'autodégâts électriques : jouer seul de préférence.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Tectonic Sage (géomancien, terre et poison)</h3>
+  <p class="muted">Vidéo de la playlist Fextralife : <a href="https://www.youtube.com/watch?v=IXWewh-hns4" target="_blank" rel="noopener">voir sur YouTube</a></p>
+  <p class="muted">Version : Definitive Edition mentionnée (publié le 27 septembre 2018).</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Concept</th><td>Mage pur axé Géomancien pour contrôler le terrain : ralentir, enchevêtrer, aveugler et pétrifier. Dégâts de terre et de poison.</td></tr>
+      <tr><th>Classe et races</th><td>Magicien. Elfe fortement recommandé (Sacrifice de chair convertie en poison).</td></tr>
+      <tr><th>Attributs</th><td>Au départ : Constitution vers Intelligence, Pyrokinésie vers Métamorphose. Ensuite Intelligence, quelques points en Ruse.</td></tr>
+      <tr><th>Talents</th><td>Elemental Affinity, Torturer, Savage Sortilege (acte 2), Hothead, Far Out Man.</td></tr>
+      <tr><th>Compétences clés</th><td>Fortify, Fossil Strike, Contamination, Throw Dust, Adrenaline, Impalement, Worm Tremor, Medusa Head, Tactical Retreat, Earthquake, Dust Blast, Skin Graft.</td></tr>
+      <tr><th>Équipement</th><td>Double baguette (feu et poison) préférée, ou baguette et bouclier. Armure Intelligence avec Géomancien.</td></tr>
+      <tr><th>Conseils</th><td>Séquence : Tactical Retreat, Sacrifice de chair, Contamination, Worm Tremor, AoE, Dust Blast. Attention au tir amical (Impalement, Fossil Strike, Worm Tremor).</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Terramancer (terre, nécromancie, eau)</h3>
+  <p class="muted">Version : pas de mention DE. Publié le 30 janvier 2018, patch de février 2018 cité.</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Concept</th><td>Hybride mage combinant Géomancien, Nécromancien et quelques compétences d'Hydrosophiste. Contrôle de foule : Earthquake retire l'armure physique, Global Cooling gèle les cibles sans armure magique. Très durable, peu de dégâts bruts.</td></tr>
+      <tr><th>Classe et races</th><td>Mage. Pas de race recommandée ; l'elfe permet Flesh Sacrifice à 0 PA.</td></tr>
+      <tr><th>Attributs</th><td>Intelligence, puis Ruse, Mémoire suffisante, quelques points en Force ou Constitution.</td></tr>
+      <tr><th>Talents</th><td>Living Armour, Elemental Affinity, Savage Sortilege, Hothead.</td></tr>
+      <tr><th>Compétences clés</th><td>Fortify, Fossil Strike, Impalement, Earthquake, Worm Tremor, Mosquito Swarm, Bone Cage, Infect, Silencing Stare, Blood Storm, Armour of Frost, Vampiric Hunger, Global Cooling, Bouncing Shield, Deflective Barrier, Challenge.</td></tr>
+      <tr><th>Équipement</th><td>Bouclier à réflexion physique si possible, armure mixte Force et Intelligence, arme à une main ou baguette de poison.</td></tr>
+      <tr><th>Conseils</th><td>Enchaînement : retirer l'armure physique, puis Earthquake, puis Global Cooling. Vampiric Hunger et Living Armour restaurent l'armure magique.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Radiant Battlemage (air, corps à corps, bâton)</h3>
+  <p class="muted">Vidéo de la playlist Fextralife : <a href="https://www.youtube.com/watch?v=m-3sZdW57rQ" target="_blank" rel="noopener">voir sur YouTube</a></p>
+  <p class="muted">Version : Definitive Edition mentionnée (publié le 26 septembre 2018).</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Concept</th><td>Variante aérothéurge du Battlemage : mêlée à bâton magique air, contrôle par auras (Vacuum Aura, Medusa Head). Présenté comme plus sûr dans un groupe qui a déjà un combattant de mêlée.</td></tr>
+      <tr><th>Classe et races</th><td>Enchanter au départ. Elfe (principal) ou bête (Blinding Squall).</td></tr>
+      <tr><th>Attributs</th><td>Intelligence, puis Ruse pour les critiques. Mémoire en Acte 1 si besoin.</td></tr>
+      <tr><th>Talents</th><td>Opportunist, Executioner, Savage Sortilege (début acte 2), Hothead.</td></tr>
+      <tr><th>Compétences clés</th><td>Bull Rush, Chameleon Cloak, Blinding Radiance, Staff of Magus, Vacuum Touch, Whirlwind, Medusa Head, Uncanny Evasion, Rain, Pressure Spike, Vacuum Aura, Phoenix Dive, Skin Graft, Silencing Stare, Challenge.</td></tr>
+      <tr><th>Équipement</th><td>Bâton de type air, avec critique, aérothéurgie et intelligence. Pas de bouclier.</td></tr>
+      <tr><th>Conseils</th><td>Se placer au centre des groupes. Vacuum Aura ou Silencing Stare en premier pour retirer l'armure magique.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="builds-ranger">Builds Ranger</h2>
+
+  <h3>Assassin (dagues et arc, Dextérité)</h3>
+  <p class="muted">Version : pas de mention DE. Publié le 27 octobre 2017.</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Concept</th><td>Hybride voleur-rôdeur, dagues et arc. Dextérité pour les deux, Guerre pour tous les dégâts physiques. Joué en solo avec Lone Wolf.</td></tr>
+      <tr><th>Attributs</th><td>Dextérité au maximum, puis un peu de Ruse à partir de l'acte 2.</td></tr>
+      <tr><th>Talents</th><td>Lone Wolf, Executioner (à prendre tôt), Hothead, Opportunist, Far Out Man (portée d'arc, acte 2).</td></tr>
+      <tr><th>Capacités</th><td>Acte 1 : Chasseur 2, Scoundrel 2, puis Guerre. Acte 2 : Chasseur 3, Scoundrel 3, Guerre au maximum, puis Scoundrel.</td></tr>
+      <tr><th>Compétences clés</th><td>First Aid, Tactical Retreat, Ballistic Shot, Sky Shot, Marksman's Fang, Assassinate ; Adrenaline, Backlash, Throwing Knife, Corrupted Blade, Sawtooth Knife, Cloak and Dagger, Mortal Blow ; Chameleon Cloak.</td></tr>
+      <tr><th>Équipement</th><td>Deux dagues et un arc. Armure libre, avec Guerre et Dextérité en priorité. Collier avec une rune de feu.</td></tr>
+      <tr><th>Conseils</th><td>Commencer à l'arc, puis dagues pour les attaques dans le dos. Executioner donne l'AP, Adrenaline et Chameleon Cloak au besoin. Combo Marksman's Fang puis Sawtooth Knife.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Magick Archer (flèches élémentaires, solo)</h3>
+  <p class="muted">Version : pas de mention DE. Publié le 14 octobre 2017.</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Concept</th><td>Archer qui élimine ses cibles avec des flèches élémentaires et des attaques à l'arc. Peut se camoufler pour se déplacer. Solo, mais utilisable en groupe.</td></tr>
+      <tr><th>Attributs</th><td>Dextérité en premier, Ruse ensuite, peu de Mémoire.</td></tr>
+      <tr><th>Talents</th><td>Lone Wolf, Executioner (environ 2 PA par tour), Arrow Recovery, Far Out Man, Glass Cannon (sans Lone Wolf), Hothead, Torturer.</td></tr>
+      <tr><th>Capacités</th><td>Guerre 10, Distance 10, Chasseur 10 et le reste, Scoundrel 2, Métamorphose 1.</td></tr>
+      <tr><th>Compétences clés</th><td>First Aid, Tactical Retreat, Ballistic Shot, Sky Shot, Marksman's Fang, Assassinate, Adrenaline, Cloak and Dagger, Chameleon Cloak, Enrage, Peace of Mind, Dominate Mind, Venom Coating, Elemental Arrowheads, Skin Graft.</td></tr>
+      <tr><th>Équipement</th><td>Arc ou arbalète aux dégâts les plus élevés, de préférence physique pur. Armure Dextérité équilibrée.</td></tr>
+      <tr><th>Conseils</th><td>Se placer en hauteur avant un combat. Fabriquer des flèches élémentaires à l'avance. Ne pas prendre Savage Sortilege.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Ranger (arc ou arbalète et invocation)</h3>
+  <p class="muted">Version : pas de mention DE. Publié le 6 octobre 2017.</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Concept</th><td>Hybride archer-invocateur : dégâts à distance et un familier au corps à corps. L'invocation coûte beaucoup de PA, donc attaquer à distance permet d'invoquer et d'attaquer dans le même tour.</td></tr>
+      <tr><th>Classe et races</th><td>Origine Ifan ben-Mezd recommandée (loup familier, Pet Pal). Sans lui, elfe pour Flesh Sacrifice.</td></tr>
+      <tr><th>Attributs</th><td>Dextérité et Ruse en ratio 2:1, un peu de Constitution.</td></tr>
+      <tr><th>Talents</th><td>Far Out Man, Elemental Ranger, Executioner, Arrow Recovery, Pet Pal, Hothead.</td></tr>
+      <tr><th>Capacités</th><td>Guerre 10, Invocation 10, Chasseur 3, le reste en Distance.</td></tr>
+      <tr><th>Compétences clés</th><td>First Aid, Tactical Retreat, Sky Shot, Ballistic Shot, Marksman's Fang, Arrow Spray ; Conjure Incarnate, Farsight Infusion, Power Infusion, Soul Mate, Dominate Mind ; Adrenaline, Haste.</td></tr>
+      <tr><th>Équipement</th><td>Arbalète (plus de dégâts, un point de mouvement en moins) ou arc le plus puissant disponible. Armure Dextérité.</td></tr>
+      <tr><th>Conseils</th><td>Encourage (environ +10 % de dégâts aux familiers) doit être dans l'équipe. Soul Mate nécessite Living Armour si utilisée souvent. Plusieurs invocations optionnelles selon les quêtes.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Venomous Sentry (arc et poison)</h3>
+  <p class="muted">Vidéo de la playlist Fextralife : <a href="https://www.youtube.com/watch?v=xC9wdajNV3c" target="_blank" rel="noopener">voir sur YouTube</a></p>
+  <p class="muted">Version : Definitive Edition mentionnée (publié le 20 octobre 2018).</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Concept</th><td>Ranger à arc qui inflige surtout des dégâts de poison, en augmentant le poison avec des buffs puis en tirant. Reactive Shot donne jusqu'à 3 attaques pour 2 PA.</td></tr>
+      <tr><th>Classe et races</th><td>Wayfarer au départ. Humain (chance), elfe (Flesh Sacrifice) ou mort-vivant (immunité au poison).</td></tr>
+      <tr><th>Attributs</th><td>Dextérité d'abord, puis Ruse une fois la chance de critique à environ 20 % grâce à l'équipement.</td></tr>
+      <tr><th>Talents</th><td>Hothead, Elemental Ranger (environ +20 % de dégâts de poison), Executioner, Torturer (statuts à 100 %).</td></tr>
+      <tr><th>Capacités</th><td>Huntsman 2 (Tactical Retreat, Barrage, Marksman's Fang), Scoundrel 1 (Adrenaline, Venom Coating), Geomancer au maximum.</td></tr>
+      <tr><th>Compétences clés</th><td>Elemental Arrowheads, Ricochet, Contamination, Adrenaline, Venom Coating, Fortify, Tactical Retreat, Barrage, Ballistic Shot, Reactive Shot, Siphon Poison, Arrow Storm (niveau 16).</td></tr>
+      <tr><th>Équipement</th><td>Arc ou arbalète avec dégâts physiques et poison, emplacement de rune pour Venom Rune, chance de critique.</td></tr>
+      <tr><th>Conseils</th><td>Placer des surfaces sous les ennemis pour les faire bouger et déclencher Reactive Shot. Enrage devient très fort si 2 Reactive Shot sont possibles pendant le tour ennemi.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="builds-rogue-et-duelist">Builds Rogue et Duelist</h2>
+
+  <h3>Duelist (dagues doubles, esquive)</h3>
+  <p class="muted">Version : pas de mention DE. Publié le 9 octobre 2017.</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Concept</th><td>Roublard à double dague, dégâts en rafale et esquive. Décrit comme risqué mais très efficace.</td></tr>
+      <tr><th>Classe et races</th><td>Rogue. Nain recommandé (Robustesse, +5 % d'esquive).</td></tr>
+      <tr><th>Attributs</th><td>Dextérité et Ruse, ratio d'environ 2:1, un peu de Mémoire ou de Constitution.</td></tr>
+      <tr><th>Talents</th><td>Parry Master (indispensable, +10 % d'esquive en double maniement), Opportunist, The Pawn, Hothead, Picture of Health.</td></tr>
+      <tr><th>Capacités</th><td>Scoundrel 3 à 5, Dual Wielding 10, Guerre 10, Leadership optionnel, Hydrosophiste 1, Géomancien 1 pour un allié, Métamorphose 1.</td></tr>
+      <tr><th>Compétences clés</th><td>Adrenaline, Backlash, Throwing Knife, Corrupted Blade, Rupture Tendons, Sawtooth Knife, Sleeping Arms, Mortal Blow ; Battle Stomp, Whirlwind, Crippling Blow ; Bless.</td></tr>
+      <tr><th>Équipement</th><td>Deux dagues (Chastity et Abstinence, ou Terrorbite et Venombite au début). Armure Dextérité à base magique. Runes de foudre pour l'esquive.</td></tr>
+      <tr><th>Conseils</th><td>Objectif d'esquive : 25 % sans équipement, plus de 50 % en fin de jeu. Combo Chicken Claw et Rupture Tendons. Un allié Géomancien aide à aveugler.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="builds-summoner">Builds Summoner</h2>
+
+  <h3>Druid (invocateur et buffeur)</h3>
+  <p class="muted">Version : pas de mention DE. Publié le 16 octobre 2017.</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Concept</th><td>Mage invocateur qui invoque un Incarné très puissant et le buffe au maximum. Inflige peu de dégâts directs : c'est un buffeur qui contrôle le champ de bataille.</td></tr>
+      <tr><th>Classe et races</th><td>Elfe recommandé (Flesh Sacrifice donne 1 PA). Fane en alternative (Time Warp).</td></tr>
+      <tr><th>Attributs</th><td>Mémoire en priorité (beaucoup de compétences), Intelligence en secondaire.</td></tr>
+      <tr><th>Talents</th><td>Mnemonic, All Skilled Up, Far Out Man, Stench.</td></tr>
+      <tr><th>Compétences clés</th><td>Conjure Incarnate, Elemental Totem, Dominate Mind, Soul Mate ; infusions Power, Farsight, Shadow, Warp, puis Feu, Foudre, Poison ; Teleportation, Nether Swap, Erratic Wisp, Fortify, Armour of Frost, Rain, Global Cooling, Peace of Mind, Haste, Adrenaline, Phoenix Dive, Bouncing Shield, Enrage, Deflective Barrier.</td></tr>
+      <tr><th>Équipement</th><td>Baguette pour les bonus, bouclier pour l'armure, armure Intelligence. Priorité à la Puissance d'invocation.</td></tr>
+      <tr><th>Conseils</th><td>Buffer l'Incarné d'abord, puis le groupe, puis soi-même. Garder l'armure au-dessus de 0. Solo possible, mais moins efficace.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Glacial Guardian (invocateur et eau)</h3>
+  <p class="muted">Vidéo de la playlist Fextralife : <a href="https://www.youtube.com/watch?v=KjvOH1oig4w" target="_blank" rel="noopener">voir sur YouTube</a></p>
+  <p class="muted">Version : Definitive Edition mentionnée (publié le 19 septembre 2018).</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Concept</th><td>Invocateur-hydrosophiste : totems et Incarné d'eau qui mouillent puis gèlent les ennemis. Contrôle du champ de bataille.</td></tr>
+      <tr><th>Classe et races</th><td>Conjurer. Humain recommandé (Encouragement). Elfe déconseillé (Sacrifice de chair retire le bouclier).</td></tr>
+      <tr><th>Attributs</th><td>Intelligence principale, Ruse pour agir en premier, Constitution pour le bouclier, un peu de Force, Mémoire selon besoin.</td></tr>
+      <tr><th>Talents</th><td>Elemental Affinity (création), Glass Cannon (remplaçable par Lone Wolf), Savage Sortilege, Living Armour, Far Out Man, Hothead.</td></tr>
+      <tr><th>Compétences clés</th><td>Rain, Hail Strike, Elemental Totem, Conjure Incarnate, Farsight Infusion, Armour of Frost, Adrenaline, Winter Blast, Ice Fan, Power Infusion, Dominate Mind, Global Cooling, Vampiric Hunger Aura, Ice Breaker.</td></tr>
+      <tr><th>Équipement</th><td>Arme peu importante, à choisir pour les bonus. Armure mixte Intelligence et Force.</td></tr>
+      <tr><th>Conseils</th><td>Lancer Pluie puis invoquer et buffer l'Incarné avant le combat économise environ 5 PA. Combattre en hauteur (+20 % de dégâts). Glass Cannon demande d'agir en premier.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Summoner of Sparks (invocateur et feu)</h3>
+  <p class="muted">Vidéo de la playlist Fextralife : <a href="https://www.youtube.com/watch?v=walWVNJYxvw" target="_blank" rel="noopener">voir sur YouTube</a></p>
+  <p class="muted">Version : Definitive Edition mentionnée (publié le 20 septembre 2018).</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Concept</th><td>Hybride invocateur-guerrier qui inflige surtout du feu via Master of Sparks, avec des dégâts physiques par l'Incarné. Variante physique possible (Force et Guerre).</td></tr>
+      <tr><th>Classe et races</th><td>Conjurer. Elfe bon choix (pas de bouclier). Lézard pour Dragon's Blaze. Fane pour Time Warp.</td></tr>
+      <tr><th>Attributs</th><td>Intelligence en majorité, Ruse, Mémoire, un peu de Force.</td></tr>
+      <tr><th>Talents</th><td>Torturer (création), Mnemonic, Savage Sortilege, Hothead, Executioner (surtout avec Lone Wolf).</td></tr>
+      <tr><th>Compétences clés</th><td>Ignition, Searing Daggers, Conjure Incarnate, Battle Stomp, Sparking Swings, Bull Rush, Farsight, Power Infusion, Supercharger, Whirlwind, Adrenaline, Phoenix Dive, Master of Sparks, Firebrand ; Onslaught et Dominate Mind optionnels.</td></tr>
+      <tr><th>Équipement</th><td>Bâton de feu recommandé (Pyrokinésie augmente ses dégâts). Pas de bouclier. Armure avec bonus d'Invocation.</td></tr>
+      <tr><th>Conseils</th><td>Invoquer et buffer l'Incarné avant le combat, puis Enrage pour rendre les étincelles critiques avec Savage Sortilege. Plus sûr qu'un Battlemage en mêlée.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="builds-warrior">Builds Warrior</h2>
+
+  <h3>Blazing Deepstalker (guerrier et pièges de feu)</h3>
+  <p class="muted">Vidéo de la playlist Fextralife : <a href="https://www.youtube.com/watch?v=zm5ohPoguFI" target="_blank" rel="noopener">voir sur YouTube</a></p>
+  <p class="muted">Version : Definitive Edition mentionnée (publié le 1er octobre 2018). La classe lue sur la page ne correspond pas au titre : à revérifier.</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Concept</th><td>Guerrier-mage hybride qui inflige des dégâts physiques et de feu via des pièges. Les pièges ne dépendent que de Pyrokinésie et du niveau, pas de l'Intelligence.</td></tr>
+      <tr><th>Classe et races</th><td>Metamorph (accès rapide à une lance). Lézard, elfe ou humain selon les goûts.</td></tr>
+      <tr><th>Attributs</th><td>Dextérité en majorité, Ruse, Mémoire selon besoin.</td></tr>
+      <tr><th>Talents</th><td>Opportunist, Mnemonic (puis à abandonner), Torturer, Savage Sortilege, Executioner, Far Out Man.</td></tr>
+      <tr><th>Compétences clés</th><td>Ignition, Peace of Mind, Bull Rush, Battering Ram, Battle Stomp, Bleed Fire, Throw Explosive Trap, Elemental Arrowheads, Whirlwind, Enrage, Adrenaline, Uncanny Evasion, Teleportation, Deploy Mass Traps, Phoenix Dive, Challenge, Firebrand.</td></tr>
+      <tr><th>Équipement</th><td>Lance (Spear of Braccus Rex, tôt via la quête Withermoore's Soul Jar). Armure Dextérité avec Pyrokinésie ou Guerre.</td></tr>
+      <tr><th>Conseils</th><td>Poser les pièges hors combat économise 3 PA, mais ils doivent exploser pendant le tour de l'équipe pour critiquer. Combo : pièges, Adrenaline, Enrage, puis grenade.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Eternal Warrior (mêlée, vol de vie, nécromancie)</h3>
+  <p class="muted">Version : pas de mention DE. Publié le 6 février 2018, patch d'août 2018 cité.</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Concept</th><td>Guerrier offensif hybride nécromancien qui se soigne par vol de vie et restaure l'armure magique. « La meilleure défense est une bonne attaque. »</td></tr>
+      <tr><th>Classe et races</th><td>Metamorph, Dextérité vers Force. Elfe recommandé pour Flesh Sacrifice. Morts-vivants possibles.</td></tr>
+      <tr><th>Attributs</th><td>Force en priorité, 3 ou 4 en Intelligence pour les armures, Mémoire, puis Ruse.</td></tr>
+      <tr><th>Talents</th><td>Opportunist (création), Living Armour (niveau 3), Executioner (niveau 8), Hothead (niveau 13).</td></tr>
+      <tr><th>Compétences clés</th><td>Battle Stomp, Tentacle Lash, Bull Horns, Battering Ram, Adrenaline, Armour of Frost, Vampiric Hunger, Blitz Attack, Whirlwind, Phoenix Dive, Bone Cage, Teleportation, Uncanny Evasion, Challenge, Skin Graft.</td></tr>
+      <tr><th>Équipement</th><td>Arme à deux mains avec emplacement de rune. Armure Armour of the Eternals si possible. Pas de bouclier.</td></tr>
+      <tr><th>Conseils</th><td>Jouer agressivement. Garder au moins 1 PA en fin de tour. Prioriser les cibles physiques. Bull Rush plutôt que Blitz Attack.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Death Knight (guerrier et nécromancie, tank ou dégâts)</h3>
+  <p class="muted">Version : pas de mention DE. Publié le 4 octobre 2017, patch de février 2018 cité.</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Concept</th><td>Hybride de mêlée entre tank et dégâts, qui gagne en dégâts avec les coups subis. Les compétences de nécromancie permettent de se soigner régulièrement.</td></tr>
+      <tr><th>Classe et races</th><td>Guerrier (10 points en Guerre), Nécromancien 2 minimum. Toutes races.</td></tr>
+      <tr><th>Attributs</th><td>Force et Constitution en ratio proche de 1:1, quelques points en Mémoire.</td></tr>
+      <tr><th>Talents</th><td>Living Armour, Opportunist, Picture of Health, The Pawn, Leech, What a Rush, Comeback Kid (apprentissage). Executioner en variante Lone Wolf.</td></tr>
+      <tr><th>Compétences clés</th><td>Blood Sucker, Mosquito Swarm, Raining Blood, Death Wish, Shackles of Pain, Living on the Edge ; Battle Stomp, Bouncing Shield, Whirlwind, Blitz Attack, Deflective Barrier, Guardian Angel, Challenge, Overpower ; Chicken Claw, Tentacle Lash, Forced Exchange, Fortify, Reactive Armor, Provoke.</td></tr>
+      <tr><th>Équipement</th><td>Deux mains pour les dégâts, ou une main avec bouclier au début. Armure de Force, Constitution pour le tank.</td></tr>
+      <tr><th>Conseils</th><td>Commencer les combats à 50 % de vie ou moins pour Death Wish. Les roublards peuvent percer l'armure, donc ne pas descendre trop bas.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Elemental Champion (bâtons élémentaires, lone wolf)</h3>
+  <p class="muted">Version : la page mentionne les changements de la Definitive Edition. Publié le 26 octobre 2017.</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Concept</th><td>Guerrier lone wolf en mêlée qui change de type de dégâts en changeant de bâton (feu, eau, poison, air). Combinaison de Two-Handed et Enrage.</td></tr>
+      <tr><th>Classe et races</th><td>Guerrier. Races non précisées.</td></tr>
+      <tr><th>Attributs</th><td>Intelligence en priorité, Ruse seulement en fin de jeu, Mémoire pour l'initiative.</td></tr>
+      <tr><th>Talents</th><td>Lone Wolf, Opportunist, Executioner (très tôt), Hothead.</td></tr>
+      <tr><th>Compétences clés</th><td>Battle Stomp, Crippling Blow, Blitz Attack, Whirlwind, Phoenix Dive, Enrage, Challenge, Thick of the Fight, Onslaught ; Armour of Frost, Fortify, Venom Coating, Adrenaline, Cloak and Dagger.</td></tr>
+      <tr><th>Équipement</th><td>Un bâton par élément (feu, eau, poison, air), avec Intelligence et emplacements de runes. Collier et plastron avec runes de pouvoir.</td></tr>
+      <tr><th>Conseils</th><td>Sauvegarder avant le combat pour équiper le bâton adapté. Les morts-vivants sont immunisés au poison. Enrage devient inutile au-delà de 50 % de critique.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Frost Paladin (guerrier, glace et armure)</h3>
+  <p class="muted">Version : pas de mention DE. Publié le 16 octobre 2017, patch de février 2018 cité.</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Concept</th><td>Guerrier durable qui se renforce par des buffs et utilise la glace pour bloquer les ennemis, puis frappe. Présenté comme un bon choix pour débuter.</td></tr>
+      <tr><th>Classe et races</th><td>Guerrier, archétype paladin. Pas de race recommandée.</td></tr>
+      <tr><th>Attributs</th><td>Force principale, Ruse secondaire pour l'initiative et les critiques.</td></tr>
+      <tr><th>Talents</th><td>Opportunist, Executioner, Living Armour, Hothead, Picture of Health, Elemental Affinity.</td></tr>
+      <tr><th>Capacités</th><td>Guerre et Hydrosophiste en 2:1, Nécromancien 2, Métamorphose 1, Scoundrel 2 ; variantes Chasseur, Géomancien, Invocation.</td></tr>
+      <tr><th>Compétences clés</th><td>Battle Stomp, Bouncing Shield, Battering Ram, Blitz Attack, Whirlwind, Phoenix Dive, Deflective Barrier, Guardian Angel, Challenge ; Armour of Frost, Rain, Restoration, Cleanse Wounds, Cryotherapy, Global Cooling, Healing Ritual, Ice Breaker ; Tentacle Lash, Bone Cage, Bless.</td></tr>
+      <tr><th>Équipement</th><td>Arme à une main basée sur la Force avec emplacement de rune, bouclier recommandé, bottes à clous pour la glace.</td></tr>
+      <tr><th>Conseils</th><td>Refroidissement global et Pluie pour bloquer la mêlée. Soins à utiliser avec parcimonie : ils blessent les morts-vivants. Enrage très efficace en lone wolf.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Juggernaut (guerrier, terre et pétrification)</h3>
+  <p class="muted">Version : pas de mention DE. Publié le 10 octobre 2017, patch de février 2018 cité.</p>
+  <div class="table-wrap"><table>
+    <tbody>
+      <tr><th>Concept</th><td>Guerrier hybride qui écrase les ennemis par des dégâts physiques et de terre, en les renversant ou en les pétrifiant. Objectif : user l'armure adverse, puis neutraliser.</td></tr>
+      <tr><th>Classe et races</th><td>Guerrier. Races non précisées.</td></tr>
+      <tr><th>Attributs</th><td>Force principale, un peu de Constitution, Ruse pour l'initiative. Éviter de partager la Force avec l'Intelligence.</td></tr>
+      <tr><th>Talents</th><td>Opportunist, The Pawn (Scoundrel 1), Picture of Health, Savage Sortilege (optionnel), Far Out Man, Hothead.</td></tr>
+      <tr><th>Capacités</th><td>Guerre et Géomancien en 2:1 ou 1,5:1, Métamorphose 2 à 3, Hydrosophiste 1 optionnel.</td></tr>
+      <tr><th>Compétences clés</th><td>Battering Ram, Battle Stomp, Bouncing Shield, Whirlwind, Deflective Barrier, Challenge, Thick of the Fight ; Fortify, Oily Carapace, Earthquake, Reactive Armour, Venom Coating ; Tentacle Lash, Chicken Claw, Medusa Head, Skin Graft ; Spider Legs.</td></tr>
+      <tr><th>Équipement</th><td>Arme à une main avec bouclier recommandé. Armure Force avec protection physique. Runes Masterwork dans le plastron et le bouclier.</td></tr>
+      <tr><th>Conseils</th><td>Empiler Fortify puis Deflective Barrier, puis Reactive Armour. Enchaîner Whirlwind ou Reactive Armour avec Earthquake. Positionnement essentiel.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="limites">Limites</h2>
+  <ul>
+    <li>Builds issus d'une source externe, non testés sur ce site ni vérifiés en jeu.</li>
+    <li>Les noms de compétences restent en anglais, comme dans la source.</li>
+    <li>Les valeurs de départ et les talents ont été relevés depuis des résumés des pages : à vérifier sur le wiki.</li>
+    <li>Certains builds sont anciens (2017-2018) et peuvent ne plus correspondre à la version actuelle du jeu.</li>
+  </ul>
+
+  <h2 id="sources">Sources</h2>
+  <ul>
+    <li><a href="https://divinityoriginalsin2.wiki.fextralife.com/Builds">Fextralife : page Builds de DOS2</a></li>
+    <li><a href="https://fextralife.com/divinity-original-sin-2-builds-undeath-incarnate-tank-summoner/">Fextralife : Undeath Incarnate</a></li>
+    <li><a href="https://fextralife.com/divinity-original-sin-2-builds-elusive-enchanter-mage/">Fextralife : Elusive Enchanter</a></li>
+    <li><a href="https://fextralife.com/divinity-original-sin-2-builds-occult-flamewielder-mage/">Fextralife : Occult Flamewielder</a></li>
+  </ul>
+
+  <footer>Guide communautaire non officiel. Aucun lien avec Larian Studios. Contenu adapté du wiki Fextralife, à attribuer à ses auteurs.</footer>
+
+</main>
+<script src="theme.js"></script>
+</body>
+</html>
